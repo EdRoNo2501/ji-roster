@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-11-28T19:15:12Z",
+  "updated_at": "2026-11-28T19:45:11Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:16Z",
     "ranks": {
@@ -26,9 +26,9 @@
       "last_tg": "2026-11-21",
       "last_1v1": "2026-11-24",
       "live": {
-        "match": 524252405,
+        "match": 524258040,
         "game": "Unranked",
-        "format": "2v1"
+        "format": "1v1"
       }
     },
     {
