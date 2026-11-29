@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-11-29T02:00:18Z",
+  "updated_at": "2026-11-29T02:15:11Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:16Z",
     "ranks": {
@@ -17,14 +17,14 @@
       "profile_id": 12989767,
       "tag": "GORDAZO",
       "clan": "JAGR",
-      "cur_1v1": 1666,
+      "cur_1v1": 1649,
       "max_1v1": 1739,
       "cur_tg": 1488,
       "max_tg": 1508,
       "last_tg": "2026-11-23",
-      "last_1v1": "2026-11-27",
+      "last_1v1": "2026-11-29",
       "live": {
-        "match": 524328072,
+        "match": 524330176,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -46,13 +46,13 @@
       "clan": "JAGR",
       "cur_1v1": 1385,
       "max_1v1": 1416,
-      "cur_tg": 1424,
+      "cur_tg": 1404,
       "max_tg": 1470,
       "last_tg": "2026-11-29",
       "last_1v1": "2026-09-19",
       "live": {
-        "match": 524325667,
-        "game": "Team Random Map",
+        "match": 524330454,
+        "game": "Quick Play Team Random Map",
         "format": "4v4"
       }
     },
@@ -61,13 +61,13 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1431,
+      "cur_tg": 1411,
       "max_tg": 1446,
       "last_tg": "2026-11-29",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 524325667,
-        "game": "Team Random Map",
+        "match": 524330454,
+        "game": "Quick Play Team Random Map",
         "format": "4v4"
       }
     },
