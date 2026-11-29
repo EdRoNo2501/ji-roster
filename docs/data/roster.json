@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-29T05:00:24Z",
+  "updated_at": "2026-11-29T05:15:13Z",
   "baseline": {
     "taken_at": "2026-11-28T14:00:16Z",
     "ranks": {
@@ -89,15 +89,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1512,
       "max_1v1": 1676,
-      "cur_tg": 1462,
+      "cur_tg": 1474,
       "max_tg": 1721,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-11-27",
-      "live": {
-        "match": 524354030,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-27"
     },
     {
       "profile_id": 10037286,
@@ -138,15 +133,10 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1385,
       "max_1v1": 1416,
-      "cur_tg": 1411,
+      "cur_tg": 1425,
       "max_tg": 1470,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-09-19",
-      "live": {
-        "match": 524354030,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-19"
     },
     {
       "profile_id": 13258119,
@@ -165,15 +155,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1357,
       "max_1v1": 1401,
-      "cur_tg": 1355,
+      "cur_tg": 1370,
       "max_tg": 1475,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-11-13",
-      "live": {
-        "match": 524354030,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-13"
     },
     {
       "profile_id": 12573559,
@@ -236,15 +221,10 @@
       "tag": "JAGR | Themoeplay",
       "cur_1v1": 1266,
       "max_1v1": 1267,
-      "cur_tg": 1395,
+      "cur_tg": 1409,
       "max_tg": 1482,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 524354030,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-06-24"
     },
     {
       "profile_id": 10608499,
