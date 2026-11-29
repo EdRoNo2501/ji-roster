@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-11-29T19:45:12Z",
+  "updated_at": "2026-11-29T20:00:19Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:22Z",
     "ranks": {
@@ -20,12 +20,7 @@
       "cur_tg": 1390,
       "max_tg": 1552,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 524501914,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 10608499,
@@ -46,7 +41,12 @@
       "cur_tg": 1330,
       "max_tg": 1396,
       "last_tg": "2026-11-26",
-      "last_1v1": "2026-11-29"
+      "last_1v1": "2026-11-29",
+      "live": {
+        "match": 524505975,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
