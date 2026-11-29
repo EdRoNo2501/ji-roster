@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-29T19:30:15Z",
+  "updated_at": "2026-11-29T19:45:12Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:22Z",
     "ranks": {
@@ -59,12 +59,7 @@
       "cur_tg": 1407,
       "max_tg": 1570,
       "last_1v1": "2026-11-29",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524492027,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 12989767,
@@ -319,22 +314,6 @@
       "last_tg": "2026-11-21"
     },
     {
-      "profile_id": 13505523,
-      "country": "Venezuela",
-      "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1042,
-      "max_1v1": 1064,
-      "cur_tg": 1330,
-      "max_tg": 1396,
-      "last_tg": "2026-11-26",
-      "last_1v1": "2026-11-29",
-      "live": {
-        "match": 524500398,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13222272,
       "country": "Argentina",
       "tag": "JAGR | Dr. Xeneize",
@@ -344,6 +323,17 @@
       "max_tg": 1206,
       "last_tg": "2026-10-24",
       "last_1v1": "2026-11-23"
+    },
+    {
+      "profile_id": 13505523,
+      "country": "Venezuela",
+      "tag": "JAGR | Mazzei10",
+      "cur_1v1": 1026,
+      "max_1v1": 1064,
+      "cur_tg": 1330,
+      "max_tg": 1396,
+      "last_tg": "2026-11-26",
+      "last_1v1": "2026-11-29"
     },
     {
       "profile_id": 13081631,
