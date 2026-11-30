@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-30T20:45:12Z",
+  "updated_at": "2026-11-30T21:00:20Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:20Z",
     "ranks": {
@@ -86,7 +86,13 @@
       "cur_tg": 1411,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-11-30"
+      "last_tg": "2026-11-30",
+      "live": {
+        "match": 524720479,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 3964428,
@@ -97,7 +103,12 @@
       "cur_tg": 1474,
       "max_tg": 1721,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-11-27"
+      "last_1v1": "2026-11-27",
+      "live": {
+        "match": 524720479,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10037286,
@@ -105,7 +116,7 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1446,
       "max_1v1": 1446,
-      "cur_tg": 1423,
+      "cur_tg": 1438,
       "max_tg": 1446,
       "last_tg": "2026-11-30",
       "last_1v1": "2026-11-27"
@@ -163,7 +174,12 @@
       "cur_tg": 1353,
       "max_tg": 1475,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-13"
+      "last_1v1": "2026-11-13",
+      "live": {
+        "match": 524719858,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12573559,
@@ -193,10 +209,15 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1406,
+      "cur_tg": 1422,
       "max_tg": 1552,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 524720479,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13026074,
