@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-30T22:00:18Z",
+  "updated_at": "2026-11-30T22:15:14Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:20Z",
     "ranks": {
@@ -88,9 +88,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-11-30",
       "live": {
-        "match": 524729293,
+        "match": 524734000,
         "game": "Team Random Map",
-        "format": "4v4",
+        "format": "3v3",
         "account": "Rojnar"
       }
     },
@@ -100,15 +100,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1512,
       "max_1v1": 1676,
-      "cur_tg": 1478,
+      "cur_tg": 1458,
       "max_tg": 1721,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-27",
-      "live": {
-        "match": 524729293,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-27"
     },
     {
       "profile_id": 10037286,
@@ -204,14 +199,14 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1428,
+      "cur_tg": 1410,
       "max_tg": 1552,
       "last_tg": "2026-11-30",
       "last_1v1": "2026-09-20",
       "live": {
-        "match": 524729293,
+        "match": 524734000,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
