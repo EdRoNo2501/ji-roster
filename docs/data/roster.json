@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-30T02:30:14Z",
+  "updated_at": "2026-11-30T03:00:18Z",
   "baseline": {
     "taken_at": "2026-11-29T14:00:22Z",
     "ranks": {
@@ -72,7 +72,7 @@
       "last_tg": "2026-11-23",
       "last_1v1": "2026-11-30",
       "live": {
-        "match": 524575043,
+        "match": 524582106,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -132,22 +132,6 @@
       "last_1v1": "2026-11-08"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1401,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-11-30",
-      "live": {
-        "match": 524575317,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 10369585,
       "country": "Argentina",
       "tag": "JAGR | GastonWick",
@@ -157,6 +141,17 @@
       "max_tg": 1470,
       "last_tg": "2026-11-29",
       "last_1v1": "2026-09-19"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1384,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-11-30"
     },
     {
       "profile_id": 13258119,
