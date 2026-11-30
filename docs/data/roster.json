@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-30T20:00:19Z",
+  "updated_at": "2026-11-30T20:15:16Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:20Z",
     "ranks": {
@@ -48,7 +48,12 @@
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-11-24"
+      "last_1v1": "2026-11-24",
+      "live": {
+        "match": 524711234,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12876939,
@@ -81,13 +86,7 @@
       "cur_tg": 1411,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-11-30",
-      "live": {
-        "match": 524705709,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-11-30"
     },
     {
       "profile_id": 3964428,
@@ -106,15 +105,10 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1446,
       "max_1v1": 1446,
-      "cur_tg": 1392,
+      "cur_tg": 1407,
       "max_tg": 1446,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-11-27",
-      "live": {
-        "match": 524705709,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-27"
     },
     {
       "profile_id": 2057662,
@@ -199,15 +193,10 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1373,
+      "cur_tg": 1389,
       "max_tg": 1552,
       "last_tg": "2026-11-30",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 524705709,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
@@ -279,17 +268,12 @@
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1195,
+      "cur_1v1": 1180,
       "max_1v1": 1356,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 524700888,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 13067703,
