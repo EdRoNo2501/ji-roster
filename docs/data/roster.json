@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-11-30T23:00:18Z",
+  "updated_at": "2026-11-30T23:30:14Z",
   "baseline": {
     "taken_at": "2026-11-30T14:00:20Z",
     "ranks": {
@@ -54,17 +54,12 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1692,
-      "max_1v1": 1711,
+      "cur_1v1": 1712,
+      "max_1v1": 1712,
       "cur_tg": 1407,
       "max_tg": 1570,
       "last_1v1": "2026-11-30",
-      "last_tg": "2026-11-26",
-      "live": {
-        "match": 524740438,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-26"
     },
     {
       "profile_id": 12989767,
@@ -88,10 +83,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-11-30",
       "live": {
-        "match": 524741169,
+        "match": 524746962,
         "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
+        "format": "3v3"
       }
     },
     {
@@ -133,14 +127,14 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1385,
       "max_1v1": 1416,
-      "cur_tg": 1425,
+      "cur_tg": 1409,
       "max_tg": 1470,
-      "last_tg": "2026-11-29",
+      "last_tg": "2026-11-30",
       "last_1v1": "2026-09-19",
       "live": {
-        "match": 524741169,
+        "match": 524746962,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -204,14 +198,14 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1408,
+      "cur_tg": 1392,
       "max_tg": 1552,
       "last_tg": "2026-11-30",
       "last_1v1": "2026-09-20",
       "live": {
-        "match": 524741169,
+        "match": 524746962,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
