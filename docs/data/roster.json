@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-02T22:00:18Z",
+  "updated_at": "2026-12-02T22:30:14Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:22Z",
     "ranks": {
@@ -78,14 +78,14 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1480,
+      "cur_tg": 1465,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 525134294,
+        "match": 525138937,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -160,15 +160,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1357,
       "max_1v1": 1401,
-      "cur_tg": 1351,
+      "cur_tg": 1339,
       "max_tg": 1475,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-11-13",
-      "live": {
-        "match": 525134294,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-13"
     },
     {
       "profile_id": 1835814,
@@ -231,14 +226,14 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1249,
       "max_1v1": 1249,
-      "cur_tg": 1318,
+      "cur_tg": 1307,
       "max_tg": 1408,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 525134294,
+        "match": 525138937,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
