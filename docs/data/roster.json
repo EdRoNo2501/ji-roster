@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-02T01:30:15Z",
+  "updated_at": "2026-12-02T01:45:12Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:19Z",
     "ranks": {
@@ -59,7 +59,12 @@
       "cur_tg": 1407,
       "max_tg": 1570,
       "last_1v1": "2026-12-01",
-      "last_tg": "2026-11-26"
+      "last_tg": "2026-11-26",
+      "live": {
+        "match": 524967510,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -78,14 +83,14 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1485,
+      "cur_tg": 1501,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 524964617,
-        "game": "Team Random Map",
-        "format": "2v2"
+        "match": 524967878,
+        "game": "Unranked",
+        "format": "1v1"
       }
     },
     {
@@ -138,14 +143,14 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1385,
       "max_1v1": 1416,
-      "cur_tg": 1478,
-      "max_tg": 1478,
-      "last_tg": "2026-12-01",
+      "cur_tg": 1494,
+      "max_tg": 1494,
+      "last_tg": "2026-12-02",
       "last_1v1": "2026-09-19",
       "live": {
-        "match": 524964617,
-        "game": "Team Random Map",
-        "format": "2v2"
+        "match": 524967878,
+        "game": "Unranked",
+        "format": "1v1"
       }
     },
     {
@@ -311,7 +316,12 @@
       "cur_tg": 1288,
       "max_tg": 1415,
       "last_1v1": "2026-10-26",
-      "last_tg": "2026-11-21"
+      "last_tg": "2026-11-21",
+      "live": {
+        "match": 524968081,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13505523,
