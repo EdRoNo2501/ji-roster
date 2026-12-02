@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-02T03:45:11Z",
+  "updated_at": "2026-12-02T04:00:16Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:19Z",
     "ranks": {
@@ -70,17 +70,12 @@
       "profile_id": 12989767,
       "country": "Argentina",
       "tag": "[JAGR] GORDAZO",
-      "cur_1v1": 1666,
+      "cur_1v1": 1684,
       "max_1v1": 1739,
       "cur_tg": 1472,
       "max_tg": 1508,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-01",
-      "live": {
-        "match": 524985890,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 1025121,
@@ -300,7 +295,12 @@
       "cur_tg": 1051,
       "max_tg": 1127,
       "last_1v1": "2026-11-26",
-      "last_tg": "2026-10-13"
+      "last_tg": "2026-10-13",
+      "live": {
+        "match": 524988282,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12831320,
