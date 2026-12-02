@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-02T01:45:12Z",
+  "updated_at": "2026-12-02T02:00:19Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:19Z",
     "ranks": {
@@ -68,17 +68,12 @@
       "profile_id": 12831320,
       "tag": "HIPERYON",
       "clan": "JAGR",
-      "cur_1v1": 1145,
+      "cur_1v1": 1129,
       "max_1v1": 1213,
       "cur_tg": 1288,
       "max_tg": 1415,
-      "last_1v1": "2026-10-26",
-      "last_tg": "2026-11-21",
-      "live": {
-        "match": 524968081,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-11-21"
     },
     {
       "profile_id": 13081631,
