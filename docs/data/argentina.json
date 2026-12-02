@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-02T04:15:12Z",
+  "updated_at": "2026-12-02T04:30:16Z",
   "baseline": {
     "taken_at": "2026-12-01T14:00:19Z",
     "ranks": {
@@ -17,14 +17,14 @@
       "profile_id": 12989767,
       "tag": "GORDAZO",
       "clan": "JAGR",
-      "cur_1v1": 1684,
+      "cur_1v1": 1663,
       "max_1v1": 1739,
       "cur_tg": 1472,
       "max_tg": 1508,
       "last_tg": "2026-12-02",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 524990343,
+        "match": 524992436,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
