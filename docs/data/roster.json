@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-03T21:15:25Z",
+  "updated_at": "2026-12-03T21:30:16Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -43,17 +43,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1833,
+      "cur_1v1": 1841,
       "max_1v1": 1894,
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-12-03",
-      "live": {
-        "match": 525320930,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-03"
     },
     {
       "profile_id": 12876939,
@@ -86,7 +81,13 @@
       "cur_tg": 1463,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "live": {
+        "match": 525325922,
+        "game": "Unranked",
+        "format": "1v1",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 3964428,
@@ -97,7 +98,12 @@
       "cur_tg": 1487,
       "max_tg": 1721,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-11-27"
+      "last_1v1": "2026-11-27",
+      "live": {
+        "match": 525325783,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10037286,
@@ -163,12 +169,7 @@
       "cur_tg": 1339,
       "max_tg": 1475,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-11-13",
-      "live": {
-        "match": 525321451,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-13"
     },
     {
       "profile_id": 1835814,
@@ -236,7 +237,7 @@
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-02",
       "live": {
-        "match": 525321451,
+        "match": 525325922,
         "game": "Unranked",
         "format": "1v1"
       }
