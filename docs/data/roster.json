@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-03T12:00:21Z",
+  "updated_at": "2026-12-03T12:15:13Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:22Z",
     "ranks": {
@@ -100,7 +100,7 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1446,
       "max_1v1": 1446,
-      "cur_tg": 1299,
+      "cur_tg": 1315,
       "max_tg": 1458,
       "last_tg": "2026-12-03",
       "last_1v1": "2026-11-27"
