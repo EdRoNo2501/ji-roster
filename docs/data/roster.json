@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-03T03:00:22Z",
+  "updated_at": "2026-12-03T03:15:13Z",
   "baseline": {
     "taken_at": "2026-12-02T14:00:22Z",
     "ranks": {
@@ -72,7 +72,7 @@
       "last_tg": "2026-12-02",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525176675,
+        "match": 525179160,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -86,13 +86,7 @@
       "cur_tg": 1463,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-02",
-      "live": {
-        "match": 525175974,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 3964428,
@@ -309,15 +303,10 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1255,
+      "cur_tg": 1272,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 525175974,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-03"
     },
     {
       "profile_id": 13505523,
