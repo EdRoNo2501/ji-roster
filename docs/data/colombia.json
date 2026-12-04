@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-04T00:00:18Z",
+  "updated_at": "2026-12-04T00:30:27Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -41,11 +41,11 @@
       "profile_id": 13258119,
       "tag": "juankof",
       "clan": "JAGR",
-      "cur_1v1": 1375,
+      "cur_1v1": 1388,
       "max_1v1": 1439,
       "cur_tg": 1400,
       "max_tg": 1483,
-      "last_1v1": "2026-11-22",
+      "last_1v1": "2026-12-04",
       "last_tg": "2026-11-22",
       "live": {
         "match": 525351014,
