@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-04T01:15:13Z",
+  "updated_at": "2026-12-04T01:26:52Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -153,17 +153,12 @@
       "profile_id": 10369585,
       "country": "Argentina",
       "tag": "JAGR | GastonWick",
-      "cur_1v1": 1367,
+      "cur_1v1": 1384,
       "max_1v1": 1416,
       "cur_tg": 1507,
       "max_tg": 1507,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-04",
-      "live": {
-        "match": 525358614,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-04"
     },
     {
       "profile_id": 12950375,
