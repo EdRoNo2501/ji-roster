@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-04T01:26:52Z",
+  "updated_at": "2026-12-04T01:45:12Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -83,9 +83,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525362213,
+        "match": 525365807,
         "game": "Team Random Map",
-        "format": "3v3",
+        "format": "4v4",
         "account": "Rojnar"
       }
     },
@@ -128,14 +128,14 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1402,
       "max_1v1": 1439,
-      "cur_tg": 1400,
+      "cur_tg": 1411,
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-22",
+      "last_tg": "2026-12-04",
       "live": {
-        "match": 525362213,
+        "match": 525365807,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -309,14 +309,14 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1272,
+      "cur_tg": 1288,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03",
+      "last_tg": "2026-12-04",
       "live": {
-        "match": 525362213,
+        "match": 525365807,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
