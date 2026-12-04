@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-04T01:45:12Z",
+  "updated_at": "2026-12-04T02:15:13Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -83,7 +83,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525365807,
+        "match": 525371100,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "Rojnar"
@@ -128,12 +128,12 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1402,
       "max_1v1": 1439,
-      "cur_tg": 1411,
+      "cur_tg": 1396,
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525365807,
+        "match": 525371100,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -147,7 +147,12 @@
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-01"
+      "last_1v1": "2026-12-01",
+      "live": {
+        "match": 525370271,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10369585,
@@ -309,12 +314,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1288,
+      "cur_tg": 1278,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525365807,
+        "match": 525371100,
         "game": "Team Random Map",
         "format": "4v4"
       }
