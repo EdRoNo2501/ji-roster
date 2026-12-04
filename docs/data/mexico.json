@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-04T05:45:13Z",
+  "updated_at": "2026-12-04T06:00:19Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -37,7 +37,7 @@
       "last_tg": "2026-12-02",
       "last_1v1": "2026-11-13",
       "live": {
-        "match": 525397718,
+        "match": 525399379,
         "game": "Quick Play 1v1 Random Map",
         "format": "1v1"
       }
@@ -53,6 +53,22 @@
       "last_tg": "2026-12-03"
     },
     {
+      "profile_id": 12953298,
+      "tag": "Arthur King MX",
+      "clan": "JAGR",
+      "cur_1v1": 1227,
+      "max_1v1": 1356,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 525399259,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13087608,
       "tag": "CIHUACOATL",
       "clan": "JAGR",
@@ -62,22 +78,6 @@
       "max_tg": 1352,
       "last_tg": "2026-11-05",
       "last_1v1": "2026-08-29"
-    },
-    {
-      "profile_id": 12953298,
-      "tag": "Arthur King MX",
-      "clan": "JAGR",
-      "cur_1v1": 1211,
-      "max_1v1": 1356,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 525398388,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4229230,
