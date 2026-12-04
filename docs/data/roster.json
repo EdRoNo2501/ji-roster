@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-04T02:30:14Z",
+  "updated_at": "2026-12-04T02:45:11Z",
   "baseline": {
     "taken_at": "2026-12-03T14:00:22Z",
     "ranks": {
@@ -70,7 +70,12 @@
       "cur_tg": 1454,
       "max_tg": 1508,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 525376140,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -83,7 +88,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525371100,
+        "match": 525375464,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "Rojnar"
@@ -128,15 +133,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1402,
       "max_1v1": 1439,
-      "cur_tg": 1396,
+      "cur_tg": 1378,
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525371100,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 10369585,
@@ -254,17 +254,6 @@
       "last_tg": "2026-11-13"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1227,
-      "max_1v1": 1356,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-10"
-    },
-    {
       "profile_id": 10608499,
       "country": "Venezuela",
       "tag": "JAGR I Milanesito",
@@ -285,6 +274,22 @@
       "max_tg": 1352,
       "last_tg": "2026-11-05",
       "last_1v1": "2026-08-29"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1210,
+      "max_1v1": 1356,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-04",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 525376270,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4229230,
@@ -314,12 +319,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1278,
+      "cur_tg": 1263,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-04",
       "live": {
-        "match": 525371100,
+        "match": 525375464,
         "game": "Team Random Map",
         "format": "4v4"
       }
