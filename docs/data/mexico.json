@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-05T20:45:10Z",
+  "updated_at": "2026-12-05T21:30:14Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -37,9 +37,9 @@
       "last_tg": "2026-12-02",
       "last_1v1": "2026-11-13",
       "live": {
-        "match": 525779418,
+        "match": 525790673,
         "game": "Unranked",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -63,9 +63,9 @@
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-03",
       "live": {
-        "match": 525779418,
+        "match": 525790673,
         "game": "Unranked",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -79,9 +79,9 @@
       "last_tg": "2026-11-05",
       "last_1v1": "2026-08-29",
       "live": {
-        "match": 525779418,
+        "match": 525790673,
         "game": "Unranked",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
