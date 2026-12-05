@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-05T19:00:19Z",
+  "updated_at": "2026-12-05T19:30:16Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -56,12 +56,12 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1754,
       "max_1v1": 1754,
-      "cur_tg": 1380,
+      "cur_tg": 1365,
       "max_tg": 1570,
       "last_1v1": "2026-12-03",
       "last_tg": "2026-12-05",
       "live": {
-        "match": 525755951,
+        "match": 525762438,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -144,22 +144,6 @@
       "last_1v1": "2026-12-04"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1373,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525757006,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
@@ -169,6 +153,17 @@
       "max_tg": 1475,
       "last_tg": "2026-12-02",
       "last_1v1": "2026-11-13"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1356,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-05"
     },
     {
       "profile_id": 1835814,
@@ -256,7 +251,12 @@
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-11-10"
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 525762352,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -317,14 +317,14 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1103,
+      "cur_1v1": 1088,
       "max_1v1": 1120,
       "cur_tg": 1371,
       "max_tg": 1396,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-12-05",
       "live": {
-        "match": 525755555,
+        "match": 525761908,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
