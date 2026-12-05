@@ -1,6 +1,6 @@
 {
   "name": "Uruguay",
-  "updated_at": "2026-12-05T11:00:20Z",
+  "updated_at": "2026-12-05T11:15:11Z",
   "baseline": {
     "taken_at": "2026-12-04T14:00:18Z",
     "ranks": {
@@ -15,7 +15,7 @@
       "clan": "JAGR",
       "cur_1v1": 1446,
       "max_1v1": 1446,
-      "cur_tg": 1351,
+      "cur_tg": 1373,
       "max_tg": 1458,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-11-27",
