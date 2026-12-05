@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-05T19:45:13Z",
+  "updated_at": "2026-12-05T20:00:18Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -56,15 +56,10 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1754,
       "max_1v1": 1754,
-      "cur_tg": 1365,
+      "cur_tg": 1351,
       "max_tg": 1570,
       "last_1v1": "2026-12-03",
-      "last_tg": "2026-12-05",
-      "live": {
-        "match": 525762438,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-05"
     },
     {
       "profile_id": 12989767,
@@ -246,14 +241,14 @@
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1227,
+      "cur_1v1": 1242,
       "max_1v1": 1356,
       "cur_tg": 1186,
       "max_tg": 1227,
-      "last_1v1": "2026-12-04",
+      "last_1v1": "2026-12-05",
       "last_tg": "2026-11-10",
       "live": {
-        "match": 525762352,
+        "match": 525770090,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -322,7 +317,12 @@
       "cur_tg": 1371,
       "max_tg": 1396,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-05"
+      "last_1v1": "2026-12-05",
+      "live": {
+        "match": 525770058,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13222272,
