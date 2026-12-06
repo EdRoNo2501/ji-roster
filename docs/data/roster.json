@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T00:00:18Z",
+  "updated_at": "2026-12-06T00:15:12Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -70,12 +70,7 @@
       "cur_tg": 1454,
       "max_tg": 1508,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 525822291,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 1025121,
@@ -86,12 +81,7 @@
       "cur_tg": 1446,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-04",
-      "live": {
-        "match": 525822291,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-04"
     },
     {
       "profile_id": 3964428,
@@ -113,12 +103,7 @@
       "cur_tg": 1406,
       "max_tg": 1458,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-11-27",
-      "live": {
-        "match": 525822291,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-27"
     },
     {
       "profile_id": 2057662,
@@ -239,12 +224,18 @@
       "cur_tg": 1394,
       "max_tg": 1482,
       "last_tg": "2026-12-04",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 525822291,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-06-24"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1265,
+      "max_1v1": 1356,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 13190355,
@@ -256,22 +247,6 @@
       "max_tg": 1408,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-03"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1248,
-      "max_1v1": 1356,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-05",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 525820937,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10608499,
@@ -332,17 +307,12 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1055,
+      "cur_1v1": 1071,
       "max_1v1": 1120,
       "cur_tg": 1371,
       "max_tg": 1396,
       "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 525823232,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 13222272,
