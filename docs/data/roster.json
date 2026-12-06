@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T20:45:13Z",
+  "updated_at": "2026-12-06T21:00:16Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -48,7 +48,12 @@
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-12-05"
+      "last_1v1": "2026-12-05",
+      "live": {
+        "match": 526048452,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12876939,
@@ -100,15 +105,10 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1462,
       "max_1v1": 1462,
-      "cur_tg": 1406,
+      "cur_tg": 1389,
       "max_tg": 1458,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526041191,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 2057662,
@@ -193,15 +193,10 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1375,
+      "cur_tg": 1358,
       "max_tg": 1552,
-      "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 526041191,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
@@ -253,15 +248,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1249,
       "max_1v1": 1249,
-      "cur_tg": 1284,
+      "cur_tg": 1270,
       "max_tg": 1408,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-03",
-      "live": {
-        "match": 526041191,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 10608499,
