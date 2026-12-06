@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T04:00:17Z",
+  "updated_at": "2026-12-06T04:15:12Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -72,7 +72,7 @@
       "last_tg": "2026-12-06",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525861585,
+        "match": 525867683,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -171,22 +171,6 @@
       "last_1v1": "2026-12-05"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1329,
-      "max_1v1": 1356,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 525865594,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -198,6 +182,22 @@
       "last_tg": "2026-11-17"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1312,
+      "max_1v1": 1356,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 525866120,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "tag": "JAGR | GoodByeWorld",
@@ -206,7 +206,13 @@
       "cur_tg": 1375,
       "max_tg": 1552,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 525866347,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "GoodByeWorld"
+      }
     },
     {
       "profile_id": 13026074,
@@ -360,7 +366,12 @@
       "cur_tg": 1122,
       "max_tg": 1122,
       "last_1v1": "2026-11-24",
-      "last_tg": "2026-10-24"
+      "last_tg": "2026-10-24",
+      "live": {
+        "match": 525867855,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 9357272,
