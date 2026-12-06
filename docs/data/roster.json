@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T17:00:16Z",
+  "updated_at": "2026-12-06T17:15:12Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -204,15 +204,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1193,
+      "cur_tg": 1176,
       "max_tg": 1313,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 525990386,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 12573559,
