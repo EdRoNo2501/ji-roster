@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T05:00:19Z",
+  "updated_at": "2026-12-06T05:45:11Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -41,14 +41,14 @@
       "profile_id": 12953298,
       "tag": "Arthur King MX",
       "clan": "JAGR",
-      "cur_1v1": 1296,
+      "cur_1v1": 1313,
       "max_1v1": 1356,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-06",
       "last_tg": "2026-11-10",
       "live": {
-        "match": 525874033,
+        "match": 525881562,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
