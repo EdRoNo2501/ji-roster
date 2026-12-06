@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-06T01:45:11Z",
+  "updated_at": "2026-12-06T02:30:14Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -39,14 +39,14 @@
       "profile_id": 10369585,
       "tag": "GastonWick",
       "clan": "JAGR",
-      "cur_1v1": 1384,
+      "cur_1v1": 1370,
       "max_1v1": 1416,
       "cur_tg": 1507,
       "max_tg": 1507,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-04",
+      "last_1v1": "2026-12-06",
       "live": {
-        "match": 525841683,
+        "match": 525847568,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
