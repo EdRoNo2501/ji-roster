@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-06T01:00:22Z",
+  "updated_at": "2026-12-06T01:30:14Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -38,10 +38,15 @@
       "clan": "JAGR",
       "cur_1v1": 1071,
       "max_1v1": 1120,
-      "cur_tg": 1371,
+      "cur_tg": 1390,
       "max_tg": 1396,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 525838463,
+        "game": "Team Empire Wars",
+        "format": "3v3"
+      }
     }
   ],
   "show_top": 15

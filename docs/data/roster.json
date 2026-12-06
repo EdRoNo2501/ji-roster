@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T01:15:12Z",
+  "updated_at": "2026-12-06T01:30:14Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -78,10 +78,15 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1446,
+      "cur_tg": 1463,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-04"
+      "last_tg": "2026-12-06",
+      "live": {
+        "match": 525838463,
+        "game": "Team Empire Wars",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3964428,
@@ -89,10 +94,15 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1512,
       "max_1v1": 1676,
-      "cur_tg": 1438,
+      "cur_tg": 1455,
       "max_tg": 1721,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-11-27"
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-11-27",
+      "live": {
+        "match": 525838463,
+        "game": "Team Empire Wars",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 10037286,
@@ -172,6 +182,17 @@
       "last_tg": "2026-11-17"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1316,
+      "max_1v1": 1356,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-11-10"
+    },
+    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "tag": "JAGR | GoodByeWorld",
@@ -192,22 +213,6 @@
       "max_tg": 1313,
       "last_tg": "2026-12-05",
       "last_1v1": "2026-11-01"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1298,
-      "max_1v1": 1356,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-06",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 525835233,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12573559,
@@ -314,10 +319,15 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1071,
       "max_1v1": 1120,
-      "cur_tg": 1371,
+      "cur_tg": 1390,
       "max_tg": 1396,
-      "last_tg": "2026-12-05",
-      "last_1v1": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 525838463,
+        "game": "Team Empire Wars",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13222272,
