@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T04:15:12Z",
+  "updated_at": "2026-12-06T04:30:15Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -72,7 +72,7 @@
       "last_tg": "2026-12-06",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525867683,
+        "match": 525868262,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -144,22 +144,6 @@
       "last_1v1": "2026-12-06"
     },
     {
-      "profile_id": 12950375,
-      "country": "México",
-      "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1357,
-      "max_1v1": 1401,
-      "cur_tg": 1339,
-      "max_tg": 1475,
-      "last_tg": "2026-12-02",
-      "last_1v1": "2026-11-13",
-      "live": {
-        "match": 525863656,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
@@ -169,6 +153,17 @@
       "max_tg": 1419,
       "last_tg": "2026-09-24",
       "last_1v1": "2026-12-05"
+    },
+    {
+      "profile_id": 12950375,
+      "country": "México",
+      "tag": "JAGR | TheButterfly_Effect",
+      "cur_1v1": 1354,
+      "max_1v1": 1401,
+      "cur_tg": 1339,
+      "max_tg": 1475,
+      "last_tg": "2026-12-02",
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 1835814,

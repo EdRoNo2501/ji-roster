@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-06T04:15:12Z",
+  "updated_at": "2026-12-06T04:30:15Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -30,17 +30,12 @@
       "profile_id": 12950375,
       "tag": "TheButterfly_Effect",
       "clan": "JAGR",
-      "cur_1v1": 1357,
+      "cur_1v1": 1354,
       "max_1v1": 1401,
       "cur_tg": 1339,
       "max_tg": 1475,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-11-13",
-      "live": {
-        "match": 525863656,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 12953298,
