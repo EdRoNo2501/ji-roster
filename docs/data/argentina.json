@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-06T21:15:12Z",
+  "updated_at": "2026-12-06T21:30:19Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -56,8 +56,8 @@
       "last_tg": "2026-12-05",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 526052212,
-        "game": "Team Empire Wars",
+        "match": 526054694,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },

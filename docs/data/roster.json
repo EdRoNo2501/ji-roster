@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T21:15:12Z",
+  "updated_at": "2026-12-06T21:30:19Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -43,17 +43,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1861,
+      "cur_1v1": 1874,
       "max_1v1": 1894,
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-12-05",
-      "live": {
-        "match": 526048452,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 12876939,
@@ -88,8 +83,8 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-06",
       "live": {
-        "match": 526052212,
-        "game": "Team Empire Wars",
+        "match": 526054694,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -115,8 +110,8 @@
       "last_tg": "2026-12-06",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 526052212,
-        "game": "Team Empire Wars",
+        "match": 526054694,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -263,8 +258,8 @@
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-06",
       "live": {
-        "match": 526052212,
-        "game": "Team Empire Wars",
+        "match": 526054694,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -312,8 +307,8 @@
       "last_tg": "2026-12-05",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 526052212,
-        "game": "Team Empire Wars",
+        "match": 526054694,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
