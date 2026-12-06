@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-06T04:30:15Z",
+  "updated_at": "2026-12-06T04:45:12Z",
   "baseline": {
     "taken_at": "2026-12-05T14:00:18Z",
     "ranks": {
@@ -72,9 +72,9 @@
       "last_tg": "2026-12-06",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 525868262,
+        "match": 525871955,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -201,13 +201,7 @@
       "cur_tg": 1375,
       "max_tg": 1552,
       "last_tg": "2026-12-03",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 525866347,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "GoodByeWorld"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
@@ -353,22 +347,6 @@
       "last_1v1": "2026-11-02"
     },
     {
-      "profile_id": 12820653,
-      "country": "Colombia",
-      "tag": "JAGR | Ojimenezg87",
-      "cur_1v1": 776,
-      "max_1v1": 1040,
-      "cur_tg": 1122,
-      "max_tg": 1122,
-      "last_1v1": "2026-11-24",
-      "last_tg": "2026-10-24",
-      "live": {
-        "match": 525867855,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 9357272,
       "country": "México",
       "tag": "JAGR | mauricio",
@@ -378,6 +356,17 @@
       "max_tg": 963,
       "last_tg": "2026-11-01",
       "last_1v1": "2026-11-20"
+    },
+    {
+      "profile_id": 12820653,
+      "country": "Colombia",
+      "tag": "JAGR | Ojimenezg87",
+      "cur_1v1": 759,
+      "max_1v1": 1040,
+      "cur_tg": 1122,
+      "max_tg": 1122,
+      "last_1v1": "2026-12-06",
+      "last_tg": "2026-10-24"
     },
     {
       "profile_id": 2861536,
