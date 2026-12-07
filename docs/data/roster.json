@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-07T20:45:13Z",
+  "updated_at": "2026-12-07T21:00:18Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -48,12 +48,7 @@
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-12-07",
-      "live": {
-        "match": 526257654,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-07"
     },
     {
       "profile_id": 12876939,
@@ -86,7 +81,12 @@
       "cur_tg": 1451,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526264190,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3964428,
@@ -97,7 +97,12 @@
       "cur_tg": 1459,
       "max_tg": 1721,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-11-27"
+      "last_1v1": "2026-11-27",
+      "live": {
+        "match": 526264190,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 10037286,
@@ -108,7 +113,12 @@
       "cur_tg": 1366,
       "max_tg": 1458,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526264190,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2057662,
@@ -163,12 +173,7 @@
       "cur_tg": 1354,
       "max_tg": 1475,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526257654,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 12953298,
@@ -244,7 +249,12 @@
       "cur_tg": 1407,
       "max_tg": 1482,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 526264190,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13190355,
@@ -255,7 +265,12 @@
       "cur_tg": 1269,
       "max_tg": 1408,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526264190,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12573559,
