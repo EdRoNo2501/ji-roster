@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-07T00:15:11Z",
+  "updated_at": "2026-12-07T00:30:13Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -83,9 +83,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-06",
       "live": {
-        "match": 526082905,
-        "game": "Unranked",
-        "format": "3v3"
+        "match": 526091377,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -136,14 +136,14 @@
       "profile_id": 10369585,
       "country": "Argentina",
       "tag": "JAGR | GastonWick",
-      "cur_1v1": 1383,
+      "cur_1v1": 1398,
       "max_1v1": 1416,
       "cur_tg": 1507,
       "max_tg": 1507,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-06",
+      "last_1v1": "2026-12-07",
       "live": {
-        "match": 526085076,
+        "match": 526090383,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -159,9 +159,9 @@
       "last_tg": "2026-12-02",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 526082905,
-        "game": "Unranked",
-        "format": "3v3"
+        "match": 526091377,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -184,7 +184,12 @@
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526091932,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
@@ -214,15 +219,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1159,
+      "cur_tg": 1175,
       "max_tg": 1313,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 526087398,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 12573559,
@@ -257,9 +257,9 @@
       "last_tg": "2026-12-04",
       "last_1v1": "2026-06-24",
       "live": {
-        "match": 526082905,
-        "game": "Unranked",
-        "format": "3v3"
+        "match": 526091377,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -271,12 +271,7 @@
       "cur_tg": 1257,
       "max_tg": 1408,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526082905,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 10608499,
@@ -322,9 +317,9 @@
       "last_tg": "2026-12-06",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 526082905,
-        "game": "Unranked",
-        "format": "3v3"
+        "match": 526091377,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -342,14 +337,14 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1054,
+      "cur_1v1": 1072,
       "max_1v1": 1120,
       "cur_tg": 1407,
       "max_tg": 1407,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-06",
+      "last_1v1": "2026-12-07",
       "live": {
-        "match": 526084509,
+        "match": 526091084,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
