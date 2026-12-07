@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-07T01:00:19Z",
+  "updated_at": "2026-12-07T01:15:12Z",
   "baseline": {
     "taken_at": "2026-12-06T14:00:16Z",
     "ranks": {
@@ -78,15 +78,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1440,
+      "cur_tg": 1451,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-06",
-      "live": {
-        "match": 526091377,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07"
     },
     {
       "profile_id": 3964428,
@@ -149,15 +144,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1354,
       "max_1v1": 1401,
-      "cur_tg": 1339,
+      "cur_tg": 1354,
       "max_tg": 1475,
-      "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526091377,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 12953298,
@@ -174,14 +164,14 @@
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
-      "cur_1v1": 1324,
+      "cur_1v1": 1342,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-06",
+      "last_1v1": "2026-12-07",
       "live": {
-        "match": 526091932,
+        "match": 526097511,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -252,15 +242,10 @@
       "tag": "JAGR | Themoeplay",
       "cur_1v1": 1266,
       "max_1v1": 1267,
-      "cur_tg": 1394,
+      "cur_tg": 1407,
       "max_tg": 1482,
-      "last_tg": "2026-12-04",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 526091377,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-06-24"
     },
     {
       "profile_id": 13190355,
@@ -312,15 +297,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1370,
+      "cur_tg": 1384,
       "max_tg": 1446,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 526091377,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-07",
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
