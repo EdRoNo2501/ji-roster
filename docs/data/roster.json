@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-07T21:30:15Z",
+  "updated_at": "2026-12-07T22:00:19Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -50,9 +50,9 @@
       "last_tg": "2026-11-29",
       "last_1v1": "2026-12-07",
       "live": {
-        "match": 526270255,
+        "match": 526277678,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -88,9 +88,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-07",
       "live": {
-        "match": 526270255,
+        "match": 526277678,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -104,9 +104,9 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-11-27",
       "live": {
-        "match": 526270255,
+        "match": 526277678,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -118,12 +118,7 @@
       "cur_tg": 1366,
       "max_tg": 1458,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526270255,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 2057662,
@@ -191,9 +186,9 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 526270255,
+        "match": 526277678,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -249,12 +244,7 @@
       "cur_tg": 1407,
       "max_tg": 1482,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 526270255,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-06-24"
     },
     {
       "profile_id": 13190355,
@@ -267,9 +257,9 @@
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-07",
       "live": {
-        "match": 526270255,
+        "match": 526277678,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
