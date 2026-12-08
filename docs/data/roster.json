@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T22:30:15Z",
+  "updated_at": "2026-12-08T23:00:25Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:21Z",
     "ranks": {
@@ -59,7 +59,12 @@
       "cur_tg": 1351,
       "max_tg": 1570,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-05"
+      "last_tg": "2026-12-05",
+      "live": {
+        "match": 526513217,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -83,7 +88,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-08",
       "live": {
-        "match": 526506174,
+        "match": 526513149,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -97,7 +102,12 @@
       "cur_tg": 1467,
       "max_tg": 1721,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-27"
+      "last_1v1": "2026-11-27",
+      "live": {
+        "match": 526513149,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10037286,
@@ -110,7 +120,7 @@
       "last_tg": "2026-12-08",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 526506174,
+        "match": 526513149,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -137,7 +147,7 @@
       "last_tg": "2026-12-02",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 526506174,
+        "match": 526513149,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -272,7 +282,12 @@
       "cur_tg": 1269,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-07"
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526513149,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12573559,
@@ -307,7 +322,7 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 526506174,
+        "match": 526513149,
         "game": "Unranked",
         "format": "4v4"
       }
