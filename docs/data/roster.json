@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T02:30:13Z",
+  "updated_at": "2026-12-08T02:45:11Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -209,15 +209,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1127,
+      "cur_tg": 1146,
       "max_tg": 1313,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 526321780,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 761809,
@@ -278,7 +273,7 @@
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1202,
+      "cur_1v1": 1185,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
