@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T21:45:12Z",
+  "updated_at": "2026-12-08T22:00:17Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:21Z",
     "ranks": {
@@ -43,7 +43,7 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1816,
+      "cur_1v1": 1839,
       "max_1v1": 1894,
       "cur_tg": 1446,
       "max_tg": 1638,
@@ -83,14 +83,14 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1431,
+      "cur_tg": 1441,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-08",
       "live": {
-        "match": 526498137,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 526501729,
+        "game": "Unranked",
+        "format": "1v1"
       }
     },
     {
@@ -146,7 +146,12 @@
       "cur_tg": 1507,
       "max_tg": 1507,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-08"
+      "last_1v1": "2026-12-08",
+      "live": {
+        "match": 526502008,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12950375,
@@ -187,15 +192,10 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1296,
+      "cur_tg": 1310,
       "max_tg": 1552,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 526498137,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
@@ -231,22 +231,6 @@
       "last_1v1": "2026-06-24"
     },
     {
-      "profile_id": 13190355,
-      "country": "México",
-      "tag": "JAGR_Soyuncacahuate",
-      "cur_1v1": 1249,
-      "max_1v1": 1249,
-      "cur_tg": 1269,
-      "max_tg": 1408,
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-07",
-      "live": {
-        "match": 526498400,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12722759,
       "country": "Perú",
       "tag": "JAGR | STYLORD",
@@ -256,6 +240,22 @@
       "max_tg": 1426,
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-08"
+    },
+    {
+      "profile_id": 13190355,
+      "country": "México",
+      "tag": "JAGR_Soyuncacahuate",
+      "cur_1v1": 1234,
+      "max_1v1": 1249,
+      "cur_tg": 1269,
+      "max_tg": 1408,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-07",
+      "live": {
+        "match": 526503729,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -318,15 +318,10 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1246,
+      "cur_tg": 1261,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526498137,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 13222272,
@@ -348,7 +343,12 @@
       "cur_tg": 1407,
       "max_tg": 1407,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-08"
+      "last_1v1": "2026-12-08",
+      "live": {
+        "match": 526501449,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13081631,
