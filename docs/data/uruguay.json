@@ -1,6 +1,6 @@
 {
   "name": "Uruguay",
-  "updated_at": "2026-12-08T02:15:12Z",
+  "updated_at": "2026-12-08T03:00:20Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -15,15 +15,10 @@
       "clan": "JAGR",
       "cur_1v1": 1462,
       "max_1v1": 1462,
-      "cur_tg": 1367,
+      "cur_tg": 1385,
       "max_tg": 1458,
       "last_tg": "2026-12-08",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526319025,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-06"
     }
   ],
   "show_top": 15
