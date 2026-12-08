@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T14:00:21Z",
+  "updated_at": "2026-12-08T14:15:21Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:21Z",
     "ranks": {
@@ -193,7 +193,7 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-09-20",
       "live": {
-        "match": 526405117,
+        "match": 526408099,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "GoodByeWorld"
@@ -304,12 +304,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1278,
+      "cur_tg": 1264,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-04",
+      "last_tg": "2026-12-08",
       "live": {
-        "match": 526405117,
+        "match": 526408099,
         "game": "Team Random Map",
         "format": "4v4"
       }
