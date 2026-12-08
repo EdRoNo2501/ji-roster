@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T22:00:17Z",
+  "updated_at": "2026-12-08T22:15:13Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:21Z",
     "ranks": {
@@ -50,7 +50,7 @@
       "last_tg": "2026-11-29",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 526500391,
+        "match": 526504318,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -86,12 +86,7 @@
       "cur_tg": 1441,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526501729,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 3964428,
@@ -127,6 +122,17 @@
       "last_1v1": "2026-11-08"
     },
     {
+      "profile_id": 10369585,
+      "country": "Argentina",
+      "tag": "JAGR | GastonWick",
+      "cur_1v1": 1413,
+      "max_1v1": 1418,
+      "cur_tg": 1507,
+      "max_tg": 1507,
+      "last_tg": "2026-12-02",
+      "last_1v1": "2026-12-08"
+    },
+    {
       "profile_id": 13258119,
       "country": "Colombia",
       "tag": "JAGR | juankof",
@@ -136,22 +142,6 @@
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-04"
-    },
-    {
-      "profile_id": 10369585,
-      "country": "Argentina",
-      "tag": "JAGR | GastonWick",
-      "cur_1v1": 1400,
-      "max_1v1": 1418,
-      "cur_tg": 1507,
-      "max_tg": 1507,
-      "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526502008,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12950375,
@@ -338,17 +328,12 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 998,
+      "cur_1v1": 1013,
       "max_1v1": 1120,
       "cur_tg": 1407,
       "max_tg": 1407,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526501449,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 13081631,
