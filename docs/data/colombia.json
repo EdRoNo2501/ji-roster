@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-08T14:15:21Z",
+  "updated_at": "2026-12-08T14:45:12Z",
   "baseline": {
     "taken_at": "2026-12-08T14:00:21Z",
     "ranks": {
@@ -65,15 +65,10 @@
       "clan": "JAGR",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1264,
+      "cur_tg": 1253,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 526408099,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 13081631,
