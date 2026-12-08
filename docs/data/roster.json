@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-08T01:00:18Z",
+  "updated_at": "2026-12-08T01:15:15Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -43,17 +43,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1869,
+      "cur_1v1": 1857,
       "max_1v1": 1894,
       "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-11-29",
-      "last_1v1": "2026-12-07",
-      "live": {
-        "match": 526309226,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 12876939,
@@ -141,17 +136,12 @@
       "profile_id": 10369585,
       "country": "Argentina",
       "tag": "JAGR | GastonWick",
-      "cur_1v1": 1387,
+      "cur_1v1": 1400,
       "max_1v1": 1418,
       "cur_tg": 1507,
       "max_tg": 1507,
       "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526306808,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 1981408,
@@ -214,12 +204,12 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1160,
+      "cur_tg": 1146,
       "max_tg": 1313,
-      "last_tg": "2026-12-07",
+      "last_tg": "2026-12-08",
       "last_1v1": "2026-11-01",
       "live": {
-        "match": 526308057,
+        "match": 526310220,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -327,14 +317,14 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1060,
+      "cur_1v1": 1045,
       "max_1v1": 1120,
       "cur_tg": 1407,
       "max_tg": 1407,
       "last_tg": "2026-12-06",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 526305343,
+        "match": 526310120,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
