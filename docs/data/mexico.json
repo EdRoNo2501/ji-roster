@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-08T00:00:19Z",
+  "updated_at": "2026-12-08T00:15:11Z",
   "baseline": {
     "taken_at": "2026-12-07T14:00:27Z",
     "ranks": {
@@ -27,22 +27,6 @@
       "last_1v1": "2026-12-07"
     },
     {
-      "profile_id": 12953298,
-      "tag": "Arthur King MX",
-      "clan": "JAGR",
-      "cur_1v1": 1385,
-      "max_1v1": 1385,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-07",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 526299062,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12950375,
       "tag": "TheButterfly_Effect",
       "clan": "JAGR",
@@ -52,6 +36,17 @@
       "max_tg": 1475,
       "last_tg": "2026-12-07",
       "last_1v1": "2026-12-06"
+    },
+    {
+      "profile_id": 12953298,
+      "tag": "Arthur King MX",
+      "clan": "JAGR",
+      "cur_1v1": 1354,
+      "max_1v1": 1385,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 13190355,
