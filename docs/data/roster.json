@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-09T16:15:12Z",
+  "updated_at": "2026-12-09T17:00:21Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -260,22 +260,6 @@
       "last_tg": "2026-12-07"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1181,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-09",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 526646388,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 4229230,
       "country": "México",
       "tag": "JAGR | xKensyt",
@@ -285,6 +269,22 @@
       "max_tg": 1127,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-10-13"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1165,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 526652010,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13067703,
