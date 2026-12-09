@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-09T21:00:18Z",
+  "updated_at": "2026-12-09T21:15:13Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -78,12 +78,12 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1374,
+      "cur_tg": 1390,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526700804,
+        "match": 526704209,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -138,12 +138,12 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1402,
       "max_1v1": 1439,
-      "cur_tg": 1390,
+      "cur_tg": 1406,
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526700804,
+        "match": 526704209,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -165,12 +165,12 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1337,
       "max_1v1": 1401,
-      "cur_tg": 1299,
+      "cur_tg": 1317,
       "max_tg": 1475,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-12-09",
       "live": {
-        "match": 526700804,
+        "match": 526704209,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -195,7 +195,12 @@
       "cur_tg": 1265,
       "max_tg": 1552,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 526701311,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13026074,
@@ -280,12 +285,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1257,
+      "cur_tg": 1277,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526700804,
+        "match": 526704209,
         "game": "Team Random Map",
         "format": "4v4"
       }
