@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-09T20:15:14Z",
+  "updated_at": "2026-12-09T20:30:16Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -24,9 +24,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526689041,
-        "game": "Quick Play Team Random Map",
-        "format": "2v2"
+        "match": 526693881,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
