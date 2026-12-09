@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-09T22:30:17Z",
+  "updated_at": "2026-12-09T23:00:25Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -64,12 +64,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1281,
+      "cur_tg": 1300,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526717473,
+        "match": 526721832,
         "game": "Team Random Map",
         "format": "4v4"
       }
