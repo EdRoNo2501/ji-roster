@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-09T22:00:26Z",
+  "updated_at": "2026-12-09T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -78,15 +78,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1377,
+      "cur_tg": 1388,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526711059,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 3964428,
@@ -97,7 +92,12 @@
       "cur_tg": 1430,
       "max_tg": 1721,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-12-09"
+      "last_1v1": "2026-12-09",
+      "live": {
+        "match": 526717473,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10037286,
@@ -108,7 +108,12 @@
       "cur_tg": 1351,
       "max_tg": 1458,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-12-06"
+      "last_1v1": "2026-12-06",
+      "live": {
+        "match": 526717473,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -138,15 +143,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1402,
       "max_1v1": 1439,
-      "cur_tg": 1392,
+      "cur_tg": 1402,
       "max_tg": 1483,
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526711059,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 1981408,
@@ -165,15 +165,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1337,
       "max_1v1": 1401,
-      "cur_tg": 1306,
+      "cur_tg": 1319,
       "max_tg": 1475,
       "last_tg": "2026-12-09",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526711059,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 1835814,
@@ -228,7 +223,12 @@
       "cur_tg": 1407,
       "max_tg": 1482,
       "last_tg": "2026-12-07",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 526717473,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12722759,
@@ -280,12 +280,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1267,
+      "cur_tg": 1281,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-09",
       "live": {
-        "match": 526711059,
+        "match": 526717473,
         "game": "Team Random Map",
         "format": "4v4"
       }
