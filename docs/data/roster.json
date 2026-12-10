@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T01:30:14Z",
+  "updated_at": "2026-12-10T01:45:15Z",
   "baseline": {
     "taken_at": "2026-12-09T14:00:32Z",
     "ranks": {
@@ -43,12 +43,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1814,
+      "cur_1v1": 1800,
       "max_1v1": 1894,
       "cur_tg": 1461,
       "max_tg": 1638,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09"
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 12876939,
@@ -70,7 +70,12 @@
       "cur_tg": 1467,
       "max_tg": 1508,
       "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 526743237,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1025121,
@@ -150,22 +155,6 @@
       "last_1v1": "2026-12-09"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1333,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526744627,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -175,6 +164,17 @@
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1316,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 13013041,
@@ -309,6 +309,17 @@
       "last_tg": "2026-12-08"
     },
     {
+      "profile_id": 13505523,
+      "country": "Venezuela",
+      "tag": "JAGR | Mazzei10",
+      "cur_1v1": 1042,
+      "max_1v1": 1120,
+      "cur_tg": 1407,
+      "max_tg": 1407,
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-10"
+    },
+    {
       "profile_id": 13222272,
       "country": "Argentina",
       "tag": "JAGR | Dr. Xeneize",
@@ -318,22 +329,6 @@
       "max_tg": 1206,
       "last_tg": "2026-10-24",
       "last_1v1": "2026-11-23"
-    },
-    {
-      "profile_id": 13505523,
-      "country": "Venezuela",
-      "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1027,
-      "max_1v1": 1120,
-      "cur_tg": 1407,
-      "max_tg": 1407,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526743647,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13081631,
