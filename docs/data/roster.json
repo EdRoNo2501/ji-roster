@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T23:30:16Z",
+  "updated_at": "2026-12-10T23:45:12Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -43,12 +43,17 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1793,
+      "cur_1v1": 1781,
       "max_1v1": 1894,
       "cur_tg": 1474,
       "max_tg": 1638,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-10"
+      "last_1v1": "2026-12-10",
+      "live": {
+        "match": 526928748,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12876939,
@@ -81,7 +86,12 @@
       "cur_tg": 1417,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526927319,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3964428,
@@ -92,7 +102,12 @@
       "cur_tg": 1499,
       "max_tg": 1721,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09"
+      "last_1v1": "2026-12-09",
+      "live": {
+        "match": 526927319,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10037286,
@@ -122,15 +137,10 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1519,
+      "cur_tg": 1503,
       "max_tg": 1519,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526926133,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 13258119,
