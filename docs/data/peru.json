@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T21:45:13Z",
+  "updated_at": "2026-12-10T22:15:12Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -21,6 +21,12 @@
       "max_1v1": 1548,
       "cur_tg": 1417,
       "max_tg": 1502,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-10",
       "live": {
@@ -37,8 +43,14 @@
       "max_1v1": 1676,
       "cur_tg": 1499,
       "max_tg": 1721,
-      "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 13026074,
@@ -48,8 +60,14 @@
       "max_1v1": 1303,
       "cur_tg": 1170,
       "max_tg": 1313,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-01"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-01",
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 12722759,
@@ -59,6 +77,12 @@
       "max_1v1": 1470,
       "cur_tg": 1328,
       "max_tg": 1426,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-10"
     },
@@ -70,6 +94,12 @@
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-11-13"
     }

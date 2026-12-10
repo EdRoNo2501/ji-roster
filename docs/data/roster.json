@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T22:00:16Z",
+  "updated_at": "2026-12-10T22:15:12Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -47,8 +47,14 @@
       "max_1v1": 1894,
       "cur_tg": 1474,
       "max_tg": 1638,
-      "last_tg": "2026-12-10",
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-10",
       "live": {
         "match": 526913013,
         "game": "1v1 Random Map",
@@ -63,6 +69,12 @@
       "max_1v1": 1768,
       "cur_tg": 1408,
       "max_tg": 1570,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-10"
     },
@@ -74,8 +86,14 @@
       "max_1v1": 1739,
       "cur_tg": 1467,
       "max_tg": 1508,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-02"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-02",
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 1025121,
@@ -85,6 +103,12 @@
       "max_1v1": 1548,
       "cur_tg": 1417,
       "max_tg": 1502,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-10",
       "live": {
@@ -101,8 +125,14 @@
       "max_1v1": 1676,
       "cur_tg": 1499,
       "max_tg": 1721,
-      "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-09",
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 10037286,
@@ -112,8 +142,14 @@
       "max_1v1": 1462,
       "cur_tg": 1352,
       "max_tg": 1458,
-      "last_tg": "2026-12-10",
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-06",
+      "last_tg": "2026-12-10",
       "live": {
         "match": 526909230,
         "game": "Unranked",
@@ -128,8 +164,14 @@
       "max_1v1": 1421,
       "cur_tg": 1285,
       "max_tg": 1434,
-      "last_tg": "2026-11-20",
-      "last_1v1": "2026-11-08"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-08",
+      "last_tg": "2026-11-20"
     },
     {
       "profile_id": 10369585,
@@ -139,8 +181,14 @@
       "max_1v1": 1418,
       "cur_tg": 1507,
       "max_tg": 1507,
-      "last_tg": "2026-12-02",
-      "last_1v1": "2026-12-08"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-08",
+      "last_tg": "2026-12-02"
     },
     {
       "profile_id": 13258119,
@@ -150,6 +198,12 @@
       "max_1v1": 1439,
       "cur_tg": 1384,
       "max_tg": 1483,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-04",
       "last_tg": "2026-12-10",
       "live": {
@@ -166,8 +220,14 @@
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
-      "last_tg": "2026-09-24",
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
+      "last_tg": "2026-09-24",
       "live": {
         "match": 526916486,
         "game": "1v1 Random Map",
@@ -182,6 +242,12 @@
       "max_1v1": 1375,
       "cur_tg": 1337,
       "max_tg": 1398,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
     },
@@ -193,8 +259,14 @@
       "max_1v1": 1401,
       "cur_tg": 1319,
       "max_tg": 1475,
-      "last_tg": "2026-12-09",
-      "last_1v1": "2026-12-10"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 13013041,
@@ -204,8 +276,14 @@
       "max_1v1": 1341,
       "cur_tg": 1279,
       "max_tg": 1552,
-      "last_tg": "2026-12-09",
-      "last_1v1": "2026-09-20"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-09-20",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 13026074,
@@ -215,8 +293,14 @@
       "max_1v1": 1303,
       "cur_tg": 1170,
       "max_tg": 1313,
-      "last_tg": "2026-12-08",
-      "last_1v1": "2026-11-01"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-01",
+      "last_tg": "2026-12-08"
     },
     {
       "profile_id": 12953298,
@@ -226,6 +310,12 @@
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-11-10"
     },
@@ -237,8 +327,14 @@
       "max_1v1": 1267,
       "cur_tg": 1435,
       "max_tg": 1482,
-      "last_tg": "2026-12-09",
-      "last_1v1": "2026-06-24"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-06-24",
+      "last_tg": "2026-12-09"
     },
     {
       "profile_id": 12722759,
@@ -248,6 +344,12 @@
       "max_1v1": 1470,
       "cur_tg": 1328,
       "max_tg": 1426,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-10"
     },
@@ -259,6 +361,12 @@
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-11-13"
     },
@@ -270,8 +378,14 @@
       "max_1v1": 1223,
       "cur_tg": 1399,
       "max_tg": 1412,
-      "last_tg": "2026-11-25",
-      "last_1v1": "2026-11-17"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-17",
+      "last_tg": "2026-11-25"
     },
     {
       "profile_id": 13087608,
@@ -281,8 +395,14 @@
       "max_1v1": 1218,
       "cur_tg": 1330,
       "max_tg": 1352,
-      "last_tg": "2026-11-05",
-      "last_1v1": "2026-08-29"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-08-29",
+      "last_tg": "2026-11-05"
     },
     {
       "profile_id": 13190355,
@@ -292,6 +412,12 @@
       "max_1v1": 1249,
       "cur_tg": 1352,
       "max_tg": 1408,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-10",
       "live": {
@@ -308,6 +434,12 @@
       "max_1v1": 1186,
       "cur_tg": 1051,
       "max_tg": 1127,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-02",
       "last_tg": "2026-10-13"
     },
@@ -319,8 +451,14 @@
       "max_1v1": 1158,
       "cur_tg": 1384,
       "max_tg": 1446,
-      "last_tg": "2026-12-07",
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-11-11",
+      "last_tg": "2026-12-07",
       "live": {
         "match": 526909230,
         "game": "Unranked",
@@ -335,6 +473,12 @@
       "max_1v1": 1213,
       "cur_tg": 1261,
       "max_tg": 1415,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-08"
     },
@@ -346,8 +490,14 @@
       "max_1v1": 1120,
       "cur_tg": 1407,
       "max_tg": 1407,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-10"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-12-10",
+      "last_tg": "2026-12-06"
     },
     {
       "profile_id": 13222272,
@@ -357,8 +507,14 @@
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
-      "last_tg": "2026-10-24",
-      "last_1v1": "2026-11-23"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-23",
+      "last_tg": "2026-10-24"
     },
     {
       "profile_id": 13081631,
@@ -368,8 +524,14 @@
       "max_1v1": 985,
       "cur_tg": 1144,
       "max_tg": 1144,
-      "last_tg": "2026-11-15",
-      "last_1v1": "2026-11-02"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-02",
+      "last_tg": "2026-11-15"
     },
     {
       "profile_id": 12820653,
@@ -379,6 +541,12 @@
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-10-24"
     },
@@ -390,8 +558,14 @@
       "max_1v1": 808,
       "cur_tg": 944,
       "max_tg": 963,
-      "last_tg": "2026-11-01",
-      "last_1v1": "2026-11-20"
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
+      "last_1v1": "2026-11-20",
+      "last_tg": "2026-11-01"
     },
     {
       "profile_id": 2861536,
@@ -401,8 +575,14 @@
       "max_1v1": 1180,
       "cur_tg": 1189,
       "max_tg": 1343,
-      "last_tg": "2026-06-27",
+      "stale": [
+        "cur_1v1",
+        "max_1v1",
+        "cur_tg",
+        "max_tg"
+      ],
       "last_1v1": "2026-02-24",
+      "last_tg": "2026-06-27",
       "inactive": true,
       "last_seen": "2026-06-27"
     }
