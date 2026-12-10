@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T20:45:13Z",
+  "updated_at": "2026-12-10T21:00:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -43,16 +43,16 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1783,
+      "cur_1v1": 1794,
       "max_1v1": 1894,
       "cur_tg": 1461,
       "max_tg": 1638,
       "last_tg": "2026-12-10",
       "last_1v1": "2026-12-10",
       "live": {
-        "match": 526898085,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 526903907,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -86,7 +86,12 @@
       "cur_tg": 1402,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526903907,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3964428,
@@ -155,6 +160,17 @@
       "last_tg": "2026-12-07"
     },
     {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1316,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-10"
+    },
+    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "tag": "JAGR | GoodByeWorld",
@@ -186,22 +202,6 @@
       "max_tg": 1475,
       "last_tg": "2026-12-09",
       "last_1v1": "2026-12-10"
-    },
-    {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1299,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526899974,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12953298,
@@ -278,7 +278,12 @@
       "cur_tg": 1335,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 526903907,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4229230,
