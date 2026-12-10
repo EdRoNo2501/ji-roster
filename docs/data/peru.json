@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-10T17:45:15Z",
+  "updated_at": "2026-12-10T18:00:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -24,9 +24,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-10",
       "live": {
-        "match": 526864434,
+        "match": 526867968,
         "game": "Team Random Map",
-        "format": "2v2",
+        "format": "4v4",
         "account": "Rojnar"
       }
     },
@@ -36,15 +36,10 @@
       "clan": "JAGR",
       "cur_1v1": 1530,
       "max_1v1": 1676,
-      "cur_tg": 1421,
+      "cur_tg": 1436,
       "max_tg": 1721,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526864462,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 13026074,
