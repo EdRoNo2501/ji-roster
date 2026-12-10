@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T18:45:12Z",
+  "updated_at": "2026-12-10T19:30:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -24,7 +24,12 @@
       "cur_tg": 1461,
       "max_tg": 1638,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-10"
+      "last_1v1": "2026-12-10",
+      "live": {
+        "match": 526885565,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12950375,
