@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T20:30:15Z",
+  "updated_at": "2026-12-10T20:45:13Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -83,15 +83,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1386,
+      "cur_tg": 1402,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526896533,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 3964428,
@@ -99,15 +94,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1530,
       "max_1v1": 1676,
-      "cur_tg": 1486,
+      "cur_tg": 1499,
       "max_tg": 1721,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526896533,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 10037286,
@@ -201,14 +191,14 @@
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
-      "cur_1v1": 1284,
+      "cur_1v1": 1299,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
       "last_1v1": "2026-12-10",
       "live": {
-        "match": 526896520,
+        "match": 526899974,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -285,15 +275,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1317,
+      "cur_tg": 1335,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-09",
-      "live": {
-        "match": 526896533,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 4229230,
