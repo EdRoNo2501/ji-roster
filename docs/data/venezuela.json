@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-10T22:15:12Z",
+  "updated_at": "2026-12-10T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -19,14 +19,8 @@
       "max_1v1": 1341,
       "cur_tg": 1279,
       "max_tg": 1552,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-09-20",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 10608499,
@@ -35,14 +29,8 @@
       "max_1v1": 1223,
       "cur_tg": 1399,
       "max_tg": 1412,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-11-17",
-      "last_tg": "2026-11-25"
+      "last_tg": "2026-11-25",
+      "last_1v1": "2026-11-17"
     },
     {
       "profile_id": 13505523,
@@ -52,14 +40,8 @@
       "max_1v1": 1120,
       "cur_tg": 1407,
       "max_tg": 1407,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-10",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-10"
     }
   ],
   "show_top": 15

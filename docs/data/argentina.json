@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-10T22:15:12Z",
+  "updated_at": "2026-12-10T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -21,14 +21,8 @@
       "max_1v1": 1739,
       "cur_tg": 1467,
       "max_tg": 1508,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-06"
+      "last_tg": "2026-12-06",
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 2057662,
@@ -38,14 +32,8 @@
       "max_1v1": 1421,
       "cur_tg": 1285,
       "max_tg": 1434,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-11-08",
-      "last_tg": "2026-11-20"
+      "last_tg": "2026-11-20",
+      "last_1v1": "2026-11-08"
     },
     {
       "profile_id": 10369585,
@@ -55,14 +43,8 @@
       "max_1v1": 1418,
       "cur_tg": 1507,
       "max_tg": 1507,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-02"
+      "last_tg": "2026-12-02",
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 13067703,
@@ -71,19 +53,8 @@
       "max_1v1": 1158,
       "cur_tg": 1384,
       "max_tg": 1446,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-11-11",
       "last_tg": "2026-12-07",
-      "live": {
-        "match": 526909230,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 13222272,
@@ -93,14 +64,8 @@
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-11-23",
-      "last_tg": "2026-10-24"
+      "last_tg": "2026-10-24",
+      "last_1v1": "2026-11-23"
     }
   ],
   "show_top": 15

@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-10T22:15:12Z",
+  "updated_at": "2026-12-10T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -23,12 +23,6 @@
       "max_1v1": 1768,
       "cur_tg": 1408,
       "max_tg": 1570,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-10"
     },
@@ -40,19 +34,8 @@
       "max_1v1": 1439,
       "cur_tg": 1384,
       "max_tg": 1483,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-04",
-      "last_tg": "2026-12-10",
-      "live": {
-        "match": 526909230,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-10"
     },
     {
       "profile_id": 1981408,
@@ -62,19 +45,8 @@
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-12-10",
       "last_tg": "2026-09-24",
-      "live": {
-        "match": 526916486,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 1835814,
@@ -84,12 +56,6 @@
       "max_1v1": 1375,
       "cur_tg": 1337,
       "max_tg": 1398,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
     },
@@ -101,12 +67,6 @@
       "max_1v1": 1213,
       "cur_tg": 1261,
       "max_tg": 1415,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-08"
     },
@@ -118,14 +78,8 @@
       "max_1v1": 985,
       "cur_tg": 1144,
       "max_tg": 1144,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-11-02",
-      "last_tg": "2026-11-15"
+      "last_tg": "2026-11-15",
+      "last_1v1": "2026-11-02"
     },
     {
       "profile_id": 12820653,
@@ -135,12 +89,6 @@
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
       "last_1v1": "2026-12-10",
       "last_tg": "2026-10-24"
     }

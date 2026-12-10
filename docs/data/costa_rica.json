@@ -1,6 +1,6 @@
 {
   "name": "Costa Rica",
-  "updated_at": "2026-12-10T22:15:12Z",
+  "updated_at": "2026-12-10T22:30:17Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -17,14 +17,8 @@
       "max_1v1": 1267,
       "cur_tg": 1435,
       "max_tg": 1482,
-      "stale": [
-        "cur_1v1",
-        "max_1v1",
-        "cur_tg",
-        "max_tg"
-      ],
-      "last_1v1": "2026-06-24",
-      "last_tg": "2026-12-09"
+      "last_tg": "2026-12-09",
+      "last_1v1": "2026-06-24"
     }
   ],
   "show_top": 15
