@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-10T17:00:19Z",
+  "updated_at": "2026-12-10T17:15:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -83,7 +83,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-10",
       "live": {
-        "match": 526858833,
+        "match": 526859684,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "Rojnar"
