@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-10T22:45:13Z",
+  "updated_at": "2026-12-10T23:30:16Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -19,17 +19,12 @@
       "profile_id": 12359161,
       "tag": "Virus",
       "clan": "JAGR",
-      "cur_1v1": 1778,
+      "cur_1v1": 1793,
       "max_1v1": 1894,
       "cur_tg": 1474,
       "max_tg": 1638,
       "last_tg": "2026-12-10",
-      "last_1v1": "2026-12-10",
-      "live": {
-        "match": 526919441,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-10"
     },
     {
       "profile_id": 12950375,
