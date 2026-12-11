@@ -1,6 +1,6 @@
 {
   "name": "Costa Rica",
-  "updated_at": "2026-12-11T02:15:13Z",
+  "updated_at": "2026-12-11T02:45:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -20,8 +20,8 @@
       "last_tg": "2026-12-09",
       "last_1v1": "2026-06-24",
       "live": {
-        "match": 526950060,
-        "game": "Unranked",
+        "match": 526956217,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     }
