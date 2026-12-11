@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-11T17:30:24Z",
+  "updated_at": "2026-12-11T18:15:13Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:24Z",
     "ranks": {
@@ -22,7 +22,13 @@
       "cur_tg": 1350,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 527074689,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 3964428,
@@ -66,7 +72,12 @@
       "cur_tg": 1328,
       "max_tg": 1426,
       "last_1v1": "2026-12-07",
-      "last_tg": "2026-12-10"
+      "last_tg": "2026-12-10",
+      "live": {
+        "match": 527076229,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
