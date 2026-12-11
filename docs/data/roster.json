@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-11T01:15:13Z",
+  "updated_at": "2026-12-11T01:30:14Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -78,15 +78,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1385,
+      "cur_tg": 1367,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 526939549,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-11"
     },
     {
       "profile_id": 3964428,
@@ -94,15 +89,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1530,
       "max_1v1": 1676,
-      "cur_tg": 1464,
+      "cur_tg": 1444,
       "max_tg": 1721,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-09",
-      "live": {
-        "match": 526939549,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-09"
     },
     {
       "profile_id": 10037286,
@@ -110,15 +100,10 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1462,
       "max_1v1": 1462,
-      "cur_tg": 1338,
+      "cur_tg": 1322,
       "max_tg": 1458,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 526939549,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-06"
     },
     {
       "profile_id": 2057662,
@@ -137,15 +122,10 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1485,
+      "cur_tg": 1465,
       "max_tg": 1519,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 526939549,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 13258119,
@@ -249,7 +229,12 @@
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-13"
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 526943473,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12722759,
