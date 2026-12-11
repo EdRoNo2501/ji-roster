@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-11T20:15:12Z",
+  "updated_at": "2026-12-11T20:30:14Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:24Z",
     "ranks": {
@@ -171,22 +171,6 @@
       "last_tg": "2026-12-07"
     },
     {
-      "profile_id": 12950375,
-      "country": "México",
-      "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1321,
-      "max_1v1": 1401,
-      "cur_tg": 1319,
-      "max_tg": 1475,
-      "last_tg": "2026-12-09",
-      "last_1v1": "2026-12-11",
-      "live": {
-        "match": 527098559,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "tag": "JAGR | GoodByeWorld",
@@ -196,6 +180,22 @@
       "max_tg": 1552,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-09-20"
+    },
+    {
+      "profile_id": 12950375,
+      "country": "México",
+      "tag": "JAGR | TheButterfly_Effect",
+      "cur_1v1": 1306,
+      "max_1v1": 1401,
+      "cur_tg": 1319,
+      "max_tg": 1475,
+      "last_tg": "2026-12-09",
+      "last_1v1": "2026-12-11",
+      "live": {
+        "match": 527102437,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13026074,
@@ -231,22 +231,6 @@
       "last_1v1": "2026-06-24"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1245,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 527098888,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12722759,
       "country": "Perú",
       "tag": "JAGR | STYLORD",
@@ -256,6 +240,22 @@
       "max_tg": 1426,
       "last_1v1": "2026-12-07",
       "last_tg": "2026-12-11"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1229,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 527103959,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
