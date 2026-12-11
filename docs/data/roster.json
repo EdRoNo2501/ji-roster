@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-11T02:00:20Z",
+  "updated_at": "2026-12-11T02:15:13Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -83,9 +83,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-11",
       "live": {
-        "match": 526945853,
+        "match": 526950060,
         "game": "Unranked",
-        "format": "2v2"
+        "format": "4v4"
       }
     },
     {
@@ -105,13 +105,13 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1462,
       "max_1v1": 1462,
-      "cur_tg": 1322,
+      "cur_tg": 1308,
       "max_tg": 1458,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-06",
       "live": {
-        "match": 526945839,
-        "game": "Team Random Map",
+        "match": 526950060,
+        "game": "Unranked",
         "format": "4v4"
       }
     },
@@ -225,9 +225,9 @@
       "last_tg": "2026-12-09",
       "last_1v1": "2026-06-24",
       "live": {
-        "match": 526945853,
+        "match": 526950060,
         "game": "Unranked",
-        "format": "2v2"
+        "format": "4v4"
       }
     },
     {
@@ -239,7 +239,12 @@
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-13"
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 526949853,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12722759,
@@ -272,7 +277,12 @@
       "cur_tg": 1330,
       "max_tg": 1352,
       "last_tg": "2026-11-05",
-      "last_1v1": "2026-08-29"
+      "last_1v1": "2026-08-29",
+      "live": {
+        "match": 526950060,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13190355,
