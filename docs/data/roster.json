@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-11T01:45:13Z",
+  "updated_at": "2026-12-11T02:00:20Z",
   "baseline": {
     "taken_at": "2026-12-10T14:00:19Z",
     "ranks": {
@@ -171,6 +171,17 @@
       "last_tg": "2026-12-07"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1318,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-11",
+      "last_tg": "2026-11-10"
+    },
+    {
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
@@ -204,22 +215,6 @@
       "last_1v1": "2026-11-01"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1301,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 526946076,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -239,17 +234,12 @@
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1246,
+      "cur_1v1": 1262,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 526946782,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-13"
     },
     {
       "profile_id": 12722759,
