@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-12T14:00:16Z",
+  "updated_at": "2026-12-12T20:00:15Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -66,6 +66,15 @@
       "max_tg": 1206,
       "last_tg": "2026-10-24",
       "last_1v1": "2026-11-23"
+    },
+    {
+      "profile_id": 12272061,
+      "tag": "12272061",
+      "cur_1v1": null,
+      "max_1v1": null,
+      "cur_tg": null,
+      "max_tg": null,
+      "inactive": true
     }
   ],
   "show_top": 15

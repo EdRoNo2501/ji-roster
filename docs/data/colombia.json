@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T18:30:14Z",
+  "updated_at": "2026-12-12T20:00:15Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -91,6 +91,15 @@
       "max_tg": 1122,
       "last_1v1": "2026-12-10",
       "last_tg": "2026-10-24"
+    },
+    {
+      "profile_id": 12577150,
+      "tag": "Gotont",
+      "cur_1v1": null,
+      "max_1v1": null,
+      "cur_tg": null,
+      "max_tg": null,
+      "inactive": true
     }
   ],
   "show_top": 15
