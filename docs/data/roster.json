@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T02:00:15Z",
+  "updated_at": "2026-12-12T02:15:11Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:24Z",
     "ranks": {
@@ -43,14 +43,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1773,
+      "cur_1v1": 1765,
       "max_1v1": 1894,
       "cur_tg": 1454,
       "max_tg": 1638,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-12",
       "live": {
-        "match": 527164228,
+        "match": 527167977,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -158,12 +158,17 @@
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
-      "cur_1v1": 1364,
+      "cur_1v1": 1379,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-11"
+      "last_1v1": "2026-12-12",
+      "live": {
+        "match": 527168296,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
@@ -210,6 +215,17 @@
       "last_1v1": "2026-11-01"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1274,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-11-10"
+    },
+    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -219,22 +235,6 @@
       "max_tg": 1482,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-06-24"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1257,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 527162281,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12722759,
