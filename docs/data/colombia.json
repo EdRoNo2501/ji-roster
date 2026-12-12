@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T20:15:14Z",
+  "updated_at": "2026-12-12T21:00:17Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -68,7 +68,12 @@
       "cur_tg": 1261,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-08"
+      "last_tg": "2026-12-08",
+      "live": {
+        "match": 527362845,
+        "game": "Team Empire Wars",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13081631,
