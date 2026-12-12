@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-12T21:00:17Z",
+  "updated_at": "2026-12-12T21:15:13Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -24,8 +24,8 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527362845,
-        "game": "Team Empire Wars",
+        "match": 527369981,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },

@@ -1,14 +1,15 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-12T21:00:17Z",
+  "updated_at": "2026-12-12T21:15:13Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
       "12989767": 1,
       "2057662": 2,
       "10369585": 3,
-      "13067703": 4,
-      "13222272": 5
+      "12272061": 4,
+      "13067703": 5,
+      "13222272": 6
     },
     "inactive": []
   },
@@ -22,7 +23,12 @@
       "cur_tg": 1479,
       "max_tg": 1508,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527369875,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2057662,
@@ -47,6 +53,17 @@
       "last_1v1": "2026-12-08"
     },
     {
+      "profile_id": 12272061,
+      "country": "Argentina",
+      "tag": "JAGR | SsSs",
+      "cur_1v1": 1400,
+      "max_1v1": 1400,
+      "cur_tg": 1325,
+      "max_tg": 1432,
+      "last_tg": "2026-12-12",
+      "last_1v1": "2026-11-06"
+    },
+    {
       "profile_id": 13067703,
       "tag": "JAGR fran",
       "cur_1v1": 1158,
@@ -66,16 +83,6 @@
       "max_tg": 1206,
       "last_tg": "2026-10-24",
       "last_1v1": "2026-11-23"
-    },
-    {
-      "profile_id": 12272061,
-      "country": "Argentina",
-      "tag": "JAGR | SsSs",
-      "cur_1v1": null,
-      "max_1v1": null,
-      "cur_tg": null,
-      "max_tg": null,
-      "inactive": true
     }
   ],
   "show_top": 15

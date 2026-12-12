@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T21:00:17Z",
+  "updated_at": "2026-12-12T21:15:13Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -9,30 +9,32 @@
       "12989767": 3,
       "1025121": 4,
       "3964428": 5,
-      "10037286": 6,
-      "2057662": 7,
-      "10369585": 8,
-      "13258119": 9,
-      "1981408": 10,
-      "12950375": 11,
-      "1835814": 12,
-      "13013041": 13,
-      "13026074": 14,
-      "761809": 15,
-      "12722759": 16,
-      "10608499": 17,
-      "13087608": 18,
-      "13190355": 19,
-      "12953298": 20,
-      "12573559": 21,
-      "4229230": 22,
-      "13067703": 23,
-      "12831320": 24,
-      "13505523": 25,
-      "13222272": 26,
-      "13081631": 27,
-      "12820653": 28,
-      "9357272": 29
+      "12218948": 6,
+      "10037286": 7,
+      "2057662": 8,
+      "10369585": 9,
+      "13258119": 10,
+      "12272061": 11,
+      "1981408": 12,
+      "12950375": 13,
+      "1835814": 14,
+      "13013041": 15,
+      "13026074": 16,
+      "761809": 17,
+      "12722759": 18,
+      "10608499": 19,
+      "13087608": 20,
+      "13190355": 21,
+      "12953298": 22,
+      "12573559": 23,
+      "4229230": 24,
+      "13067703": 25,
+      "12831320": 26,
+      "13505523": 27,
+      "13222272": 28,
+      "13081631": 29,
+      "12820653": 30,
+      "9357272": 31
     },
     "inactive": [
       "2861536"
@@ -59,12 +61,7 @@
       "cur_tg": 1454,
       "max_tg": 1638,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527362916,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-12"
     },
     {
       "profile_id": 12989767,
@@ -75,7 +72,12 @@
       "cur_tg": 1479,
       "max_tg": 1508,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527369875,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1025121,
@@ -88,8 +90,8 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527362845,
-        "game": "Team Empire Wars",
+        "match": 527369981,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -103,6 +105,22 @@
       "max_tg": 1721,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-11"
+    },
+    {
+      "profile_id": 12218948,
+      "country": "México",
+      "tag": "JAGR | Kamahl",
+      "cur_1v1": 1541,
+      "max_1v1": 1619,
+      "cur_tg": 1383,
+      "max_tg": 1582,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527369981,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10037286,
@@ -149,6 +167,17 @@
       "last_tg": "2026-12-12"
     },
     {
+      "profile_id": 12272061,
+      "country": "Argentina",
+      "tag": "JAGR | SsSs",
+      "cur_1v1": 1400,
+      "max_1v1": 1400,
+      "cur_tg": 1325,
+      "max_tg": 1432,
+      "last_tg": "2026-12-12",
+      "last_1v1": "2026-11-06"
+    },
+    {
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
@@ -160,22 +189,6 @@
       "last_1v1": "2026-12-12"
     },
     {
-      "profile_id": 12950375,
-      "country": "México",
-      "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1326,
-      "max_1v1": 1401,
-      "cur_tg": 1323,
-      "max_tg": 1475,
-      "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527365447,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -185,6 +198,22 @@
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 12950375,
+      "country": "México",
+      "tag": "JAGR | TheButterfly_Effect",
+      "cur_1v1": 1310,
+      "max_1v1": 1401,
+      "cur_tg": 1323,
+      "max_tg": 1475,
+      "last_tg": "2026-12-11",
+      "last_1v1": "2026-12-12",
+      "live": {
+        "match": 527367348,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13013041,
@@ -274,8 +303,8 @@
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527362845,
-        "game": "Team Empire Wars",
+        "match": 527369981,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -323,8 +352,8 @@
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-08",
       "live": {
-        "match": 527362845,
-        "game": "Team Empire Wars",
+        "match": 527369981,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -397,34 +426,17 @@
       "last_seen": "2026-06-27"
     },
     {
-      "profile_id": 12218948,
-      "country": "México",
-      "tag": "JAGR | Kamahl",
-      "cur_1v1": null,
-      "max_1v1": null,
-      "cur_tg": null,
-      "max_tg": null,
-      "inactive": true
-    },
-    {
-      "profile_id": 12272061,
-      "country": "Argentina",
-      "tag": "JAGR | SsSs",
-      "cur_1v1": null,
-      "max_1v1": null,
-      "cur_tg": null,
-      "max_tg": null,
-      "inactive": true
-    },
-    {
       "profile_id": 12577150,
       "country": "Colombia",
       "tag": "JAGR | Carmelo maradona",
-      "cur_1v1": null,
-      "max_1v1": null,
-      "cur_tg": null,
-      "max_tg": null,
-      "inactive": true
+      "cur_1v1": 767,
+      "max_1v1": 821,
+      "cur_tg": 968,
+      "max_tg": 983,
+      "last_tg": "2026-02-05",
+      "last_1v1": "2026-01-27",
+      "inactive": true,
+      "last_seen": "2026-02-05"
     }
   ]
 }
