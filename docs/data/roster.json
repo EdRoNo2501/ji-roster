@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T22:00:16Z",
+  "updated_at": "2026-12-12T22:30:15Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -42,6 +42,17 @@
   },
   "players": [
     {
+      "profile_id": 12359161,
+      "country": "México",
+      "tag": "JAGR | Virus",
+      "cur_1v1": 1749,
+      "max_1v1": 1894,
+      "cur_tg": 1454,
+      "max_tg": 1638,
+      "last_tg": "2026-12-11",
+      "last_1v1": "2026-12-12"
+    },
+    {
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
@@ -51,22 +62,6 @@
       "max_tg": 1570,
       "last_1v1": "2026-12-09",
       "last_tg": "2026-12-12"
-    },
-    {
-      "profile_id": 12359161,
-      "country": "México",
-      "tag": "JAGR | Virus",
-      "cur_1v1": 1731,
-      "max_1v1": 1894,
-      "cur_tg": 1454,
-      "max_tg": 1638,
-      "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527373991,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12989767,
@@ -82,6 +77,22 @@
         "match": 527377049,
         "game": "Unranked",
         "format": "3v3"
+      }
+    },
+    {
+      "profile_id": 12577150,
+      "country": "Colombia",
+      "tag": "JAGR | Carmelo maradona",
+      "cur_1v1": 1557,
+      "max_1v1": 1619,
+      "cur_tg": 1366,
+      "max_tg": 1582,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527384580,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -105,22 +116,6 @@
       "max_tg": 1721,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-11"
-    },
-    {
-      "profile_id": 12577150,
-      "country": "Colombia",
-      "tag": "JAGR | Carmelo maradona",
-      "cur_1v1": 1541,
-      "max_1v1": 1619,
-      "cur_tg": 1366,
-      "max_tg": 1582,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527379463,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10037286,
