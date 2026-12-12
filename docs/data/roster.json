@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T20:30:13Z",
+  "updated_at": "2026-12-12T20:45:10Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -40,22 +40,6 @@
   },
   "players": [
     {
-      "profile_id": 12359161,
-      "country": "México",
-      "tag": "JAGR | Virus",
-      "cur_1v1": 1747,
-      "max_1v1": 1894,
-      "cur_tg": 1454,
-      "max_tg": 1638,
-      "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527354951,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
@@ -67,15 +51,31 @@
       "last_tg": "2026-12-12"
     },
     {
+      "profile_id": 12359161,
+      "country": "México",
+      "tag": "JAGR | Virus",
+      "cur_1v1": 1732,
+      "max_1v1": 1894,
+      "cur_tg": 1454,
+      "max_tg": 1638,
+      "last_tg": "2026-12-11",
+      "last_1v1": "2026-12-12"
+    },
+    {
       "profile_id": 12989767,
       "country": "Argentina",
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1467,
+      "cur_tg": 1479,
       "max_tg": 1508,
-      "last_tg": "2026-12-06",
-      "last_1v1": "2026-12-02"
+      "last_tg": "2026-12-12",
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527358751,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1025121,
@@ -83,7 +83,7 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1364,
+      "cur_tg": 1379,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-12"
@@ -264,10 +264,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1369,
+      "cur_tg": 1384,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 12953298,
