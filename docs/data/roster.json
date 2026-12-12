@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T16:30:12Z",
+  "updated_at": "2026-12-12T16:45:11Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -142,30 +142,14 @@
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1340,
+      "cur_1v1": 1325,
       "max_1v1": 1401,
       "cur_tg": 1323,
       "max_tg": 1475,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-12-12",
       "live": {
-        "match": 527302546,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1327,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-12",
-      "live": {
-        "match": 527299899,
+        "match": 527307204,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -180,6 +164,22 @@
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1310,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-12",
+      "live": {
+        "match": 527305039,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13013041,
@@ -226,22 +226,6 @@
       "last_tg": "2026-12-11"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1233,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-12",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 527298649,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 10608499,
       "country": "Venezuela",
       "tag": "JAGR I Milanesito",
@@ -251,6 +235,17 @@
       "max_tg": 1412,
       "last_tg": "2026-11-25",
       "last_1v1": "2026-11-17"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1219,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-12",
+      "last_tg": "2026-11-13"
     },
     {
       "profile_id": 13087608,
