@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-12T21:45:11Z",
+  "updated_at": "2026-12-12T22:00:16Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -9,7 +9,7 @@
       "12989767": 3,
       "1025121": 4,
       "3964428": 5,
-      "12218948": 6,
+      "12577150": 6,
       "10037286": 7,
       "2057662": 8,
       "10369585": 9,
@@ -79,7 +79,7 @@
       "last_tg": "2026-12-12",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 527369875,
+        "match": 527377049,
         "game": "Unranked",
         "format": "3v3"
       }
@@ -90,15 +90,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1379,
+      "cur_tg": 1363,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527369981,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 3964428,
@@ -112,19 +107,19 @@
       "last_1v1": "2026-12-11"
     },
     {
-      "profile_id": 12218948,
-      "country": "México",
-      "tag": "JAGR | Kamahl",
+      "profile_id": 12577150,
+      "country": "Colombia",
+      "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1541,
       "max_1v1": 1619,
-      "cur_tg": 1383,
+      "cur_tg": 1366,
       "max_tg": 1582,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527369981,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 527379463,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -298,15 +293,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1384,
+      "cur_tg": 1367,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527369981,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 12953298,
@@ -347,15 +337,10 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1261,
+      "cur_tg": 1248,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-08",
-      "live": {
-        "match": 527369981,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 13505523,
@@ -426,9 +411,9 @@
       "last_seen": "2026-06-27"
     },
     {
-      "profile_id": 12577150,
-      "country": "Colombia",
-      "tag": "JAGR | Carmelo maradona",
+      "profile_id": 12218948,
+      "country": "México",
+      "tag": "JAGR | Kamahl",
       "cur_1v1": 767,
       "max_1v1": 821,
       "cur_tg": 968,
