@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-12T02:30:22Z",
+  "updated_at": "2026-12-12T02:45:11Z",
   "baseline": {
     "taken_at": "2026-12-11T14:00:24Z",
     "ranks": {
@@ -46,14 +46,14 @@
       "profile_id": 1981408,
       "tag": "Herol",
       "clan": "JAGR",
-      "cur_1v1": 1379,
+      "cur_1v1": 1362,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
       "last_1v1": "2026-12-12",
       "live": {
-        "match": 527168296,
+        "match": 527174469,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
