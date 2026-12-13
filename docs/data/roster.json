@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-13T22:15:11Z",
+  "updated_at": "2026-12-13T22:30:14Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -59,15 +59,10 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1745,
       "max_1v1": 1768,
-      "cur_tg": 1391,
+      "cur_tg": 1415,
       "max_tg": 1570,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-13",
-      "live": {
-        "match": 527641878,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-13"
     },
     {
       "profile_id": 12989767,
@@ -102,7 +97,7 @@
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-11",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -118,7 +113,7 @@
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -134,7 +129,7 @@
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-13",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -183,7 +178,7 @@
       "last_tg": "2026-12-13",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -254,7 +249,7 @@
       "last_tg": "2026-12-11",
       "last_1v1": "2026-06-24",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -314,7 +309,7 @@
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-12",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -341,7 +336,7 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -379,7 +374,7 @@
       "last_tg": "2026-12-12",
       "last_1v1": "2026-12-13",
       "live": {
-        "match": 527641728,
+        "match": 527646854,
         "game": "Unranked",
         "format": "4v4"
       }
