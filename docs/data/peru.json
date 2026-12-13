@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-13T21:45:14Z",
+  "updated_at": "2026-12-13T22:00:15Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -22,12 +22,7 @@
       "cur_tg": 1363,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527633275,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 3964428,
@@ -40,7 +35,7 @@
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-11",
       "live": {
-        "match": 527633275,
+        "match": 527641728,
         "game": "Unranked",
         "format": "4v4"
       }
