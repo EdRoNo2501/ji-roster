@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-13T22:30:14Z",
+  "updated_at": "2026-12-13T23:00:18Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -23,7 +23,12 @@
       "cur_tg": 1479,
       "max_tg": 1508,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527653277,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -45,7 +50,12 @@
       "cur_tg": 1465,
       "max_tg": 1519,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-08"
+      "last_1v1": "2026-12-08",
+      "live": {
+        "match": 527653277,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12272061,
@@ -58,7 +68,7 @@
       "last_tg": "2026-12-13",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 527646854,
+        "match": 527653277,
         "game": "Unranked",
         "format": "4v4"
       }
@@ -73,7 +83,7 @@
       "last_tg": "2026-12-07",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 527646854,
+        "match": 527653277,
         "game": "Unranked",
         "format": "4v4"
       }
