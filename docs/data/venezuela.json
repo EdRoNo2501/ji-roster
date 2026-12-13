@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-13T23:00:18Z",
+  "updated_at": "2026-12-13T23:30:14Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -41,12 +41,7 @@
       "cur_tg": 1371,
       "max_tg": 1407,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527653277,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-13"
     }
   ],
   "show_top": 15
