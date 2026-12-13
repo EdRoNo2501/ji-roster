@@ -1,6 +1,6 @@
 {
   "name": "Uruguay",
-  "updated_at": "2026-12-13T17:45:12Z",
+  "updated_at": "2026-12-13T18:15:14Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -13,17 +13,12 @@
       "profile_id": 10037286,
       "tag": "Quaa",
       "clan": "JAGR",
-      "cur_1v1": 1462,
-      "max_1v1": 1462,
+      "cur_1v1": 1476,
+      "max_1v1": 1476,
       "cur_tg": 1333,
       "max_tg": 1458,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-06",
-      "live": {
-        "match": 527579944,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-13"
     }
   ],
   "show_top": 15
