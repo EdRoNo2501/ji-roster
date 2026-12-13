@@ -1,6 +1,6 @@
 {
   "name": "Costa Rica",
-  "updated_at": "2026-12-13T21:15:15Z",
+  "updated_at": "2026-12-13T21:30:17Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -18,7 +18,12 @@
       "cur_tg": 1429,
       "max_tg": 1482,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 527633275,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
