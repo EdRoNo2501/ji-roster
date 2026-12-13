@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-13T09:00:19Z",
+  "updated_at": "2026-12-13T09:15:11Z",
   "baseline": {
     "taken_at": "2026-12-12T14:00:16Z",
     "ranks": {
@@ -309,14 +309,14 @@
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1132,
+      "cur_1v1": 1147,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-13",
       "last_tg": "2026-11-10",
       "live": {
-        "match": 527482624,
+        "match": 527484579,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
