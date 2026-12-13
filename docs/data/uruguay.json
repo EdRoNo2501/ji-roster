@@ -1,6 +1,6 @@
 {
   "name": "Uruguay",
-  "updated_at": "2026-12-13T18:30:15Z",
+  "updated_at": "2026-12-13T18:45:13Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -13,8 +13,8 @@
       "profile_id": 10037286,
       "tag": "Quaa",
       "clan": "JAGR",
-      "cur_1v1": 1476,
-      "max_1v1": 1476,
+      "cur_1v1": 1492,
+      "max_1v1": 1492,
       "cur_tg": 1333,
       "max_tg": 1458,
       "last_tg": "2026-12-12",
