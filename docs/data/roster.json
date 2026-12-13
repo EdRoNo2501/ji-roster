@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-13T20:00:15Z",
+  "updated_at": "2026-12-13T20:15:10Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -51,7 +51,12 @@
       "cur_tg": 1454,
       "max_tg": 1638,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527618211,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12876939,
@@ -84,13 +89,7 @@
       "cur_tg": 1363,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527608959,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-12"
     },
     {
       "profile_id": 3964428,
@@ -98,15 +97,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1541,
       "max_1v1": 1676,
-      "cur_tg": 1451,
+      "cur_tg": 1460,
       "max_tg": 1721,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-11",
-      "live": {
-        "match": 527610950,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-11"
     },
     {
       "profile_id": 12577150,
@@ -114,12 +108,12 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1526,
       "max_1v1": 1619,
-      "cur_tg": 1380,
+      "cur_tg": 1391,
       "max_tg": 1582,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-13",
       "live": {
-        "match": 527610950,
+        "match": 527618211,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -130,12 +124,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1492,
       "max_1v1": 1492,
-      "cur_tg": 1338,
+      "cur_tg": 1351,
       "max_tg": 1458,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-13",
       "live": {
-        "match": 527610950,
+        "match": 527618211,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -179,12 +173,12 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1325,
+      "cur_tg": 1338,
       "max_tg": 1432,
-      "last_tg": "2026-12-12",
+      "last_tg": "2026-12-13",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 527610950,
+        "match": 527618211,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -239,15 +233,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1163,
+      "cur_tg": 1179,
       "max_tg": 1313,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 527613432,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 761809,
@@ -368,18 +357,23 @@
       "cur_tg": 1371,
       "max_tg": 1407,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527615722,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13222272,
       "country": "Argentina",
       "tag": "JAGR | Dr. Xeneize",
-      "cur_1v1": 1033,
+      "cur_1v1": 1049,
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2026-11-23"
+      "last_1v1": "2026-12-13"
     },
     {
       "profile_id": 13081631,
