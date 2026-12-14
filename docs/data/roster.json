@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T01:00:25Z",
+  "updated_at": "2026-12-14T01:15:11Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -48,15 +48,10 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1758,
       "max_1v1": 1894,
-      "cur_tg": 1472,
+      "cur_tg": 1481,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527674840,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-13"
     },
     {
       "profile_id": 12876939,
@@ -94,7 +89,12 @@
       "cur_tg": 1359,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527676230,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 3964428,
@@ -127,7 +127,12 @@
       "cur_tg": 1359,
       "max_tg": 1458,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527676230,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -171,7 +176,12 @@
       "cur_tg": 1367,
       "max_tg": 1432,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-11-06"
+      "last_1v1": "2026-11-06",
+      "live": {
+        "match": 527676230,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1981408,
@@ -336,7 +346,12 @@
       "cur_tg": 1273,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527676230,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13505523,
@@ -353,17 +368,12 @@
       "profile_id": 13222272,
       "country": "Argentina",
       "tag": "JAGR | Dr. Xeneize",
-      "cur_1v1": 1033,
+      "cur_1v1": 1048,
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527674626,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 13081631,
