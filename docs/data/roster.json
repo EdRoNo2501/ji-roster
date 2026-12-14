@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T18:00:18Z",
+  "updated_at": "2026-12-14T18:15:13Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -86,9 +86,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-14",
       "live": {
-        "match": 527794384,
+        "match": 527802385,
         "game": "Team Random Map",
-        "format": "4v4",
+        "format": "2v2",
         "account": "Rojnar"
       }
     },
@@ -118,17 +118,12 @@
       "profile_id": 10037286,
       "country": "Uruguay",
       "tag": "JAGR | Quaa",
-      "cur_1v1": 1509,
+      "cur_1v1": 1505,
       "max_1v1": 1509,
       "cur_tg": 1392,
       "max_tg": 1458,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527795333,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 2057662,
@@ -183,7 +178,12 @@
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527803100,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12950375,
