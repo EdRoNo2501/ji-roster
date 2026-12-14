@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T19:45:13Z",
+  "updated_at": "2026-12-14T20:00:20Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -57,12 +57,17 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1758,
+      "cur_1v1": 1723,
       "max_1v1": 1894,
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527823508,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -150,7 +155,12 @@
       "cur_tg": 1386,
       "max_tg": 1483,
       "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-12"
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527822245,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12272061,
@@ -230,6 +240,22 @@
       "last_1v1": "2026-06-24"
     },
     {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1237,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 527823923,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 12722759,
       "country": "Perú",
       "tag": "JAGR | STYLORD",
@@ -250,22 +276,6 @@
       "max_tg": 1412,
       "last_tg": "2026-11-25",
       "last_1v1": "2026-11-17"
-    },
-    {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1220,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 527818229,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13087608,
