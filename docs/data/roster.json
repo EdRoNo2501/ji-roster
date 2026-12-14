@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T01:15:11Z",
+  "updated_at": "2026-12-14T01:30:16Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -51,7 +51,12 @@
       "cur_tg": 1481,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-13"
+      "last_1v1": "2026-12-13",
+      "live": {
+        "match": 527678411,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12876939,
@@ -62,7 +67,12 @@
       "cur_tg": 1456,
       "max_tg": 1570,
       "last_1v1": "2026-12-09",
-      "last_tg": "2026-12-13"
+      "last_tg": "2026-12-13",
+      "live": {
+        "match": 527680415,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -70,15 +80,10 @@
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1475,
+      "cur_tg": 1487,
       "max_tg": 1508,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 527674261,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 1025121,
@@ -86,15 +91,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1359,
+      "cur_tg": 1345,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527676230,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 3964428,
@@ -124,15 +124,10 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1492,
       "max_1v1": 1492,
-      "cur_tg": 1359,
+      "cur_tg": 1345,
       "max_tg": 1458,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527676230,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-13"
     },
     {
       "profile_id": 2057662,
@@ -173,15 +168,10 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1367,
+      "cur_tg": 1353,
       "max_tg": 1432,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 527676230,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 1981408,
@@ -343,15 +333,10 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1273,
+      "cur_tg": 1262,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527676230,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 13505523,
@@ -373,7 +358,12 @@
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527678319,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13081631,
