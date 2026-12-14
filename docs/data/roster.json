@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T23:15:12Z",
+  "updated_at": "2026-12-14T23:30:16Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -86,15 +86,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1554,
       "max_1v1": 1676,
-      "cur_tg": 1498,
+      "cur_tg": 1483,
       "max_tg": 1721,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527857479,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 1025121,
@@ -102,15 +97,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1409,
+      "cur_tg": 1396,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527857479,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 12577150,
@@ -129,15 +119,10 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1474,
       "max_1v1": 1509,
-      "cur_tg": 1392,
+      "cur_tg": 1379,
       "max_tg": 1458,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527857479,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 2057662,
@@ -217,6 +202,22 @@
       "last_tg": "2026-12-07"
     },
     {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1314,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 527860649,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "tag": "JAGR | GoodByeWorld",
@@ -237,22 +238,6 @@
       "max_tg": 1313,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-11-01"
-    },
-    {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1299,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 527855483,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 761809,
@@ -326,15 +311,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1416,
+      "cur_tg": 1402,
       "max_tg": 1446,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 527857479,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12953298,
