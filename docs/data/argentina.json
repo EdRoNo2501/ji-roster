@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-14T21:30:15Z",
+  "updated_at": "2026-12-14T21:45:19Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -63,14 +63,14 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1398,
+      "cur_tg": 1416,
       "max_tg": 1446,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 527842237,
-        "game": "Team Random Map",
-        "format": "4v4"
+        "match": 527843992,
+        "game": "Unranked",
+        "format": "3v3"
       }
     },
     {
