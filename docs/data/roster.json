@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T20:00:20Z",
+  "updated_at": "2026-12-14T20:15:11Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -57,14 +57,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1723,
+      "cur_1v1": 1737,
       "max_1v1": 1894,
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527823508,
+        "match": 527825343,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -147,22 +147,6 @@
       "last_1v1": "2026-12-08"
     },
     {
-      "profile_id": 13258119,
-      "country": "Colombia",
-      "tag": "JAGR | juankof",
-      "cur_1v1": 1406,
-      "max_1v1": 1439,
-      "cur_tg": 1386,
-      "max_tg": 1483,
-      "last_1v1": "2026-12-11",
-      "last_tg": "2026-12-12",
-      "live": {
-        "match": 527822245,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12272061,
       "country": "Argentina",
       "tag": "JAGR | SsSs",
@@ -183,6 +167,22 @@
       "max_tg": 1419,
       "last_tg": "2026-09-24",
       "last_1v1": "2026-12-14"
+    },
+    {
+      "profile_id": 13258119,
+      "country": "Colombia",
+      "tag": "JAGR | juankof",
+      "cur_1v1": 1390,
+      "max_1v1": 1439,
+      "cur_tg": 1386,
+      "max_tg": 1483,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-12-12",
+      "live": {
+        "match": 527826571,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12950375,
