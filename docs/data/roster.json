@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T19:00:17Z",
+  "updated_at": "2026-12-14T19:15:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -84,13 +84,7 @@
       "cur_tg": 1377,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 527807215,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 3964428,
@@ -173,14 +167,14 @@
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
-      "cur_1v1": 1360,
+      "cur_1v1": 1376,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527806644,
+        "match": 527813470,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -288,14 +282,14 @@
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1189,
+      "cur_1v1": 1206,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-11-13",
       "live": {
-        "match": 527804777,
+        "match": 527814684,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
