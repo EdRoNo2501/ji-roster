@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T21:15:12Z",
+  "updated_at": "2026-12-14T21:30:15Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -21,14 +21,14 @@
       "profile_id": 12359161,
       "tag": "Virus",
       "clan": "JAGR",
-      "cur_1v1": 1737,
+      "cur_1v1": 1746,
       "max_1v1": 1894,
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527835032,
+        "match": 527841085,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -60,12 +60,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1367,
+      "cur_tg": 1381,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-12",
+      "last_tg": "2026-12-14",
       "live": {
-        "match": 527837432,
+        "match": 527842237,
         "game": "Team Random Map",
         "format": "4v4"
       }
