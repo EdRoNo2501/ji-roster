@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T00:15:12Z",
+  "updated_at": "2026-12-14T00:30:17Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -70,14 +70,14 @@
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1479,
+      "cur_tg": 1465,
       "max_tg": 1508,
-      "last_tg": "2026-12-12",
+      "last_tg": "2026-12-14",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 527667601,
+        "match": 527669651,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -86,12 +86,12 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1357,
+      "cur_tg": 1371,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-14",
       "live": {
-        "match": 527667096,
+        "match": 527670881,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -124,12 +124,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1492,
       "max_1v1": 1492,
-      "cur_tg": 1358,
+      "cur_tg": 1372,
       "max_tg": 1458,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-12-13",
       "live": {
-        "match": 527667096,
+        "match": 527670881,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -173,12 +173,12 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1366,
+      "cur_tg": 1380,
       "max_tg": 1432,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 527667096,
+        "match": 527670881,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -198,17 +198,12 @@
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1326,
+      "cur_1v1": 1340,
       "max_1v1": 1401,
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-13",
-      "live": {
-        "match": 527664654,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 1835814,
@@ -353,12 +348,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1113,
       "max_1v1": 1213,
-      "cur_tg": 1266,
+      "cur_tg": 1283,
       "max_tg": 1415,
       "last_1v1": "2026-12-02",
       "last_tg": "2026-12-14",
       "live": {
-        "match": 527667096,
+        "match": 527670881,
         "game": "Team Random Map",
         "format": "4v4"
       }

@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-14T00:15:12Z",
+  "updated_at": "2026-12-14T00:30:17Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -20,14 +20,14 @@
       "clan": "JAGR",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1479,
+      "cur_tg": 1465,
       "max_tg": 1508,
-      "last_tg": "2026-12-12",
+      "last_tg": "2026-12-14",
       "last_1v1": "2026-12-02",
       "live": {
-        "match": 527667601,
+        "match": 527669651,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -58,12 +58,12 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1366,
+      "cur_tg": 1380,
       "max_tg": 1432,
       "last_tg": "2026-12-14",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 527667096,
+        "match": 527670881,
         "game": "Team Random Map",
         "format": "4v4"
       }
