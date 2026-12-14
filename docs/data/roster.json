@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T19:30:21Z",
+  "updated_at": "2026-12-14T19:45:13Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -167,17 +167,12 @@
       "profile_id": 1981408,
       "country": "Colombia",
       "tag": "JAGR | Herol",
-      "cur_1v1": 1376,
+      "cur_1v1": 1394,
       "max_1v1": 1494,
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527813470,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 12950375,
