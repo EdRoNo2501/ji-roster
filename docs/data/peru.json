@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-14T15:30:16Z",
+  "updated_at": "2026-12-14T16:00:18Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -61,14 +61,14 @@
       "profile_id": 12573559,
       "tag": "OLD BUST@",
       "clan": "JAGR",
-      "cur_1v1": 1236,
+      "cur_1v1": 1219,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-11-13",
       "live": {
-        "match": 527775954,
+        "match": 527780948,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
