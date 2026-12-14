@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-14T02:30:15Z",
+  "updated_at": "2026-12-14T03:00:18Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -23,7 +23,12 @@
       "cur_tg": 1487,
       "max_tg": 1508,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527693297,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -72,17 +77,12 @@
       "profile_id": 13222272,
       "tag": "Dr. Xeneize",
       "clan": "JAGR",
-      "cur_1v1": 1029,
+      "cur_1v1": 1046,
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527690203,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     }
   ],
   "show_top": 15

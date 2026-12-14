@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T02:45:13Z",
+  "updated_at": "2026-12-14T03:00:18Z",
   "baseline": {
     "taken_at": "2026-12-13T14:00:18Z",
     "ranks": {
@@ -73,7 +73,12 @@
       "cur_tg": 1487,
       "max_tg": 1508,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527693297,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -223,15 +228,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1180,
+      "cur_tg": 1195,
       "max_tg": 1313,
-      "last_tg": "2026-12-13",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 527688205,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-14",
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 761809,
@@ -358,17 +358,12 @@
       "profile_id": 13222272,
       "country": "Argentina",
       "tag": "JAGR | Dr. Xeneize",
-      "cur_1v1": 1029,
+      "cur_1v1": 1046,
       "max_1v1": 1079,
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527690203,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 13081631,
