@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-14T22:15:12Z",
+  "updated_at": "2026-12-14T22:30:15Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -57,17 +57,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1738,
+      "cur_1v1": 1753,
       "max_1v1": 1894,
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527844947,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 12989767,
@@ -89,7 +84,12 @@
       "cur_tg": 1498,
       "max_tg": 1721,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 1025121,
@@ -100,7 +100,12 @@
       "cur_tg": 1409,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12577150,
@@ -183,16 +188,16 @@
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1339,
+      "cur_1v1": 1354,
       "max_1v1": 1401,
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527847878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
       }
     },
     {
@@ -205,6 +210,22 @@
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-07"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1313,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-14",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 527851451,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13013041,
@@ -229,22 +250,6 @@
       "last_1v1": "2026-11-01"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1298,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-14",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 527848410,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -253,7 +258,12 @@
       "cur_tg": 1429,
       "max_tg": 1482,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12722759,
@@ -297,7 +307,12 @@
       "cur_tg": 1400,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4229230,
@@ -319,7 +334,12 @@
       "cur_tg": 1416,
       "max_tg": 1446,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12953298,

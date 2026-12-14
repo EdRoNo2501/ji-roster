@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-14T22:15:12Z",
+  "updated_at": "2026-12-14T22:30:15Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -21,32 +21,27 @@
       "profile_id": 12359161,
       "tag": "Virus",
       "clan": "JAGR",
-      "cur_1v1": 1738,
+      "cur_1v1": 1753,
       "max_1v1": 1894,
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-14",
-      "live": {
-        "match": 527844947,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-14"
     },
     {
       "profile_id": 12950375,
       "tag": "TheButterfly_Effect",
       "clan": "JAGR",
-      "cur_1v1": 1339,
+      "cur_1v1": 1354,
       "max_1v1": 1401,
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527847878,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
       }
     },
     {
@@ -68,7 +63,12 @@
       "cur_tg": 1400,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 527850462,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 4229230,
