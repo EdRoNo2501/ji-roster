@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T02:15:12Z",
+  "updated_at": "2026-12-15T02:30:14Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -70,15 +70,10 @@
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1487,
+      "cur_tg": 1501,
       "max_tg": 1508,
-      "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 527886179,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 3964428,
@@ -89,7 +84,12 @@
       "cur_tg": 1499,
       "max_tg": 1721,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527889517,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -108,14 +108,14 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1526,
       "max_1v1": 1619,
-      "cur_tg": 1418,
+      "cur_tg": 1404,
       "max_tg": 1582,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-15",
       "live": {
-        "match": 527886179,
+        "match": 527889517,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -124,14 +124,14 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1474,
       "max_1v1": 1509,
-      "cur_tg": 1398,
+      "cur_tg": 1384,
       "max_tg": 1458,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527886179,
+        "match": 527889517,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -151,14 +151,14 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1478,
+      "cur_tg": 1462,
       "max_tg": 1519,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 527886179,
+        "match": 527889517,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -192,7 +192,12 @@
       "cur_tg": 1296,
       "max_tg": 1419,
       "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527888021,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12950375,
@@ -233,15 +238,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1195,
+      "cur_tg": 1208,
       "max_tg": 1313,
-      "last_tg": "2026-12-14",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 527884054,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-15",
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 12573559,
