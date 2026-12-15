@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T02:45:11Z",
+  "updated_at": "2026-12-15T03:00:16Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -81,12 +81,12 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1554,
       "max_1v1": 1676,
-      "cur_tg": 1499,
+      "cur_tg": 1512,
       "max_tg": 1721,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527890781,
+        "match": 527893926,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -108,12 +108,12 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1526,
       "max_1v1": 1619,
-      "cur_tg": 1404,
+      "cur_tg": 1420,
       "max_tg": 1582,
       "last_1v1": "2026-12-12",
       "last_tg": "2026-12-15",
       "live": {
-        "match": 527890781,
+        "match": 527893926,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -124,12 +124,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1474,
       "max_1v1": 1509,
-      "cur_tg": 1384,
+      "cur_tg": 1401,
       "max_tg": 1458,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 527890781,
+        "match": 527893926,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -151,12 +151,12 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1462,
+      "cur_tg": 1477,
       "max_tg": 1519,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 527890781,
+        "match": 527893926,
         "game": "Team Random Map",
         "format": "4v4"
       }

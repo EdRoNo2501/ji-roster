@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-15T02:45:11Z",
+  "updated_at": "2026-12-15T03:00:16Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -42,12 +42,12 @@
       "clan": "JAGR",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1462,
+      "cur_tg": 1477,
       "max_tg": 1519,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 527890781,
+        "match": 527893926,
         "game": "Team Random Map",
         "format": "4v4"
       }
