@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T00:45:12Z",
+  "updated_at": "2026-12-15T01:00:16Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -205,7 +205,12 @@
       "cur_tg": 1319,
       "max_tg": 1552,
       "last_tg": "2026-12-11",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 527873712,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13026074,
@@ -332,17 +337,12 @@
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
-      "cur_1v1": 1075,
+      "cur_1v1": 1090,
       "max_1v1": 1120,
       "cur_tg": 1371,
       "max_tg": 1407,
       "last_tg": "2026-12-12",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 527869551,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-15"
     },
     {
       "profile_id": 13222272,
