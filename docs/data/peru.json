@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-15T22:45:12Z",
+  "updated_at": "2026-12-15T23:15:20Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -30,14 +30,14 @@
       "clan": "JAGR",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1396,
+      "cur_tg": 1379,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-14",
+      "last_tg": "2026-12-15",
       "live": {
-        "match": 528054224,
+        "match": 528059618,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "2v2"
       }
     },
     {
@@ -66,17 +66,12 @@
       "profile_id": 12722759,
       "tag": "STYLORD",
       "clan": "JAGR",
-      "cur_1v1": 1253,
+      "cur_1v1": 1236,
       "max_1v1": 1470,
       "cur_tg": 1313,
       "max_tg": 1426,
       "last_1v1": "2026-12-15",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528055328,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-11"
     }
   ],
   "show_top": 15
