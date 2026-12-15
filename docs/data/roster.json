@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T05:15:13Z",
+  "updated_at": "2026-12-15T05:45:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -178,14 +178,14 @@
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1340,
+      "cur_1v1": 1323,
       "max_1v1": 1401,
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-15",
       "live": {
-        "match": 527911107,
+        "match": 527914517,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
