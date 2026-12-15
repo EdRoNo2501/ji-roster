@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T02:00:16Z",
+  "updated_at": "2026-12-15T02:15:12Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -73,7 +73,12 @@
       "cur_tg": 1487,
       "max_tg": 1508,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 527886179,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 3964428,
@@ -103,14 +108,14 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1526,
       "max_1v1": 1619,
-      "cur_tg": 1403,
+      "cur_tg": 1418,
       "max_tg": 1582,
       "last_1v1": "2026-12-12",
-      "last_tg": "2026-12-13",
+      "last_tg": "2026-12-15",
       "live": {
-        "match": 527881822,
+        "match": 527886179,
         "game": "Team Random Map",
-        "format": "2v2"
+        "format": "3v3"
       }
     },
     {
@@ -122,7 +127,12 @@
       "cur_tg": 1398,
       "max_tg": 1458,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-14"
+      "last_1v1": "2026-12-14",
+      "live": {
+        "match": 527886179,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 2057662,
@@ -141,14 +151,14 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1465,
+      "cur_tg": 1478,
       "max_tg": 1519,
-      "last_tg": "2026-12-11",
+      "last_tg": "2026-12-15",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 527881822,
+        "match": 527886179,
         "game": "Team Random Map",
-        "format": "2v2"
+        "format": "3v3"
       }
     },
     {
@@ -212,15 +222,10 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1334,
+      "cur_tg": 1348,
       "max_tg": 1552,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 527880759,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
