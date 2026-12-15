@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T22:15:11Z",
+  "updated_at": "2026-12-15T22:30:14Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -62,7 +62,12 @@
       "cur_tg": 1488,
       "max_tg": 1638,
       "last_tg": "2026-12-14",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528053269,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12989767,
@@ -114,14 +119,14 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1507,
       "max_1v1": 1509,
-      "cur_tg": 1418,
+      "cur_tg": 1399,
       "max_tg": 1458,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-12-15",
       "live": {
-        "match": 528045300,
+        "match": 528053269,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -163,14 +168,14 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1353,
+      "cur_tg": 1336,
       "max_tg": 1432,
-      "last_tg": "2026-12-14",
+      "last_tg": "2026-12-15",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 528045300,
+        "match": 528053269,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -182,7 +187,12 @@
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528051713,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1981408,
@@ -316,14 +326,14 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1439,
+      "cur_tg": 1418,
       "max_tg": 1446,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 528045300,
+        "match": 528053269,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
