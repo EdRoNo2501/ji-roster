@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-15T05:45:12Z",
+  "updated_at": "2026-12-15T06:00:22Z",
   "baseline": {
     "taken_at": "2026-12-14T14:00:21Z",
     "ranks": {
@@ -175,22 +175,6 @@
       "last_1v1": "2026-12-15"
     },
     {
-      "profile_id": 12950375,
-      "country": "México",
-      "tag": "JAGR | TheButterfly_Effect",
-      "cur_1v1": 1323,
-      "max_1v1": 1401,
-      "cur_tg": 1304,
-      "max_tg": 1475,
-      "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 527914517,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -211,6 +195,22 @@
       "max_tg": 1552,
       "last_tg": "2026-12-15",
       "last_1v1": "2026-09-20"
+    },
+    {
+      "profile_id": 12950375,
+      "country": "México",
+      "tag": "JAGR | TheButterfly_Effect",
+      "cur_1v1": 1307,
+      "max_1v1": 1401,
+      "cur_tg": 1304,
+      "max_tg": 1475,
+      "last_tg": "2026-12-13",
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 527915665,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13026074,
