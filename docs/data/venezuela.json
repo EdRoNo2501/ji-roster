@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-15T23:30:17Z",
+  "updated_at": "2026-12-15T23:45:12Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -20,7 +20,12 @@
       "cur_tg": 1344,
       "max_tg": 1552,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 528063719,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10608499,
@@ -36,17 +41,12 @@
       "profile_id": 13505523,
       "tag": "Mazzei10",
       "clan": "JAGR",
-      "cur_1v1": 1090,
+      "cur_1v1": 1104,
       "max_1v1": 1120,
       "cur_tg": 1390,
       "max_tg": 1407,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-15",
-      "live": {
-        "match": 528062536,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-15"
     }
   ],
   "show_top": 15
