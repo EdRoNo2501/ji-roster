@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-16T20:15:13Z",
+  "updated_at": "2026-12-16T20:30:15Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -57,14 +57,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1765,
+      "cur_1v1": 1746,
       "max_1v1": 1894,
       "cur_tg": 1463,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528222130,
+        "match": 528229028,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -86,15 +86,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1557,
       "max_1v1": 1676,
-      "cur_tg": 1492,
+      "cur_tg": 1504,
       "max_tg": 1721,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528227093,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1025121,
@@ -102,15 +97,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1374,
+      "cur_tg": 1389,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-16",
-      "live": {
-        "match": 528227093,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-16"
     },
     {
       "profile_id": 12577150,
@@ -162,31 +152,10 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1304,
+      "cur_tg": 1321,
       "max_tg": 1432,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 528227093,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
-    },
-    {
-      "profile_id": 13258119,
-      "country": "Colombia",
-      "tag": "JAGR | juankof",
-      "cur_1v1": 1393,
-      "max_1v1": 1439,
-      "cur_tg": 1399,
-      "max_tg": 1483,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-14",
-      "live": {
-        "match": 528224494,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 12950375,
@@ -198,6 +167,17 @@
       "max_tg": 1475,
       "last_tg": "2026-12-13",
       "last_1v1": "2026-12-16"
+    },
+    {
+      "profile_id": 13258119,
+      "country": "Colombia",
+      "tag": "JAGR | juankof",
+      "cur_1v1": 1377,
+      "max_1v1": 1439,
+      "cur_tg": 1399,
+      "max_tg": 1483,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-14"
     },
     {
       "profile_id": 1835814,
@@ -244,22 +224,6 @@
       "last_1v1": "2026-12-16"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1280,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 528226177,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12722759,
       "country": "Perú",
       "tag": "JAGR | STYLORD",
@@ -280,6 +244,22 @@
       "max_tg": 1482,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-06-24"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1265,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 528228823,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -331,15 +311,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1392,
+      "cur_tg": 1407,
       "max_tg": 1446,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 528227093,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12953298,
