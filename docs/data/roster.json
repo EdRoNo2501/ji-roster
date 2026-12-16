@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-16T13:15:11Z",
+  "updated_at": "2026-12-16T13:30:15Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -230,6 +230,17 @@
       "last_1v1": "2026-12-16"
     },
     {
+      "profile_id": 12722759,
+      "country": "Perú",
+      "tag": "JAGR | STYLORD",
+      "cur_1v1": 1269,
+      "max_1v1": 1470,
+      "cur_tg": 1313,
+      "max_tg": 1426,
+      "last_1v1": "2026-12-16",
+      "last_tg": "2026-12-11"
+    },
+    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -239,22 +250,6 @@
       "max_tg": 1482,
       "last_tg": "2026-12-11",
       "last_1v1": "2026-06-24"
-    },
-    {
-      "profile_id": 12722759,
-      "country": "Perú",
-      "tag": "JAGR | STYLORD",
-      "cur_1v1": 1251,
-      "max_1v1": 1470,
-      "cur_tg": 1313,
-      "max_tg": 1426,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-11",
-      "live": {
-        "match": 528154478,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10608499,
