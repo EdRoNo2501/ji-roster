@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-16T01:00:22Z",
+  "updated_at": "2026-12-16T01:30:14Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -38,15 +38,10 @@
       "clan": "JAGR",
       "cur_1v1": 1105,
       "max_1v1": 1120,
-      "cur_tg": 1404,
+      "cur_tg": 1388,
       "max_tg": 1407,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528075468,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     }
   ],
   "show_top": 15

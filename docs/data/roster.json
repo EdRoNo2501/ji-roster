@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-16T01:15:13Z",
+  "updated_at": "2026-12-16T01:30:14Z",
   "baseline": {
     "taken_at": "2026-12-15T14:00:19Z",
     "ranks": {
@@ -81,12 +81,12 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1554,
       "max_1v1": 1676,
-      "cur_tg": 1541,
+      "cur_tg": 1521,
       "max_tg": 1721,
-      "last_tg": "2026-12-15",
+      "last_tg": "2026-12-16",
       "last_1v1": "2026-12-14",
       "live": {
-        "match": 528075468,
+        "match": 528080469,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -119,12 +119,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1507,
       "max_1v1": 1509,
-      "cur_tg": 1387,
+      "cur_tg": 1372,
       "max_tg": 1458,
-      "last_tg": "2026-12-15",
+      "last_tg": "2026-12-16",
       "last_1v1": "2026-12-15",
       "live": {
-        "match": 528075468,
+        "match": 528080469,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -157,15 +157,10 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1329,
+      "cur_tg": 1315,
       "max_tg": 1432,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 528075468,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 13258119,
@@ -349,15 +344,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1105,
       "max_1v1": 1120,
-      "cur_tg": 1404,
+      "cur_tg": 1388,
       "max_tg": 1407,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528075468,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13222272,
