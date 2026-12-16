@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-16T15:15:12Z",
+  "updated_at": "2026-12-16T15:45:12Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -59,12 +59,12 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1765,
       "max_1v1": 1894,
-      "cur_tg": 1454,
+      "cur_tg": 1468,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528172785,
+        "match": 528177856,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -86,12 +86,12 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1557,
       "max_1v1": 1676,
-      "cur_tg": 1503,
+      "cur_tg": 1516,
       "max_tg": 1721,
       "last_tg": "2026-12-16",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528172785,
+        "match": 528177856,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -105,7 +105,12 @@
       "cur_tg": 1387,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528177856,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -190,12 +195,12 @@
       "tag": "JAGR | Luigi-gb",
       "cur_1v1": 1322,
       "max_1v1": 1375,
-      "cur_tg": 1337,
+      "cur_tg": 1354,
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-12-07",
+      "last_tg": "2026-12-16",
       "live": {
-        "match": 528172785,
+        "match": 528177856,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -209,13 +214,7 @@
       "cur_tg": 1344,
       "max_tg": 1552,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 528172785,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "GoodByeWorld"
-      }
+      "last_1v1": "2026-09-20"
     },
     {
       "profile_id": 13026074,
