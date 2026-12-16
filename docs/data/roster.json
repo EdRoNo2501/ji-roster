@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-16T19:15:15Z",
+  "updated_at": "2026-12-16T19:45:14Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -62,7 +62,12 @@
       "cur_tg": 1463,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528222130,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -84,7 +89,12 @@
       "cur_tg": 1508,
       "max_tg": 1721,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528220791,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -95,7 +105,12 @@
       "cur_tg": 1387,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-16"
+      "last_tg": "2026-12-16",
+      "live": {
+        "match": 528220791,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -150,7 +165,12 @@
       "cur_tg": 1315,
       "max_tg": 1432,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-11-06"
+      "last_1v1": "2026-11-06",
+      "live": {
+        "match": 528220791,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13258119,
@@ -172,7 +192,12 @@
       "cur_tg": 1304,
       "max_tg": 1475,
       "last_tg": "2026-12-13",
-      "last_1v1": "2026-12-15"
+      "last_1v1": "2026-12-15",
+      "live": {
+        "match": 528219659,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
@@ -309,7 +334,12 @@
       "cur_tg": 1406,
       "max_tg": 1446,
       "last_tg": "2026-12-15",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 528220791,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12953298,
