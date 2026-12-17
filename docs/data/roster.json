@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T21:00:22Z",
+  "updated_at": "2026-12-17T21:15:19Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -97,9 +97,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-17",
       "live": {
-        "match": 528436725,
-        "game": "Team Empire Wars",
-        "format": "3v3"
+        "match": 528440616,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -168,9 +168,9 @@
       "last_tg": "2026-12-17",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528436725,
-        "game": "Team Empire Wars",
-        "format": "3v3"
+        "match": 528440616,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -182,7 +182,12 @@
       "cur_tg": 1399,
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-14"
+      "last_tg": "2026-12-14",
+      "live": {
+        "match": 528440616,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1835814,
@@ -251,22 +256,6 @@
       "last_1v1": "2026-06-24"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1235,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 528431029,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 10608499,
       "country": "Venezuela",
       "tag": "JAGR I Milanesito",
@@ -276,6 +265,22 @@
       "max_tg": 1412,
       "last_tg": "2026-11-25",
       "last_1v1": "2026-11-17"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1219,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-11-13",
+      "live": {
+        "match": 528440047,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13087608,
