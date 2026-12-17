@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T04:15:13Z",
+  "updated_at": "2026-12-17T04:45:11Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -43,6 +43,17 @@
   },
   "players": [
     {
+      "profile_id": 12359161,
+      "country": "México",
+      "tag": "JAGR | Virus",
+      "cur_1v1": 1768,
+      "max_1v1": 1894,
+      "cur_tg": 1471,
+      "max_tg": 1638,
+      "last_tg": "2026-12-16",
+      "last_1v1": "2026-12-17"
+    },
+    {
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
@@ -52,22 +63,6 @@
       "max_tg": 1570,
       "last_1v1": "2026-12-14",
       "last_tg": "2026-12-17"
-    },
-    {
-      "profile_id": 12359161,
-      "country": "México",
-      "tag": "JAGR | Virus",
-      "cur_1v1": 1759,
-      "max_1v1": 1894,
-      "cur_tg": 1471,
-      "max_tg": 1638,
-      "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528304516,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12989767,
@@ -370,17 +365,12 @@
       "profile_id": 12820653,
       "country": "Colombia",
       "tag": "JAGR | Ojimenezg87",
-      "cur_1v1": 806,
+      "cur_1v1": 823,
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-10-24",
-      "live": {
-        "match": 528304312,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-17",
+      "last_tg": "2026-10-24"
     },
     {
       "profile_id": 9357272,
