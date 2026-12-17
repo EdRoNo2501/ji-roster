@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T20:30:20Z",
+  "updated_at": "2026-12-17T21:00:22Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -57,17 +57,12 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1734,
+      "cur_1v1": 1751,
       "max_1v1": 1894,
       "cur_tg": 1471,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528429333,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 12989767,
@@ -97,14 +92,14 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1468,
+      "cur_tg": 1448,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-17",
       "live": {
-        "match": 528430938,
-        "game": "Team Random Map",
-        "format": "2v2"
+        "match": 528436725,
+        "game": "Team Empire Wars",
+        "format": "3v3"
       }
     },
     {
@@ -168,14 +163,14 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1304,
+      "cur_tg": 1289,
       "max_tg": 1475,
-      "last_tg": "2026-12-13",
+      "last_tg": "2026-12-17",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528430938,
-        "game": "Team Random Map",
-        "format": "2v2"
+        "match": 528436725,
+        "game": "Team Empire Wars",
+        "format": "3v3"
       }
     },
     {
