@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T21:30:20Z",
+  "updated_at": "2026-12-17T21:45:12Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -62,7 +62,12 @@
       "cur_tg": 1471,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528445954,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -84,7 +89,12 @@
       "cur_tg": 1554,
       "max_tg": 1721,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528444101,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -161,7 +171,12 @@
       "cur_tg": 1278,
       "max_tg": 1475,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528444101,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13258119,
@@ -172,7 +187,12 @@
       "cur_tg": 1385,
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528444101,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1835814,
@@ -342,7 +362,12 @@
       "cur_tg": 1388,
       "max_tg": 1407,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528444101,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13222272,
