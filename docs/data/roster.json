@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T00:30:19Z",
+  "updated_at": "2026-12-17T00:45:11Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -48,15 +48,10 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1767,
       "max_1v1": 1768,
-      "cur_tg": 1488,
+      "cur_tg": 1501,
       "max_tg": 1570,
       "last_1v1": "2026-12-14",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528271899,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 12359161,
@@ -67,7 +62,12 @@
       "cur_tg": 1471,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528273851,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12989767,
@@ -97,15 +97,10 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1441,
+      "cur_tg": 1455,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528271899,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 12577150,
@@ -157,15 +152,10 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1379,
+      "cur_tg": 1395,
       "max_tg": 1432,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 528271899,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 12950375,
@@ -190,22 +180,6 @@
       "last_tg": "2026-12-14"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1322,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528269181,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -222,15 +196,21 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1309,
       "max_1v1": 1341,
-      "cur_tg": 1383,
+      "cur_tg": 1399,
       "max_tg": 1552,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-09-20",
-      "live": {
-        "match": 528271899,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-09-20"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1306,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 13026074,
