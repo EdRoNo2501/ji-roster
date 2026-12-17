@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T01:15:12Z",
+  "updated_at": "2026-12-17T01:45:12Z",
   "baseline": {
     "taken_at": "2026-12-16T14:00:21Z",
     "ranks": {
@@ -84,7 +84,12 @@
       "cur_tg": 1504,
       "max_tg": 1721,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528282406,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -112,14 +117,14 @@
       "profile_id": 10037286,
       "country": "Uruguay",
       "tag": "JAGR | Quaa",
-      "cur_1v1": 1453,
+      "cur_1v1": 1436,
       "max_1v1": 1509,
       "cur_tg": 1358,
       "max_tg": 1458,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16",
+      "last_1v1": "2026-12-17",
       "live": {
-        "match": 528278633,
+        "match": 528282518,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -202,22 +207,6 @@
       "last_1v1": "2026-09-20"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1306,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-17",
-      "live": {
-        "match": 528277942,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13026074,
       "country": "Perú",
       "tag": "JAGR | Javi",
@@ -227,6 +216,17 @@
       "max_tg": 1313,
       "last_tg": "2026-12-16",
       "last_1v1": "2026-11-01"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1291,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-17"
     },
     {
       "profile_id": 12722759,
