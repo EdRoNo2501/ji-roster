@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-17T22:00:19Z",
+  "updated_at": "2026-12-17T22:15:11Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -81,15 +81,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1557,
       "max_1v1": 1676,
-      "cur_tg": 1554,
+      "cur_tg": 1568,
       "max_tg": 1721,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528444101,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1025121,
@@ -163,15 +158,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1278,
+      "cur_tg": 1302,
       "max_tg": 1475,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528444101,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -179,15 +169,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1343,
       "max_1v1": 1439,
-      "cur_tg": 1385,
+      "cur_tg": 1404,
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-17",
-      "live": {
-        "match": 528444101,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17"
     },
     {
       "profile_id": 1835814,
@@ -354,15 +339,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1105,
       "max_1v1": 1120,
-      "cur_tg": 1388,
+      "cur_tg": 1407,
       "max_tg": 1407,
-      "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528444101,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-17",
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13222272,
