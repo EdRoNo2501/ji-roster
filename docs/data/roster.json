@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-18T03:30:18Z",
+  "updated_at": "2026-12-18T03:45:16Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -62,7 +62,12 @@
       "cur_tg": 1471,
       "max_tg": 1638,
       "last_tg": "2026-12-16",
-      "last_1v1": "2026-12-18"
+      "last_1v1": "2026-12-18",
+      "live": {
+        "match": 528501387,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12989767,
@@ -95,7 +100,12 @@
       "cur_tg": 1432,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-17"
+      "last_tg": "2026-12-17",
+      "live": {
+        "match": 528501387,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12577150,
@@ -161,7 +171,12 @@
       "cur_tg": 1317,
       "max_tg": 1475,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528501387,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13258119,
@@ -219,6 +234,17 @@
       "last_1v1": "2026-11-01"
     },
     {
+      "profile_id": 12722759,
+      "country": "Perú",
+      "tag": "JAGR | STYLORD",
+      "cur_1v1": 1284,
+      "max_1v1": 1470,
+      "cur_tg": 1333,
+      "max_tg": 1426,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18"
+    },
+    {
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
@@ -228,22 +254,6 @@
       "max_tg": 1075,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-11-13"
-    },
-    {
-      "profile_id": 12722759,
-      "country": "Perú",
-      "tag": "JAGR | STYLORD",
-      "cur_1v1": 1269,
-      "max_1v1": 1470,
-      "cur_tg": 1333,
-      "max_tg": 1426,
-      "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528497813,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 761809,
