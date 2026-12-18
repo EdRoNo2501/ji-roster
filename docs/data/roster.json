@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-18T02:45:14Z",
+  "updated_at": "2026-12-18T03:00:21Z",
   "baseline": {
     "taken_at": "2026-12-17T14:00:32Z",
     "ranks": {
@@ -75,15 +75,10 @@
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1501,
+      "cur_tg": 1479,
       "max_tg": 1508,
-      "last_tg": "2026-12-15",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 528488928,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 3964428,
@@ -258,7 +253,12 @@
       "cur_tg": 1313,
       "max_tg": 1426,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-11"
+      "last_tg": "2026-12-11",
+      "live": {
+        "match": 528493408,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 761809,
@@ -395,17 +395,12 @@
       "profile_id": 12820653,
       "country": "Colombia",
       "tag": "JAGR | Ojimenezg87",
-      "cur_1v1": 823,
+      "cur_1v1": 839,
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
-      "last_1v1": "2026-12-17",
-      "last_tg": "2026-10-24",
-      "live": {
-        "match": 528488966,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-10-24"
     },
     {
       "profile_id": 9357272,
