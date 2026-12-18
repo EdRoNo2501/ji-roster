@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-18T21:45:15Z",
+  "updated_at": "2026-12-18T22:00:19Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -84,7 +84,12 @@
       "cur_tg": 1551,
       "max_tg": 1721,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 528660212,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -95,7 +100,12 @@
       "cur_tg": 1446,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528660212,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -117,7 +127,12 @@
       "cur_tg": 1371,
       "max_tg": 1458,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528660212,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -183,7 +198,12 @@
       "cur_tg": 1385,
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528661395,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
@@ -219,6 +239,17 @@
       "last_1v1": "2026-11-01"
     },
     {
+      "profile_id": 12722759,
+      "country": "Perú",
+      "tag": "JAGR | STYLORD",
+      "cur_1v1": 1285,
+      "max_1v1": 1470,
+      "cur_tg": 1333,
+      "max_tg": 1426,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18"
+    },
+    {
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
@@ -230,22 +261,6 @@
       "last_tg": "2026-11-13"
     },
     {
-      "profile_id": 12722759,
-      "country": "Perú",
-      "tag": "JAGR | STYLORD",
-      "cur_1v1": 1268,
-      "max_1v1": 1470,
-      "cur_tg": 1333,
-      "max_tg": 1426,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528656706,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -254,7 +269,12 @@
       "cur_tg": 1462,
       "max_tg": 1482,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 528660212,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 10608499,
