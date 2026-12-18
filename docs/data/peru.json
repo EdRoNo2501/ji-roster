@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-18T21:30:20Z",
+  "updated_at": "2026-12-18T21:45:15Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -19,15 +19,10 @@
       "clan": "JAGR",
       "cur_1v1": 1557,
       "max_1v1": 1676,
-      "cur_tg": 1538,
+      "cur_tg": 1551,
       "max_tg": 1721,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528650913,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1025121,
@@ -52,22 +47,6 @@
       "last_1v1": "2026-11-01"
     },
     {
-      "profile_id": 12722759,
-      "tag": "STYLORD",
-      "clan": "JAGR",
-      "cur_1v1": 1284,
-      "max_1v1": 1470,
-      "cur_tg": 1333,
-      "max_tg": 1426,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528652069,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12573559,
       "tag": "OLD BUST@",
       "clan": "JAGR",
@@ -77,6 +56,22 @@
       "max_tg": 1075,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-11-13"
+    },
+    {
+      "profile_id": 12722759,
+      "tag": "STYLORD",
+      "clan": "JAGR",
+      "cur_1v1": 1268,
+      "max_1v1": 1470,
+      "cur_tg": 1333,
+      "max_tg": 1426,
+      "last_1v1": "2026-12-18",
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528656706,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
