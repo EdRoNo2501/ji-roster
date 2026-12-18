@@ -1,6 +1,6 @@
 {
   "name": "Costa Rica",
-  "updated_at": "2026-12-18T22:00:19Z",
+  "updated_at": "2026-12-18T22:30:19Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -15,15 +15,10 @@
       "clan": "JAGR",
       "cur_1v1": 1266,
       "max_1v1": 1267,
-      "cur_tg": 1462,
+      "cur_tg": 1474,
       "max_tg": 1482,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 528660212,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-06-24"
     }
   ],
   "show_top": 15
