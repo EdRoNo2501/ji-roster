@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-18T19:00:35Z",
+  "updated_at": "2026-12-18T19:15:17Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -81,14 +81,14 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1557,
       "max_1v1": 1676,
-      "cur_tg": 1547,
+      "cur_tg": 1530,
       "max_tg": 1721,
-      "last_tg": "2026-12-17",
+      "last_tg": "2026-12-18",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 528621267,
+        "match": 528626041,
         "game": "Team Random Map",
-        "format": "2v2"
+        "format": "4v4"
       }
     },
     {
@@ -169,6 +169,22 @@
       "last_1v1": "2026-12-16"
     },
     {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1355,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-18",
+      "live": {
+        "match": 528626041,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
+    },
+    {
       "profile_id": 13258119,
       "country": "Colombia",
       "tag": "JAGR | juankof",
@@ -178,22 +194,6 @@
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-12-18"
-    },
-    {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1336,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-18",
-      "live": {
-        "match": 528620235,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1835814,
@@ -333,14 +333,14 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1128,
       "max_1v1": 1213,
-      "cur_tg": 1320,
+      "cur_tg": 1311,
       "max_tg": 1415,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-18",
       "live": {
-        "match": 528621267,
+        "match": 528626041,
         "game": "Team Random Map",
-        "format": "2v2"
+        "format": "4v4"
       }
     },
     {

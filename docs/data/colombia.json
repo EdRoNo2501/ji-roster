@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-18T19:00:35Z",
+  "updated_at": "2026-12-18T19:15:17Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -39,6 +39,22 @@
       "last_tg": "2026-12-18"
     },
     {
+      "profile_id": 1981408,
+      "tag": "Herol",
+      "clan": "JAGR",
+      "cur_1v1": 1355,
+      "max_1v1": 1494,
+      "cur_tg": 1296,
+      "max_tg": 1419,
+      "last_tg": "2026-09-24",
+      "last_1v1": "2026-12-18",
+      "live": {
+        "match": 528626041,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
+    },
+    {
       "profile_id": 13258119,
       "tag": "juankof",
       "clan": "JAGR",
@@ -48,22 +64,6 @@
       "max_tg": 1483,
       "last_1v1": "2026-12-16",
       "last_tg": "2026-12-18"
-    },
-    {
-      "profile_id": 1981408,
-      "tag": "Herol",
-      "clan": "JAGR",
-      "cur_1v1": 1336,
-      "max_1v1": 1494,
-      "cur_tg": 1296,
-      "max_tg": 1419,
-      "last_tg": "2026-09-24",
-      "last_1v1": "2026-12-18",
-      "live": {
-        "match": 528620235,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1835814,
@@ -82,14 +82,14 @@
       "clan": "JAGR",
       "cur_1v1": 1128,
       "max_1v1": 1213,
-      "cur_tg": 1320,
+      "cur_tg": 1311,
       "max_tg": 1415,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-18",
       "live": {
-        "match": 528621267,
+        "match": 528626041,
         "game": "Team Random Map",
-        "format": "2v2"
+        "format": "4v4"
       }
     },
     {
