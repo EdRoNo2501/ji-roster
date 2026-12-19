@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-19T18:15:25Z",
+  "updated_at": "2026-12-19T18:30:37Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -95,12 +95,7 @@
       "cur_tg": 1459,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528848959,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-18"
     },
     {
       "profile_id": 12577150,
@@ -191,22 +186,6 @@
       "last_1v1": "2026-12-19"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1323,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 528848789,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -226,10 +205,21 @@
       "cur_tg": 1431,
       "max_tg": 1552,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-09-20",
+      "last_1v1": "2026-09-20"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1308,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-11-13",
       "live": {
-        "match": 528848959,
-        "game": "Unranked",
+        "match": 528855123,
+        "game": "1v1 Random Map",
         "format": "1v1"
       }
     },
