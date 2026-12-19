@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-19T22:30:17Z",
+  "updated_at": "2026-12-19T22:45:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -56,7 +56,12 @@
       "cur_tg": 1428,
       "max_tg": 1432,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-06"
+      "last_1v1": "2026-11-06",
+      "live": {
+        "match": 528910711,
+        "game": "Quick Play 1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13067703,
