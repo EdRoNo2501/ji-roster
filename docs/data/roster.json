@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-19T09:00:19Z",
+  "updated_at": "2026-12-19T12:30:18Z",
   "baseline": {
     "taken_at": "2026-12-18T14:00:28Z",
     "ranks": {
@@ -205,7 +205,13 @@
       "cur_tg": 1431,
       "max_tg": 1552,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-09-20"
+      "last_1v1": "2026-09-20",
+      "live": {
+        "match": 528782768,
+        "game": "1v1 Random Map",
+        "format": "1v1",
+        "account": "GoodByeWorld"
+      }
     },
     {
       "profile_id": 13026074,
