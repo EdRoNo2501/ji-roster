@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-19T23:45:22Z",
+  "updated_at": "2026-12-20T00:00:23Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -64,9 +64,9 @@
       "last_tg": "2026-12-18",
       "last_1v1": "2026-12-19",
       "live": {
-        "match": 528916725,
-        "game": "Unranked",
-        "format": "4v4"
+        "match": 528925133,
+        "game": "1v1 Random Map",
+        "format": "1v1"
       }
     },
     {
@@ -100,12 +100,7 @@
       "cur_tg": 1476,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 528916725,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 12577150,
@@ -127,7 +122,12 @@
       "cur_tg": 1401,
       "max_tg": 1458,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528925405,
+        "game": "Unranked",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 2057662,
@@ -160,12 +160,7 @@
       "cur_tg": 1428,
       "max_tg": 1432,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 528916725,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 12950375,
@@ -176,12 +171,7 @@
       "cur_tg": 1340,
       "max_tg": 1475,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 528916725,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -228,17 +218,6 @@
       "last_tg": "2026-12-16"
     },
     {
-      "profile_id": 13013041,
-      "country": "Venezuela",
-      "tag": "JAGR | GoodByeWorld",
-      "cur_1v1": 1309,
-      "max_1v1": 1341,
-      "cur_tg": 1431,
-      "max_tg": 1552,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-09-20"
-    },
-    {
       "profile_id": 13026074,
       "country": "Perú",
       "tag": "JAGR | Javi",
@@ -249,9 +228,9 @@
       "last_tg": "2026-12-17",
       "last_1v1": "2026-11-01",
       "live": {
-        "match": 528916725,
+        "match": 528925405,
         "game": "Unranked",
-        "format": "4v4"
+        "format": "1v1"
       }
     },
     {
@@ -265,8 +244,8 @@
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-18",
       "live": {
-        "match": 528916725,
-        "game": "Unranked",
+        "match": 528925637,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },
@@ -282,20 +261,19 @@
       "last_1v1": "2026-06-24"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1230,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
+      "profile_id": 13013041,
+      "country": "Venezuela",
+      "via": {
+        "id": 25916329,
+        "listed_last": "2026-09-20"
+      },
+      "tag": "JAGR | GoodByeWorld",
+      "cur_1v1": 1263,
+      "max_1v1": 1357,
+      "cur_tg": 1366,
+      "max_tg": 1445,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 528922383,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 10608499,
@@ -317,12 +295,7 @@
       "cur_tg": 1348,
       "max_tg": 1352,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-08-29",
-      "live": {
-        "match": 528916725,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-08-29"
     },
     {
       "profile_id": 13190355,
@@ -334,6 +307,22 @@
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-14"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1215,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 528925819,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 4229230,
@@ -357,8 +346,8 @@
       "last_tg": "2026-12-17",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 528916725,
-        "game": "Unranked",
+        "match": 528925637,
+        "game": "Team Random Map",
         "format": "4v4"
       }
     },

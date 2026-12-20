@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-19T21:15:26Z",
+  "updated_at": "2026-12-20T00:00:23Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -13,14 +13,17 @@
   "players": [
     {
       "profile_id": 13013041,
+      "via": {
+        "id": 25916329,
+        "listed_last": "2026-09-20"
+      },
       "tag": "GoodByeWorld",
-      "clan": "JAGR",
-      "cur_1v1": 1309,
-      "max_1v1": 1341,
-      "cur_tg": 1431,
-      "max_tg": 1552,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-09-20"
+      "cur_1v1": 1263,
+      "max_1v1": 1357,
+      "cur_tg": 1366,
+      "max_tg": 1445,
+      "last_1v1": "2026-12-19",
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 10608499,
