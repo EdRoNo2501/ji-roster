@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T17:30:19Z",
+  "updated_at": "2026-12-20T17:45:14Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -87,6 +87,17 @@
       "last_1v1": "2026-12-20"
     },
     {
+      "profile_id": 12577150,
+      "country": "Colombia",
+      "tag": "JAGR | Carmelo maradona",
+      "cur_1v1": 1555,
+      "max_1v1": 1619,
+      "cur_tg": 1454,
+      "max_tg": 1582,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-19"
+    },
+    {
       "profile_id": 1025121,
       "country": "Perú",
       "tag": "JAGR | Rojnar",
@@ -96,22 +107,6 @@
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-20"
-    },
-    {
-      "profile_id": 12577150,
-      "country": "Colombia",
-      "tag": "JAGR | Carmelo maradona",
-      "cur_1v1": 1542,
-      "max_1v1": 1619,
-      "cur_tg": 1454,
-      "max_tg": 1582,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529090297,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10037286,
@@ -158,22 +153,6 @@
       "last_1v1": "2026-11-06"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1396,
-      "max_1v1": 1494,
-      "cur_tg": 1286,
-      "max_tg": 1419,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529089054,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12950375,
       "country": "México",
       "tag": "JAGR | TheButterfly_Effect",
@@ -183,6 +162,17 @@
       "max_tg": 1475,
       "last_tg": "2026-12-19",
       "last_1v1": "2026-12-16"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1378,
+      "max_1v1": 1494,
+      "cur_tg": 1286,
+      "max_tg": 1419,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 13258119,
