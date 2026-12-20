@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T21:45:14Z",
+  "updated_at": "2026-12-20T22:00:22Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -46,17 +46,12 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1765,
-      "max_1v1": 1781,
+      "cur_1v1": 1784,
+      "max_1v1": 1784,
       "cur_tg": 1537,
       "max_tg": 1570,
-      "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529147728,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 12359161,
@@ -64,15 +59,10 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1735,
       "max_1v1": 1894,
-      "cur_tg": 1432,
+      "cur_tg": 1418,
       "max_tg": 1638,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529149874,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 12989767,
@@ -91,15 +81,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1610,
       "max_1v1": 1676,
-      "cur_tg": 1573,
+      "cur_tg": 1555,
       "max_tg": 1721,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529149874,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1025121,
@@ -118,15 +103,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1535,
       "max_1v1": 1619,
-      "cur_tg": 1440,
+      "cur_tg": 1426,
       "max_tg": 1582,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529149874,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10037286,
@@ -314,15 +294,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1392,
+      "cur_tg": 1379,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529149874,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 4229230,
