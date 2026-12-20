@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T00:00:23Z",
+  "updated_at": "2026-12-20T00:15:16Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -276,6 +276,17 @@
       "last_tg": "2026-12-19"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1233,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-10"
+    },
+    {
       "profile_id": 10608499,
       "country": "Venezuela",
       "tag": "JAGR I Milanesito",
@@ -307,22 +318,6 @@
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-14"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1215,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-19",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 528925819,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4229230,
