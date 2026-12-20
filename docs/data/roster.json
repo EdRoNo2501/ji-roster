@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T01:30:33Z",
+  "updated_at": "2026-12-20T01:45:14Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -92,12 +92,12 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1487,
+      "cur_tg": 1501,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 528937650,
+        "match": 528941442,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -119,12 +119,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1451,
       "max_1v1": 1509,
-      "cur_tg": 1414,
+      "cur_tg": 1432,
       "max_tg": 1458,
       "last_tg": "2026-12-20",
       "last_1v1": "2026-12-17",
       "live": {
-        "match": 528937650,
+        "match": 528941442,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -301,7 +301,12 @@
       "cur_tg": 1348,
       "max_tg": 1352,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-08-29"
+      "last_1v1": "2026-08-29",
+      "live": {
+        "match": 528941442,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13190355,
@@ -345,7 +350,12 @@
       "cur_tg": 1318,
       "max_tg": 1415,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18"
+      "last_tg": "2026-12-18",
+      "live": {
+        "match": 528941442,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13505523,
