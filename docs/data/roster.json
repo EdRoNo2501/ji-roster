@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T20:15:15Z",
+  "updated_at": "2026-12-20T20:45:16Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -59,12 +59,12 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1735,
       "max_1v1": 1894,
-      "cur_tg": 1445,
+      "cur_tg": 1432,
       "max_tg": 1638,
       "last_tg": "2026-12-20",
       "last_1v1": "2026-12-20",
       "live": {
-        "match": 529129434,
+        "match": 529136670,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -108,12 +108,12 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1535,
       "max_1v1": 1619,
-      "cur_tg": 1454,
+      "cur_tg": 1440,
       "max_tg": 1582,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
+      "last_tg": "2026-12-20",
       "live": {
-        "match": 529129434,
+        "match": 529136670,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -304,12 +304,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1400,
+      "cur_tg": 1388,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-14",
+      "last_tg": "2026-12-20",
       "live": {
-        "match": 529129434,
+        "match": 529136670,
         "game": "Team Random Map",
         "format": "4v4"
       }
