@@ -1,8 +1,8 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-20T00:00:23Z",
+  "updated_at": "2026-12-20T14:00:19Z",
   "baseline": {
-    "taken_at": "2026-12-19T14:00:34Z",
+    "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
       "13013041": 1,
       "10608499": 2,
@@ -23,7 +23,13 @@
       "cur_tg": 1366,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 529048734,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "GoodByeWorld"
+      }
     },
     {
       "profile_id": 10608499,
