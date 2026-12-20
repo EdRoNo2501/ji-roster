@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T00:30:19Z",
+  "updated_at": "2026-12-20T00:45:15Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -95,7 +95,12 @@
       "cur_tg": 1476,
       "max_tg": 1502,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-19"
+      "last_tg": "2026-12-19",
+      "live": {
+        "match": 528932208,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -117,7 +122,12 @@
       "cur_tg": 1401,
       "max_tg": 1458,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 528932208,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -219,20 +229,26 @@
       "last_1v1": "2026-11-01"
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1269,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-11-10"
+    },
+    {
       "profile_id": 12722759,
       "country": "Perú",
       "tag": "JAGR | STYLORD",
       "cur_1v1": 1268,
       "max_1v1": 1470,
-      "cur_tg": 1333,
+      "cur_tg": 1318,
       "max_tg": 1426,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-18",
-      "live": {
-        "match": 528925637,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 761809,
@@ -259,22 +275,6 @@
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-19"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1253,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 528930023,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10608499,
@@ -326,15 +326,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1377,
+      "cur_tg": 1360,
       "max_tg": 1446,
-      "last_tg": "2026-12-17",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 528925637,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-20",
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
