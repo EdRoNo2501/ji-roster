@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T01:45:14Z",
+  "updated_at": "2026-12-20T02:00:19Z",
   "baseline": {
     "taken_at": "2026-12-19T14:00:34Z",
     "ranks": {
@@ -92,12 +92,12 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1501,
-      "max_tg": 1502,
+      "cur_tg": 1518,
+      "max_tg": 1518,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 528941442,
+        "match": 528943813,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -119,12 +119,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1451,
       "max_1v1": 1509,
-      "cur_tg": 1432,
+      "cur_tg": 1451,
       "max_tg": 1458,
       "last_tg": "2026-12-20",
       "last_1v1": "2026-12-17",
       "live": {
-        "match": 528941442,
+        "match": 528943813,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -232,14 +232,14 @@
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1269,
+      "cur_1v1": 1287,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-11-10",
       "live": {
-        "match": 528939376,
+        "match": 528943232,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -298,12 +298,12 @@
       "tag": "JAGR | CIHUACOATL",
       "cur_1v1": 1218,
       "max_1v1": 1218,
-      "cur_tg": 1348,
-      "max_tg": 1352,
-      "last_tg": "2026-12-19",
+      "cur_tg": 1370,
+      "max_tg": 1370,
+      "last_tg": "2026-12-20",
       "last_1v1": "2026-08-29",
       "live": {
-        "match": 528941442,
+        "match": 528943813,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -347,12 +347,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1128,
       "max_1v1": 1213,
-      "cur_tg": 1318,
+      "cur_tg": 1340,
       "max_tg": 1415,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-18",
+      "last_tg": "2026-12-20",
       "live": {
-        "match": 528941442,
+        "match": 528943813,
         "game": "Team Random Map",
         "format": "4v4"
       }
