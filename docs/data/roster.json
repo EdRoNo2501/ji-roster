@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T14:00:19Z",
+  "updated_at": "2026-12-20T14:15:16Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -261,16 +261,10 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1263,
       "max_1v1": 1357,
-      "cur_tg": 1366,
+      "cur_tg": 1384,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529048734,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "GoodByeWorld"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10608499,
