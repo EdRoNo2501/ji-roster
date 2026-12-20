@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T20:45:16Z",
+  "updated_at": "2026-12-20T21:00:19Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -59,12 +59,12 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1735,
       "max_1v1": 1894,
-      "cur_tg": 1432,
+      "cur_tg": 1445,
       "max_tg": 1638,
       "last_tg": "2026-12-20",
       "last_1v1": "2026-12-20",
       "live": {
-        "match": 529136670,
+        "match": 529140778,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -89,7 +89,12 @@
       "cur_tg": 1591,
       "max_tg": 1721,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529140778,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 1025121,
@@ -108,12 +113,12 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1535,
       "max_1v1": 1619,
-      "cur_tg": 1440,
+      "cur_tg": 1453,
       "max_tg": 1582,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529136670,
+        "match": 529140778,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -304,12 +309,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1388,
+      "cur_tg": 1403,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529136670,
+        "match": 529140778,
         "game": "Team Random Map",
         "format": "4v4"
       }
