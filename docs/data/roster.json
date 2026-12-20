@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T18:30:28Z",
+  "updated_at": "2026-12-20T18:45:15Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -169,22 +169,6 @@
       "last_1v1": "2026-12-16"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1378,
-      "max_1v1": 1494,
-      "cur_tg": 1286,
-      "max_tg": 1419,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529100751,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13258119,
       "country": "Colombia",
       "tag": "JAGR | juankof",
@@ -194,6 +178,22 @@
       "max_tg": 1483,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-19"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1362,
+      "max_1v1": 1494,
+      "cur_tg": 1286,
+      "max_tg": 1419,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529107264,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12573559,
@@ -271,15 +271,10 @@
       "tag": "JAGR | STYLORD",
       "cur_1v1": 1253,
       "max_1v1": 1470,
-      "cur_tg": 1318,
+      "cur_tg": 1333,
       "max_tg": 1426,
       "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529100808,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10608499,
