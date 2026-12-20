@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-20T19:30:28Z",
+  "updated_at": "2026-12-20T20:00:35Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -31,14 +31,14 @@
       "profile_id": 12577150,
       "country": "Colombia",
       "tag": "JAGR | Carmelo maradona",
-      "cur_1v1": 1538,
+      "cur_1v1": 1552,
       "max_1v1": 1619,
       "cur_tg": 1454,
       "max_tg": 1582,
       "last_1v1": "2026-12-20",
       "last_tg": "2026-12-19",
       "live": {
-        "match": 529116052,
+        "match": 529120508,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -58,17 +58,12 @@
       "profile_id": 1981408,
       "tag": "Herol",
       "clan": "JAGR",
-      "cur_1v1": 1348,
+      "cur_1v1": 1366,
       "max_1v1": 1494,
       "cur_tg": 1286,
       "max_tg": 1419,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529113580,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1835814,
