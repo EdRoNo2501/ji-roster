@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-20T20:00:35Z",
+  "updated_at": "2026-12-20T20:14:15Z",
   "baseline": {
     "taken_at": "2026-12-20T14:00:19Z",
     "ranks": {
@@ -87,22 +87,6 @@
       "last_1v1": "2026-12-20"
     },
     {
-      "profile_id": 12577150,
-      "country": "Colombia",
-      "tag": "JAGR | Carmelo maradona",
-      "cur_1v1": 1552,
-      "max_1v1": 1619,
-      "cur_tg": 1454,
-      "max_tg": 1582,
-      "last_1v1": "2026-12-20",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529120508,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1025121,
       "country": "Perú",
       "tag": "JAGR | Rojnar",
@@ -112,6 +96,17 @@
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-20"
+    },
+    {
+      "profile_id": 12577150,
+      "country": "Colombia",
+      "tag": "JAGR | Carmelo maradona",
+      "cur_1v1": 1535,
+      "max_1v1": 1619,
+      "cur_tg": 1454,
+      "max_tg": 1582,
+      "last_1v1": "2026-12-20",
+      "last_tg": "2026-12-19"
     },
     {
       "profile_id": 10037286,
