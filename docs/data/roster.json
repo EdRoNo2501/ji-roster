@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-21T21:15:36Z",
+  "updated_at": "2026-12-21T21:45:31Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:21Z",
     "ranks": {
@@ -158,14 +158,14 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1324,
+      "cur_tg": 1339,
       "max_tg": 1475,
       "last_tg": "2026-12-21",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 529357825,
+        "match": 529369267,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -174,14 +174,14 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1376,
       "max_1v1": 1439,
-      "cur_tg": 1385,
+      "cur_tg": 1398,
       "max_tg": 1483,
       "last_1v1": "2026-12-18",
       "last_tg": "2026-12-21",
       "live": {
-        "match": 529357825,
+        "match": 529369267,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -226,7 +226,12 @@
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-11-10"
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 529369227,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13026074,
@@ -326,15 +331,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1344,
+      "cur_tg": 1359,
       "max_tg": 1446,
       "last_tg": "2026-12-21",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 529357825,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
@@ -356,7 +356,12 @@
       "cur_tg": 1392,
       "max_tg": 1407,
       "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 529369267,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13222272,
