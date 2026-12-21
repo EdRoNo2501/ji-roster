@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-21T21:45:31Z",
+  "updated_at": "2026-12-21T22:15:17Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:21Z",
     "ranks": {
@@ -158,15 +158,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1339,
+      "cur_tg": 1322,
       "max_tg": 1475,
       "last_tg": "2026-12-21",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 529369267,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -174,15 +169,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1376,
       "max_1v1": 1439,
-      "cur_tg": 1398,
+      "cur_tg": 1379,
       "max_tg": 1483,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-21",
-      "live": {
-        "match": 529369267,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 1981408,
@@ -218,22 +208,6 @@
       "last_tg": "2026-12-16"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1304,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 529369227,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13026074,
       "country": "Perú",
       "tag": "JAGR | Javi",
@@ -243,6 +217,17 @@
       "max_tg": 1313,
       "last_tg": "2026-12-21",
       "last_1v1": "2026-11-01"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1289,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-21",
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 761809,
@@ -353,15 +338,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1105,
       "max_1v1": 1120,
-      "cur_tg": 1392,
+      "cur_tg": 1373,
       "max_tg": 1407,
-      "last_tg": "2026-12-17",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 529369267,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21",
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13222272,
