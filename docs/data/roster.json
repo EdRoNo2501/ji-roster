@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-21T20:30:35Z",
+  "updated_at": "2026-12-21T20:45:16Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:21Z",
     "ranks": {
@@ -51,7 +51,12 @@
       "cur_tg": 1525,
       "max_tg": 1570,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-21"
+      "last_tg": "2026-12-21",
+      "live": {
+        "match": 529354660,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12359161,
@@ -95,13 +100,7 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529348296,
-        "game": "Team Random Map",
-        "format": "3v3",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 12577150,
@@ -164,15 +163,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1340,
+      "cur_tg": 1324,
       "max_tg": 1475,
-      "last_tg": "2026-12-19",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 529351758,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21",
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -180,15 +174,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1376,
       "max_1v1": 1439,
-      "cur_tg": 1403,
+      "cur_tg": 1385,
       "max_tg": 1483,
       "last_1v1": "2026-12-18",
-      "last_tg": "2026-12-19",
-      "live": {
-        "match": 529351758,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21"
     },
     {
       "profile_id": 1981408,
@@ -332,15 +321,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1360,
+      "cur_tg": 1344,
       "max_tg": 1446,
-      "last_tg": "2026-12-20",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 529351758,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2026-12-21",
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
