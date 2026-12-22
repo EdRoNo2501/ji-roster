@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-22T17:30:18Z",
+  "updated_at": "2026-12-22T18:15:18Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -19,7 +19,7 @@
       "clan": "JAGR",
       "cur_1v1": 1610,
       "max_1v1": 1676,
-      "cur_tg": 1492,
+      "cur_tg": 1469,
       "max_tg": 1721,
       "last_tg": "2026-12-22",
       "last_1v1": "2026-12-20"
