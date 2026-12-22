@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-22T01:15:17Z",
+  "updated_at": "2026-12-22T01:30:19Z",
   "baseline": {
     "taken_at": "2026-12-21T14:00:21Z",
     "ranks": {
@@ -84,7 +84,12 @@
       "cur_tg": 1555,
       "max_tg": 1721,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 529408776,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -97,9 +102,9 @@
       "last_1v1": "2026-12-21",
       "last_tg": "2026-12-20",
       "live": {
-        "match": 529405047,
-        "game": "Unranked",
-        "format": "1v1"
+        "match": 529408776,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -111,12 +116,7 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529405047,
-        "game": "Unranked",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10037286,
@@ -127,7 +127,12 @@
       "cur_tg": 1467,
       "max_tg": 1467,
       "last_tg": "2026-12-20",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 529408776,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -253,7 +258,12 @@
       "cur_tg": 1491,
       "max_tg": 1491,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 529408776,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13013041,
@@ -298,12 +308,12 @@
       "tag": "JAGR | CIHUACOATL",
       "cur_1v1": 1218,
       "max_1v1": 1218,
-      "cur_tg": 1359,
+      "cur_tg": 1341,
       "max_tg": 1407,
       "last_tg": "2026-12-22",
       "last_1v1": "2026-08-29",
       "live": {
-        "match": 529403634,
+        "match": 529408696,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -314,12 +324,12 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1333,
+      "cur_tg": 1315,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-22",
       "live": {
-        "match": 529403634,
+        "match": 529408696,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -341,12 +351,12 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1315,
+      "cur_tg": 1298,
       "max_tg": 1446,
       "last_tg": "2026-12-22",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 529403634,
+        "match": 529408696,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -357,12 +367,12 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1111,
       "max_1v1": 1213,
-      "cur_tg": 1353,
+      "cur_tg": 1335,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
       "last_tg": "2026-12-22",
       "live": {
-        "match": 529403634,
+        "match": 529408696,
         "game": "Team Random Map",
         "format": "4v4"
       }
