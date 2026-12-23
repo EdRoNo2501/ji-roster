@@ -1,6 +1,6 @@
 {
   "name": "Venezuela",
-  "updated_at": "2026-12-23T03:15:17Z",
+  "updated_at": "2026-12-23T12:15:33Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -20,7 +20,7 @@
       "tag": "GoodByeWorld",
       "cur_1v1": 1263,
       "max_1v1": 1357,
-      "cur_tg": 1345,
+      "cur_tg": 1329,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-23"
