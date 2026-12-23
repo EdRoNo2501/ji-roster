@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-23T00:15:17Z",
+  "updated_at": "2026-12-23T00:30:20Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -136,15 +136,10 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1476,
+      "cur_tg": 1487,
       "max_tg": 1519,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 529614162,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 12272061,
@@ -293,15 +288,10 @@
       "tag": "JAGR | CIHUACOATL",
       "cur_1v1": 1218,
       "max_1v1": 1218,
-      "cur_tg": 1309,
+      "cur_tg": 1325,
       "max_tg": 1407,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-08-29",
-      "live": {
-        "match": 529614162,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-08-29"
     },
     {
       "profile_id": 13190355,
@@ -331,15 +321,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1228,
+      "cur_tg": 1246,
       "max_tg": 1446,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 529614162,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
@@ -358,15 +343,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1090,
       "max_1v1": 1120,
-      "cur_tg": 1346,
+      "cur_tg": 1361,
       "max_tg": 1407,
-      "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-22",
-      "live": {
-        "match": 529614162,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-23",
+      "last_1v1": "2026-12-22"
     },
     {
       "profile_id": 13222272,
