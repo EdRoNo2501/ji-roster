@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-23T22:00:24Z",
+  "updated_at": "2026-12-23T22:15:15Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:24Z",
     "ranks": {
@@ -86,15 +86,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1610,
       "max_1v1": 1676,
-      "cur_tg": 1411,
+      "cur_tg": 1423,
       "max_tg": 1721,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529810293,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 12577150,
@@ -239,15 +234,10 @@
       "tag": "JAGR | Themoeplay",
       "cur_1v1": 1266,
       "max_1v1": 1267,
-      "cur_tg": 1414,
+      "cur_tg": 1426,
       "max_tg": 1491,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 529810293,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-06-24"
     },
     {
       "profile_id": 13013041,
@@ -336,15 +326,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1216,
+      "cur_tg": 1234,
       "max_tg": 1446,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 529810293,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 12831320,
