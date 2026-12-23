@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-23T23:00:24Z",
+  "updated_at": "2026-12-23T23:30:32Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:24Z",
     "ranks": {
@@ -19,15 +19,10 @@
       "clan": "JAGR",
       "cur_1v1": 1610,
       "max_1v1": 1676,
-      "cur_tg": 1410,
+      "cur_tg": 1390,
       "max_tg": 1721,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-20",
-      "live": {
-        "match": 529824275,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-20"
     },
     {
       "profile_id": 1025121,
