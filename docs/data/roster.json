@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-23T00:30:20Z",
+  "updated_at": "2026-12-23T00:45:22Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -117,7 +117,12 @@
       "cur_tg": 1436,
       "max_tg": 1467,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 529619448,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 2057662,
@@ -245,6 +250,17 @@
       "last_tg": "2026-12-22"
     },
     {
+      "profile_id": 12722759,
+      "country": "Perú",
+      "tag": "JAGR | STYLORD",
+      "cur_1v1": 1253,
+      "max_1v1": 1470,
+      "cur_tg": 1314,
+      "max_tg": 1426,
+      "last_1v1": "2026-12-23",
+      "last_tg": "2026-12-20"
+    },
+    {
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
@@ -254,22 +270,6 @@
       "max_tg": 1227,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-11-10"
-    },
-    {
-      "profile_id": 12722759,
-      "country": "Perú",
-      "tag": "JAGR | STYLORD",
-      "cur_1v1": 1238,
-      "max_1v1": 1470,
-      "cur_tg": 1314,
-      "max_tg": 1426,
-      "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 529616678,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10608499,
@@ -291,7 +291,12 @@
       "cur_tg": 1325,
       "max_tg": 1407,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-08-29"
+      "last_1v1": "2026-08-29",
+      "live": {
+        "match": 529619448,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13190355,
@@ -324,7 +329,12 @@
       "cur_tg": 1246,
       "max_tg": 1446,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 529619448,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12831320,
@@ -346,7 +356,12 @@
       "cur_tg": 1361,
       "max_tg": 1407,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-22"
+      "last_1v1": "2026-12-22",
+      "live": {
+        "match": 529619448,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13222272,
