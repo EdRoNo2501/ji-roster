@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-23T00:45:22Z",
+  "updated_at": "2026-12-23T03:30:18Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -33,7 +33,13 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529645952,
+        "game": "Team Empire Wars",
+        "format": "4v4",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 12573559,

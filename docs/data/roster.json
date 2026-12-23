@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-23T03:15:17Z",
+  "updated_at": "2026-12-23T03:30:18Z",
   "baseline": {
     "taken_at": "2026-12-22T14:00:25Z",
     "ranks": {
@@ -73,12 +73,7 @@
       "cur_tg": 1485,
       "max_tg": 1521,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 529643064,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 3964428,
@@ -111,7 +106,13 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529645952,
+        "game": "Team Empire Wars",
+        "format": "4v4",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 10037286,
@@ -199,7 +200,12 @@
       "cur_tg": 1286,
       "max_tg": 1419,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-23"
+      "last_1v1": "2026-12-23",
+      "live": {
+        "match": 529647042,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
