@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-23T15:30:20Z",
+  "updated_at": "2026-12-23T15:45:17Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:24Z",
     "ranks": {
@@ -161,12 +161,7 @@
       "cur_tg": 1289,
       "max_tg": 1475,
       "last_tg": "2026-12-22",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 529735222,
-        "game": "Quick Play 1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
