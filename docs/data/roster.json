@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T17:30:22Z",
+  "updated_at": "2026-12-24T17:45:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -178,14 +178,14 @@
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1358,
+      "cur_1v1": 1342,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-11-13",
       "live": {
-        "match": 529984247,
+        "match": 529987031,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
