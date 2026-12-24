@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T21:30:18Z",
+  "updated_at": "2026-12-24T21:45:17Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -84,7 +84,12 @@
       "cur_tg": 1376,
       "max_tg": 1721,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-24"
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 530028033,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -161,7 +166,12 @@
       "cur_tg": 1253,
       "max_tg": 1475,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 530028033,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13258119,
@@ -232,7 +242,12 @@
       "cur_tg": 1392,
       "max_tg": 1491,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 530028033,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13013041,
@@ -255,14 +270,14 @@
       "tag": "JAGR | STYLORD",
       "cur_1v1": 1251,
       "max_1v1": 1470,
-      "cur_tg": 1296,
+      "cur_tg": 1281,
       "max_tg": 1426,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-24",
       "live": {
-        "match": 530024410,
+        "match": 530029018,
         "game": "Team Random Map",
-        "format": "3v3"
+        "format": "4v4"
       }
     },
     {
@@ -329,7 +344,12 @@
       "cur_tg": 1225,
       "max_tg": 1446,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 530028033,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12831320,
