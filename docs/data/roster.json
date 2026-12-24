@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T18:15:16Z",
+  "updated_at": "2026-12-24T18:30:18Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -106,7 +106,13 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20"
+      "last_tg": "2026-12-20",
+      "live": {
+        "match": 529995296,
+        "game": "Quick Play Team Random Map",
+        "format": "3v3",
+        "account": "Rojnar"
+      }
     },
     {
       "profile_id": 10037286,
@@ -163,9 +169,9 @@
       "last_tg": "2026-12-24",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 529988123,
-        "game": "Quick Play 1v1 Random Map",
-        "format": "1v1"
+        "match": 529995296,
+        "game": "Quick Play Team Random Map",
+        "format": "3v3"
       }
     },
     {
@@ -183,17 +189,12 @@
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1342,
+      "cur_1v1": 1360,
       "max_1v1": 1620,
       "cur_tg": 1061,
       "max_tg": 1075,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 529987031,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-13"
     },
     {
       "profile_id": 1835814,
@@ -280,7 +281,12 @@
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-11-10"
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 529993058,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -346,7 +352,12 @@
       "cur_tg": 1243,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 529995296,
+        "game": "Quick Play Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13505523,
