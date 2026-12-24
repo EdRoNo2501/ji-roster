@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T23:00:22Z",
+  "updated_at": "2026-12-24T23:15:17Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -51,7 +51,12 @@
       "cur_tg": 1451,
       "max_tg": 1638,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-24"
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 530042515,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12876939,
@@ -84,17 +89,12 @@
       "profile_id": 3964428,
       "country": "Perú",
       "tag": "JAGR | BkB",
-      "cur_1v1": 1594,
+      "cur_1v1": 1613,
       "max_1v1": 1676,
       "cur_tg": 1391,
       "max_tg": 1721,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-24",
-      "live": {
-        "match": 530040667,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-24"
     },
     {
       "profile_id": 12577150,
@@ -185,22 +185,6 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1344,
-      "max_1v1": 1494,
-      "cur_tg": 1286,
-      "max_tg": 1419,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-24",
-      "live": {
-        "match": 530040578,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
@@ -210,6 +194,22 @@
       "max_tg": 1075,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-11-13"
+    },
+    {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1325,
+      "max_1v1": 1494,
+      "cur_tg": 1286,
+      "max_tg": 1419,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-24",
+      "live": {
+        "match": 530043145,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
