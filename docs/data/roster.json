@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T19:00:26Z",
+  "updated_at": "2026-12-24T19:15:16Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -57,17 +57,12 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1692,
+      "cur_1v1": 1712,
       "max_1v1": 1784,
       "cur_tg": 1537,
       "max_tg": 1570,
       "last_1v1": "2026-12-24",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 529998943,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-24"
     },
     {
       "profile_id": 12989767,
@@ -89,7 +84,12 @@
       "cur_tg": 1390,
       "max_tg": 1721,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-20"
+      "last_1v1": "2026-12-20",
+      "live": {
+        "match": 530002501,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12577150,
@@ -166,7 +166,12 @@
       "cur_tg": 1263,
       "max_tg": 1475,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-16"
+      "last_1v1": "2026-12-16",
+      "live": {
+        "match": 530002501,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13258119,
@@ -237,7 +242,12 @@
       "cur_tg": 1406,
       "max_tg": 1491,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-06-24"
+      "last_1v1": "2026-06-24",
+      "live": {
+        "match": 530002501,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13013041,
@@ -334,7 +344,12 @@
       "cur_tg": 1234,
       "max_tg": 1446,
       "last_tg": "2026-12-23",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 530002501,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12831320,
@@ -345,7 +360,12 @@
       "cur_tg": 1243,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530002501,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13505523,
