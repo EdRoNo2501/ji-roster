@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-24T14:00:20Z",
+  "updated_at": "2026-12-24T14:45:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -43,7 +43,7 @@
       "profile_id": 12953298,
       "tag": "Arthur King MX",
       "clan": "JAGR",
-      "cur_1v1": 1249,
+      "cur_1v1": 1235,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
