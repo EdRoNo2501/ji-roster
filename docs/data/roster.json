@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-24T02:15:15Z",
+  "updated_at": "2026-12-24T02:30:21Z",
   "baseline": {
     "taken_at": "2026-12-23T14:00:24Z",
     "ranks": {
@@ -59,12 +59,12 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1748,
       "max_1v1": 1784,
-      "cur_tg": 1510,
+      "cur_tg": 1527,
       "max_tg": 1570,
       "last_1v1": "2026-12-22",
       "last_tg": "2026-12-24",
       "live": {
-        "match": 529855622,
+        "match": 529859609,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -97,12 +97,12 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1550,
       "max_1v1": 1619,
-      "cur_tg": 1426,
+      "cur_tg": 1445,
       "max_tg": 1582,
       "last_1v1": "2026-12-21",
       "last_tg": "2026-12-24",
       "live": {
-        "match": 529855622,
+        "match": 529859609,
         "game": "Team Random Map",
         "format": "2v2"
       }
