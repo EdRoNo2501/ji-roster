@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-25T19:15:15Z",
+  "updated_at": "2026-12-25T19:30:19Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -57,17 +57,12 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1736,
+      "cur_1v1": 1758,
       "max_1v1": 1784,
       "cur_tg": 1501,
       "max_tg": 1570,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530196143,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 12989767,
@@ -116,13 +111,7 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 530194248,
-        "game": "Quick Play Team Random Map",
-        "format": "3v3",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10037286,
@@ -251,6 +240,22 @@
       }
     },
     {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1265,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-25",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 530199912,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13013041,
       "country": "Venezuela",
       "via": {
@@ -275,22 +280,6 @@
       "max_tg": 1426,
       "last_1v1": "2026-12-24",
       "last_tg": "2026-12-24"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1250,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-25",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 530191200,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 10608499,
