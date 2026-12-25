@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2026-12-24T23:45:14Z",
+  "updated_at": "2026-12-25T00:15:15Z",
   "baseline": {
     "taken_at": "2026-12-24T14:00:20Z",
     "ranks": {
@@ -17,14 +17,14 @@
       "profile_id": 3964428,
       "tag": "BkB",
       "clan": "JAGR",
-      "cur_1v1": 1627,
+      "cur_1v1": 1609,
       "max_1v1": 1676,
       "cur_tg": 1391,
       "max_tg": 1721,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-24",
+      "last_1v1": "2026-12-25",
       "live": {
-        "match": 530046442,
+        "match": 530051194,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
