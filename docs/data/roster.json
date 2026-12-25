@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-25T18:00:39Z",
+  "updated_at": "2026-12-25T18:15:14Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -59,15 +59,10 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1736,
       "max_1v1": 1784,
-      "cur_tg": 1518,
+      "cur_tg": 1501,
       "max_tg": 1570,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530177539,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 12989767,
@@ -86,15 +81,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1565,
       "max_1v1": 1619,
-      "cur_tg": 1442,
+      "cur_tg": 1427,
       "max_tg": 1582,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530177539,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 3964428,
@@ -105,12 +95,7 @@
       "cur_tg": 1391,
       "max_tg": 1721,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-25",
-      "live": {
-        "match": 530181781,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-25"
     },
     {
       "profile_id": 1025121,
@@ -121,13 +106,7 @@
       "cur_tg": 1546,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-20",
-      "live": {
-        "match": 530181781,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-20"
     },
     {
       "profile_id": 10037286,
@@ -182,12 +161,7 @@
       "cur_tg": 1272,
       "max_tg": 1475,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 530181781,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -290,7 +264,12 @@
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-11-10"
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 530182875,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -389,12 +368,7 @@
       "cur_tg": 1144,
       "max_tg": 1144,
       "last_tg": "2026-11-15",
-      "last_1v1": "2026-11-02",
-      "live": {
-        "match": 530181781,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-02"
     },
     {
       "profile_id": 12820653,
