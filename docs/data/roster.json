@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-25T17:15:17Z",
+  "updated_at": "2026-12-25T17:30:18Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -59,15 +59,10 @@
       "tag": "JAGR | DesNoguns",
       "cur_1v1": 1736,
       "max_1v1": 1784,
-      "cur_tg": 1537,
+      "cur_tg": 1518,
       "max_tg": 1570,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530171777,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 12989767,
@@ -102,15 +97,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1565,
       "max_1v1": 1619,
-      "cur_tg": 1457,
+      "cur_tg": 1442,
       "max_tg": 1582,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530171777,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 1025121,
@@ -257,7 +247,13 @@
       "cur_tg": 1269,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-24"
+      "last_tg": "2026-12-24",
+      "live": {
+        "match": 530176445,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "GoodByeWorld"
+      }
     },
     {
       "profile_id": 12722759,
