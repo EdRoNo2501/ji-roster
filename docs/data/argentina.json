@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-25T21:00:22Z",
+  "updated_at": "2026-12-25T23:15:26Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -45,7 +45,12 @@
       "cur_tg": 1479,
       "max_tg": 1519,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-08"
+      "last_1v1": "2026-12-08",
+      "live": {
+        "match": 530246053,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12272061,
@@ -66,7 +71,12 @@
       "cur_tg": 1245,
       "max_tg": 1446,
       "last_tg": "2026-12-24",
-      "last_1v1": "2026-11-11"
+      "last_1v1": "2026-11-11",
+      "live": {
+        "match": 530246053,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13222272,
