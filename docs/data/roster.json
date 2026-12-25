@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-25T23:45:16Z",
+  "updated_at": "2026-12-25T23:52:31Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -309,7 +309,7 @@
       "last_tg": "2026-12-23",
       "last_1v1": "2026-08-29",
       "live": {
-        "match": 530252683,
+        "match": 530254278,
         "game": "Unranked",
         "format": "4v4"
       }
