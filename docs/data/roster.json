@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-26T20:45:15Z",
+  "updated_at": "2026-12-26T21:00:19Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:22Z",
     "ranks": {
@@ -101,17 +101,12 @@
       "profile_id": 3964428,
       "country": "Perú",
       "tag": "JAGR | BkB",
-      "cur_1v1": 1517,
+      "cur_1v1": 1534,
       "max_1v1": 1676,
       "cur_tg": 1377,
       "max_tg": 1721,
       "last_tg": "2026-12-25",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 530464556,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 10037286,
@@ -180,22 +175,6 @@
       "last_tg": "2026-12-22"
     },
     {
-      "profile_id": 12573559,
-      "country": "Perú",
-      "tag": "JAGR | OLD BUST@",
-      "cur_1v1": 1336,
-      "max_1v1": 1620,
-      "cur_tg": 1061,
-      "max_tg": 1075,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-11-13",
-      "live": {
-        "match": 530465031,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -210,14 +189,25 @@
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1307,
+      "cur_1v1": 1321,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-11-10",
+      "last_tg": "2026-11-10"
+    },
+    {
+      "profile_id": 12573559,
+      "country": "Perú",
+      "tag": "JAGR | OLD BUST@",
+      "cur_1v1": 1318,
+      "max_1v1": 1620,
+      "cur_tg": 1061,
+      "max_tg": 1075,
+      "last_1v1": "2026-12-26",
+      "last_tg": "2026-11-13",
       "live": {
-        "match": 530465945,
+        "match": 530471857,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
