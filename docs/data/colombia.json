@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-26T03:45:16Z",
+  "updated_at": "2026-12-26T04:00:18Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -33,15 +33,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1565,
       "max_1v1": 1619,
-      "cur_tg": 1447,
+      "cur_tg": 1429,
       "max_tg": 1582,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530291903,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 13258119,
@@ -82,15 +77,10 @@
       "clan": "JAGR",
       "cur_1v1": 1111,
       "max_1v1": 1213,
-      "cur_tg": 1272,
+      "cur_tg": 1259,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-26",
-      "live": {
-        "match": 530291903,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 13081631,
@@ -101,12 +91,7 @@
       "cur_tg": 1144,
       "max_tg": 1144,
       "last_tg": "2026-11-15",
-      "last_1v1": "2026-11-02",
-      "live": {
-        "match": 530288794,
-        "game": "Quick Play 1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-11-02"
     },
     {
       "profile_id": 12820653,
