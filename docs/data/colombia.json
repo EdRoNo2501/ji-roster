@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-26T02:45:17Z",
+  "updated_at": "2026-12-26T03:00:22Z",
   "baseline": {
     "taken_at": "2026-12-25T14:00:22Z",
     "ranks": {
@@ -20,17 +20,12 @@
       "profile_id": 12876939,
       "tag": "DesNoguns",
       "clan": "JAGR",
-      "cur_1v1": 1713,
+      "cur_1v1": 1719,
       "max_1v1": 1784,
       "cur_tg": 1501,
       "max_tg": 1570,
       "last_1v1": "2026-12-26",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530280563,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-25"
     },
     {
       "profile_id": 12577150,
@@ -38,15 +33,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1565,
       "max_1v1": 1619,
-      "cur_tg": 1427,
+      "cur_tg": 1437,
       "max_tg": 1582,
       "last_1v1": "2026-12-25",
-      "last_tg": "2026-12-25",
-      "live": {
-        "match": 530282347,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 13258119,
@@ -87,15 +77,10 @@
       "clan": "JAGR",
       "cur_1v1": 1111,
       "max_1v1": 1213,
-      "cur_tg": 1243,
+      "cur_tg": 1257,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-24",
-      "live": {
-        "match": 530282347,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-26"
     },
     {
       "profile_id": 13081631,
