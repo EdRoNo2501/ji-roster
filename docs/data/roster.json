@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-27T03:45:15Z",
+  "updated_at": "2026-12-27T04:00:23Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:22Z",
     "ranks": {
@@ -51,7 +51,12 @@
       "cur_tg": 1460,
       "max_tg": 1638,
       "last_tg": "2026-12-26",
-      "last_1v1": "2026-12-27"
+      "last_1v1": "2026-12-27",
+      "live": {
+        "match": 530553280,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12876939,
@@ -374,17 +379,12 @@
       "profile_id": 12820653,
       "country": "Colombia",
       "tag": "JAGR | Ojimenezg87",
-      "cur_1v1": 892,
+      "cur_1v1": 878,
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
-      "last_1v1": "2026-12-26",
-      "last_tg": "2026-10-24",
-      "live": {
-        "match": 530551430,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-10-24"
     },
     {
       "profile_id": 9357272,
