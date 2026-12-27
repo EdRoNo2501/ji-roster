@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-27T04:15:17Z",
+  "updated_at": "2026-12-27T04:30:16Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:22Z",
     "ranks": {
@@ -46,14 +46,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1766,
+      "cur_1v1": 1750,
       "max_1v1": 1894,
       "cur_tg": 1460,
       "max_tg": 1638,
       "last_tg": "2026-12-26",
       "last_1v1": "2026-12-27",
       "live": {
-        "match": 530553280,
+        "match": 530557819,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -229,22 +229,6 @@
       "last_1v1": "2026-11-01"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1274,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-27",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 530555395,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 761809,
       "country": "Costa Rica",
       "tag": "JAGR | Themoeplay",
@@ -269,6 +253,22 @@
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-26"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1259,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-27",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 530558992,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 12722759,
