@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-27T00:45:16Z",
+  "updated_at": "2026-12-27T01:00:21Z",
   "baseline": {
     "taken_at": "2026-12-26T14:00:22Z",
     "ranks": {
@@ -80,15 +80,10 @@
       "tag": "[JAGR] GORDAZO",
       "cur_1v1": 1666,
       "max_1v1": 1739,
-      "cur_tg": 1461,
+      "cur_tg": 1447,
       "max_tg": 1521,
-      "last_tg": "2026-12-23",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 530515753,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27",
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 12577150,
@@ -151,15 +146,10 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1479,
+      "cur_tg": 1464,
       "max_tg": 1519,
-      "last_tg": "2026-12-24",
-      "last_1v1": "2026-12-08",
-      "live": {
-        "match": 530515753,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27",
+      "last_1v1": "2026-12-08"
     },
     {
       "profile_id": 12272061,
@@ -178,15 +168,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1322,
+      "cur_tg": 1312,
       "max_tg": 1475,
-      "last_tg": "2026-12-26",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 530515753,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27",
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 13258119,
@@ -308,15 +293,10 @@
       "tag": "JAGR | CIHUACOATL",
       "cur_1v1": 1218,
       "max_1v1": 1218,
-      "cur_tg": 1277,
+      "cur_tg": 1268,
       "max_tg": 1407,
-      "last_tg": "2026-12-26",
-      "last_1v1": "2026-08-29",
-      "live": {
-        "match": 530515753,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-27",
+      "last_1v1": "2026-08-29"
     },
     {
       "profile_id": 13190355,
