@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-28T19:45:16Z",
+  "updated_at": "2026-12-28T20:00:19Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -48,15 +48,10 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1765,
       "max_1v1": 1894,
-      "cur_tg": 1451,
+      "cur_tg": 1432,
       "max_tg": 1638,
       "last_tg": "2026-12-28",
-      "last_1v1": "2026-12-27",
-      "live": {
-        "match": 530954410,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-27"
     },
     {
       "profile_id": 12876939,
@@ -155,7 +150,12 @@
       "cur_tg": 1428,
       "max_tg": 1432,
       "last_tg": "2026-12-19",
-      "last_1v1": "2026-11-06"
+      "last_1v1": "2026-11-06",
+      "live": {
+        "match": 530966055,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 13258119,
@@ -179,12 +179,12 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1328,
+      "cur_tg": 1313,
       "max_tg": 1475,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 530954410,
+        "match": 530966055,
         "game": "Team Random Map",
         "format": "4v4"
       }
