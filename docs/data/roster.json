@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-28T20:30:34Z",
+  "updated_at": "2026-12-28T20:45:15Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -48,7 +48,7 @@
       "tag": "JAGR | Virus",
       "cur_1v1": 1765,
       "max_1v1": 1894,
-      "cur_tg": 1432,
+      "cur_tg": 1446,
       "max_tg": 1638,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-27"
@@ -147,10 +147,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1408,
       "max_1v1": 1439,
-      "cur_tg": 1304,
+      "cur_tg": 1322,
       "max_tg": 1483,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-28"
     },
     {
       "profile_id": 12272061,
@@ -158,8 +158,8 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1442,
-      "max_tg": 1442,
+      "cur_tg": 1456,
+      "max_tg": 1456,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-11-06"
     },
@@ -169,7 +169,7 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1330,
+      "cur_tg": 1347,
       "max_tg": 1475,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-16"

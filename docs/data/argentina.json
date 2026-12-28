@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-28T20:30:34Z",
+  "updated_at": "2026-12-28T20:45:15Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -53,8 +53,8 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1442,
-      "max_tg": 1442,
+      "cur_tg": 1456,
+      "max_tg": 1456,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-11-06"
     },
