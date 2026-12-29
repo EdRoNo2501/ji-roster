@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-29T03:00:20Z",
+  "updated_at": "2026-12-29T03:15:16Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -73,7 +73,12 @@
       "cur_tg": 1447,
       "max_tg": 1521,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 531053874,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
@@ -239,12 +244,12 @@
       "tag": "JAGR | GoodByeWorld",
       "cur_1v1": 1263,
       "max_1v1": 1357,
-      "cur_tg": 1247,
+      "cur_tg": 1227,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531052366,
+        "match": 531055312,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "GoodByeWorld"
@@ -375,14 +380,14 @@
       "profile_id": 12820653,
       "country": "Colombia",
       "tag": "JAGR | Ojimenezg87",
-      "cur_1v1": 878,
+      "cur_1v1": 860,
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
-      "last_1v1": "2026-12-27",
+      "last_1v1": "2026-12-29",
       "last_tg": "2026-10-24",
       "live": {
-        "match": 531053251,
+        "match": 531056265,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
