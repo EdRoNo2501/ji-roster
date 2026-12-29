@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-29T21:15:18Z",
+  "updated_at": "2026-12-29T21:30:20Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -111,7 +111,12 @@
       "cur_tg": 1435,
       "max_tg": 1721,
       "last_tg": "2026-12-29",
-      "last_1v1": "2026-12-26"
+      "last_1v1": "2026-12-26",
+      "live": {
+        "match": 531232174,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 10037286,
@@ -162,14 +167,14 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1408,
       "max_1v1": 1439,
-      "cur_tg": 1310,
+      "cur_tg": 1295,
       "max_tg": 1483,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531223224,
+        "match": 531232174,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -216,14 +221,14 @@
       "tag": "JAGR | Luigi-gb",
       "cur_1v1": 1322,
       "max_1v1": 1375,
-      "cur_tg": 1356,
+      "cur_tg": 1340,
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
-      "last_tg": "2026-12-16",
+      "last_tg": "2026-12-29",
       "live": {
-        "match": 531223224,
+        "match": 531232174,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
