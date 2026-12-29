@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-29T17:00:23Z",
+  "updated_at": "2026-12-29T17:30:18Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -21,7 +21,7 @@
       "profile_id": 12359161,
       "tag": "Virus",
       "clan": "JAGR",
-      "cur_1v1": 1795,
+      "cur_1v1": 1780,
       "max_1v1": 1894,
       "cur_tg": 1428,
       "max_tg": 1638,
