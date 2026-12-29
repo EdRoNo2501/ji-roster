@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-29T22:45:15Z",
+  "updated_at": "2026-12-29T23:30:17Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -31,12 +31,12 @@
       "clan": "JAGR",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1294,
+      "cur_tg": 1314,
       "max_tg": 1434,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-11-08",
       "live": {
-        "match": 531249236,
+        "match": 531258405,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -47,12 +47,12 @@
       "clan": "JAGR",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1455,
+      "cur_tg": 1470,
       "max_tg": 1519,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 531249236,
+        "match": 531258405,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -73,12 +73,12 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1268,
+      "cur_tg": 1289,
       "max_tg": 1446,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 531249236,
+        "match": 531258405,
         "game": "Team Random Map",
         "format": "4v4"
       }
