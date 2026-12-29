@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-29T03:15:16Z",
+  "updated_at": "2026-12-29T04:00:20Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -97,17 +97,12 @@
       "profile_id": 12820653,
       "tag": "Ojimenezg87",
       "clan": "JAGR",
-      "cur_1v1": 860,
+      "cur_1v1": 847,
       "max_1v1": 1040,
       "cur_tg": 1122,
       "max_tg": 1122,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-10-24",
-      "live": {
-        "match": 531056265,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-10-24"
     }
   ],
   "show_top": 15
