@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-29T01:15:17Z",
+  "updated_at": "2026-12-29T01:30:18Z",
   "baseline": {
     "taken_at": "2026-12-28T14:00:26Z",
     "ranks": {
@@ -57,17 +57,12 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1705,
+      "cur_1v1": 1687,
       "max_1v1": 1784,
       "cur_tg": 1462,
       "max_tg": 1570,
-      "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 531034468,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_1v1": "2026-12-29",
+      "last_tg": "2026-12-27"
     },
     {
       "profile_id": 12989767,
@@ -180,6 +175,22 @@
       "last_1v1": "2026-12-16"
     },
     {
+      "profile_id": 1981408,
+      "country": "Colombia",
+      "tag": "JAGR | Herol",
+      "cur_1v1": 1335,
+      "max_1v1": 1494,
+      "cur_tg": 1286,
+      "max_tg": 1419,
+      "last_tg": "2026-12-18",
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531037438,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
@@ -189,22 +200,6 @@
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-16"
-    },
-    {
-      "profile_id": 1981408,
-      "country": "Colombia",
-      "tag": "JAGR | Herol",
-      "cur_1v1": 1319,
-      "max_1v1": 1494,
-      "cur_tg": 1286,
-      "max_tg": 1419,
-      "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-28",
-      "live": {
-        "match": 531034681,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 12573559,
@@ -252,7 +247,13 @@
       "cur_tg": 1260,
       "max_tg": 1445,
       "last_1v1": "2026-12-19",
-      "last_tg": "2026-12-28"
+      "last_tg": "2026-12-28",
+      "live": {
+        "match": 531037572,
+        "game": "Team Random Map",
+        "format": "4v4",
+        "account": "GoodByeWorld"
+      }
     },
     {
       "profile_id": 12722759,
