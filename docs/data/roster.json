@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-29T21:30:20Z",
+  "updated_at": "2026-12-29T21:45:16Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -46,14 +46,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1753,
+      "cur_1v1": 1741,
       "max_1v1": 1894,
       "cur_tg": 1428,
       "max_tg": 1638,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-29",
       "live": {
-        "match": 531228642,
+        "match": 531236536,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -124,12 +124,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1451,
       "max_1v1": 1509,
-      "cur_tg": 1411,
+      "cur_tg": 1391,
       "max_tg": 1467,
-      "last_tg": "2026-12-25",
+      "last_tg": "2026-12-29",
       "last_1v1": "2026-12-17",
       "live": {
-        "match": 531229209,
+        "match": 531235779,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -140,12 +140,12 @@
       "tag": "JAGR | PIPO GOROSITO",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1272,
+      "cur_tg": 1255,
       "max_tg": 1434,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-11-08",
       "live": {
-        "match": 531229209,
+        "match": 531235779,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -194,12 +194,12 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1311,
+      "cur_tg": 1293,
       "max_tg": 1475,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 531229209,
+        "match": 531235779,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -351,12 +351,12 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1243,
+      "cur_tg": 1227,
       "max_tg": 1446,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 531229209,
+        "match": 531235779,
         "game": "Team Random Map",
         "format": "4v4"
       }
