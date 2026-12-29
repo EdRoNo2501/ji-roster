@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-29T14:45:15Z",
+  "updated_at": "2026-12-29T15:15:17Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -53,7 +53,7 @@
       "profile_id": 1981408,
       "tag": "Herol",
       "clan": "JAGR",
-      "cur_1v1": 1350,
+      "cur_1v1": 1365,
       "max_1v1": 1494,
       "cur_tg": 1286,
       "max_tg": 1419,
