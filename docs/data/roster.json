@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-29T23:30:17Z",
+  "updated_at": "2026-12-29T23:45:31Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -157,14 +157,14 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1408,
       "max_1v1": 1439,
-      "cur_tg": 1311,
+      "cur_tg": 1304,
       "max_tg": 1483,
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531253224,
+        "match": 531260769,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -198,7 +198,12 @@
       "cur_tg": 1286,
       "max_tg": 1419,
       "last_tg": "2026-12-18",
-      "last_1v1": "2026-12-29"
+      "last_1v1": "2026-12-29",
+      "live": {
+        "match": 531259308,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 1835814,
@@ -206,14 +211,14 @@
       "tag": "JAGR | Luigi-gb",
       "cur_1v1": 1322,
       "max_1v1": 1375,
-      "cur_tg": 1352,
+      "cur_tg": 1343,
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531253224,
+        "match": 531260769,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -244,14 +249,14 @@
       "tag": "JAGR | Themoeplay",
       "cur_1v1": 1266,
       "max_1v1": 1267,
-      "cur_tg": 1403,
+      "cur_tg": 1393,
       "max_tg": 1491,
       "last_tg": "2026-12-29",
       "last_1v1": "2026-06-24",
       "live": {
-        "match": 531253224,
+        "match": 531260769,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -319,15 +324,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1184,
+      "cur_tg": 1180,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-29",
-      "live": {
-        "match": 531253224,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-29"
     },
     {
       "profile_id": 4229230,
