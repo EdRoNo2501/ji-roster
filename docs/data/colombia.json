@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-30T20:00:23Z",
+  "updated_at": "2026-12-30T20:45:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -49,9 +49,9 @@
       "last_1v1": "2026-12-28",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531455320,
-        "game": "Team Empire Wars",
-        "format": "3v3"
+        "match": 531465164,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {

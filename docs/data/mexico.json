@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T20:00:23Z",
+  "updated_at": "2026-12-30T20:45:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -39,9 +39,9 @@
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 531455320,
-        "game": "Team Empire Wars",
-        "format": "3v3"
+        "match": 531465164,
+        "game": "Team Random Map",
+        "format": "4v4"
       }
     },
     {
@@ -53,7 +53,12 @@
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2026-12-29",
-      "last_tg": "2026-11-10"
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 531464095,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13087608,
