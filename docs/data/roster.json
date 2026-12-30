@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T00:45:17Z",
+  "updated_at": "2026-12-30T01:00:21Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -81,14 +81,14 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1580,
       "max_1v1": 1619,
-      "cur_tg": 1493,
+      "cur_tg": 1477,
       "max_tg": 1582,
       "last_1v1": "2026-12-27",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531270497,
+        "match": 531274775,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -130,15 +130,10 @@
       "tag": "JAGR | PIPO GOROSITO",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1338,
+      "cur_tg": 1327,
       "max_tg": 1434,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-11-08",
-      "live": {
-        "match": 531270497,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-08"
     },
     {
       "profile_id": 10369585,
@@ -146,14 +141,14 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1479,
+      "cur_tg": 1463,
       "max_tg": 1519,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-08",
       "live": {
-        "match": 531270497,
+        "match": 531274775,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
@@ -331,14 +326,14 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1315,
+      "cur_tg": 1304,
       "max_tg": 1446,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 531270497,
+        "match": 531274775,
         "game": "Team Random Map",
-        "format": "4v4"
+        "format": "3v3"
       }
     },
     {
