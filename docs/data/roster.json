@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T17:00:23Z",
+  "updated_at": "2026-12-30T17:15:18Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -81,7 +81,7 @@
       "tag": "JAGR | Rojnar",
       "cur_1v1": 1548,
       "max_1v1": 1548,
-      "cur_tg": 1527,
+      "cur_tg": 1504,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30"
@@ -103,7 +103,7 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1534,
       "max_1v1": 1676,
-      "cur_tg": 1393,
+      "cur_tg": 1376,
       "max_tg": 1721,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-26"
@@ -169,7 +169,7 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1301,
+      "cur_tg": 1287,
       "max_tg": 1475,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-16"
@@ -191,7 +191,7 @@
       "tag": "JAGR | Luigi-gb",
       "cur_1v1": 1322,
       "max_1v1": 1375,
-      "cur_tg": 1346,
+      "cur_tg": 1330,
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-30"
@@ -286,7 +286,12 @@
       "cur_tg": 1255,
       "max_tg": 1407,
       "last_tg": "2026-12-28",
-      "last_1v1": "2026-08-29"
+      "last_1v1": "2026-08-29",
+      "live": {
+        "match": 531416917,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13190355,

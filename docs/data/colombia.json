@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-30T17:00:23Z",
+  "updated_at": "2026-12-30T17:15:18Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -66,7 +66,7 @@
       "clan": "JAGR",
       "cur_1v1": 1322,
       "max_1v1": 1375,
-      "cur_tg": 1346,
+      "cur_tg": 1330,
       "max_tg": 1398,
       "last_1v1": "2026-11-28",
       "last_tg": "2026-12-30"

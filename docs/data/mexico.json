@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2026-12-30T17:00:23Z",
+  "updated_at": "2026-12-30T17:15:18Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -34,7 +34,7 @@
       "clan": "JAGR",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1301,
+      "cur_tg": 1287,
       "max_tg": 1475,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-16"
@@ -59,7 +59,12 @@
       "cur_tg": 1255,
       "max_tg": 1407,
       "last_tg": "2026-12-28",
-      "last_1v1": "2026-08-29"
+      "last_1v1": "2026-08-29",
+      "live": {
+        "match": 531416917,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13190355,
