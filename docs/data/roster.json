@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T00:15:17Z",
+  "updated_at": "2026-12-30T00:30:33Z",
   "baseline": {
     "taken_at": "2026-12-29T14:00:26Z",
     "ranks": {
@@ -81,10 +81,10 @@
       "tag": "JAGR | Carmelo maradona",
       "cur_1v1": 1580,
       "max_1v1": 1619,
-      "cur_tg": 1466,
+      "cur_tg": 1493,
       "max_tg": 1582,
       "last_1v1": "2026-12-27",
-      "last_tg": "2026-12-27"
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 1025121,
@@ -125,7 +125,7 @@
       "tag": "JAGR | PIPO GOROSITO",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1301,
+      "cur_tg": 1338,
       "max_tg": 1434,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-11-08"
@@ -136,7 +136,7 @@
       "tag": "JAGR | GastonWick",
       "cur_1v1": 1413,
       "max_1v1": 1418,
-      "cur_tg": 1452,
+      "cur_tg": 1479,
       "max_tg": 1519,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-08"
@@ -316,7 +316,7 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1277,
+      "cur_tg": 1315,
       "max_tg": 1446,
       "last_tg": "2026-12-30",
       "last_1v1": "2026-11-11"
