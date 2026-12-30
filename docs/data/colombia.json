@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2026-12-30T22:56:11Z",
+  "updated_at": "2026-12-30T23:15:16Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -20,14 +20,14 @@
       "profile_id": 12876939,
       "tag": "DesNoguns",
       "clan": "JAGR",
-      "cur_1v1": 1703,
+      "cur_1v1": 1693,
       "max_1v1": 1784,
       "cur_tg": 1466,
       "max_tg": 1570,
-      "last_1v1": "2026-12-29",
+      "last_1v1": "2026-12-30",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531498061,
+        "match": 531501954,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
