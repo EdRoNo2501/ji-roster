@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T19:45:17Z",
+  "updated_at": "2026-12-30T20:00:23Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -86,9 +86,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531446676,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4",
+        "match": 531455320,
+        "game": "Team Empire Wars",
+        "format": "3v3",
         "account": "Rojnar"
       }
     },
@@ -156,7 +156,12 @@
       "cur_tg": 1322,
       "max_tg": 1483,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-30"
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531455320,
+        "game": "Team Empire Wars",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12272061,
@@ -180,9 +185,9 @@
       "last_tg": "2026-12-30",
       "last_1v1": "2026-12-16",
       "live": {
-        "match": 531446676,
-        "game": "Quick Play Team Random Map",
-        "format": "4v4"
+        "match": 531455320,
+        "game": "Team Empire Wars",
+        "format": "3v3"
       }
     },
     {
@@ -278,6 +283,17 @@
       "last_tg": "2026-12-24"
     },
     {
+      "profile_id": 13087608,
+      "country": "México",
+      "tag": "JAGR | CIHUACOATL",
+      "cur_1v1": 1235,
+      "max_1v1": 1235,
+      "cur_tg": 1255,
+      "max_tg": 1407,
+      "last_tg": "2026-12-28",
+      "last_1v1": "2026-12-30"
+    },
+    {
       "profile_id": 10608499,
       "country": "Venezuela",
       "tag": "JAGR I Milanesito",
@@ -298,22 +314,6 @@
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
       "last_tg": "2026-12-29"
-    },
-    {
-      "profile_id": 13087608,
-      "country": "México",
-      "tag": "JAGR | CIHUACOATL",
-      "cur_1v1": 1216,
-      "max_1v1": 1218,
-      "cur_tg": 1255,
-      "max_tg": 1407,
-      "last_tg": "2026-12-28",
-      "last_1v1": "2026-12-30",
-      "live": {
-        "match": 531449201,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 4229230,
