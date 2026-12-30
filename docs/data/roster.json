@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T21:00:25Z",
+  "updated_at": "2026-12-30T21:15:18Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -46,14 +46,14 @@
       "profile_id": 12359161,
       "country": "México",
       "tag": "JAGR | Virus",
-      "cur_1v1": 1746,
+      "cur_1v1": 1758,
       "max_1v1": 1894,
       "cur_tg": 1428,
       "max_tg": 1638,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-30",
       "live": {
-        "match": 531469536,
+        "match": 531474261,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -89,13 +89,7 @@
       "cur_tg": 1504,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531465164,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12577150,
@@ -158,15 +152,10 @@
       "tag": "JAGR | juankof",
       "cur_1v1": 1408,
       "max_1v1": 1439,
-      "cur_tg": 1322,
+      "cur_tg": 1339,
       "max_tg": 1483,
       "last_1v1": "2026-12-28",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531465164,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12272061,
@@ -185,15 +174,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1287,
+      "cur_tg": 1305,
       "max_tg": 1475,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 531465164,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1981408,
@@ -282,22 +266,6 @@
       "last_tg": "2026-12-24"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1239,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2026-12-30",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 531470835,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13087608,
       "country": "México",
       "tag": "JAGR | CIHUACOATL",
@@ -307,6 +275,22 @@
       "max_tg": 1407,
       "last_tg": "2026-12-28",
       "last_1v1": "2026-12-30"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1225,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-11-10",
+      "live": {
+        "match": 531474748,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 10608499,
@@ -347,15 +331,10 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1323,
+      "cur_tg": 1340,
       "max_tg": 1446,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-11-11",
-      "live": {
-        "match": 531465164,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-11"
     },
     {
       "profile_id": 13505523,
