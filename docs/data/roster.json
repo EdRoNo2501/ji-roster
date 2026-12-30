@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-30T21:15:18Z",
+  "updated_at": "2026-12-30T21:30:19Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -191,22 +191,6 @@
       "last_1v1": "2026-12-30"
     },
     {
-      "profile_id": 1835814,
-      "country": "Colombia",
-      "tag": "JAGR | Luigi-gb",
-      "cur_1v1": 1322,
-      "max_1v1": 1375,
-      "cur_tg": 1330,
-      "max_tg": 1398,
-      "last_1v1": "2026-11-28",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531469722,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 12573559,
       "country": "Perú",
       "tag": "JAGR | OLD BUST@",
@@ -216,6 +200,22 @@
       "max_tg": 1075,
       "last_1v1": "2026-12-26",
       "last_tg": "2026-11-13"
+    },
+    {
+      "profile_id": 1835814,
+      "country": "Colombia",
+      "tag": "JAGR | Luigi-gb",
+      "cur_1v1": 1308,
+      "max_1v1": 1375,
+      "cur_tg": 1330,
+      "max_tg": 1398,
+      "last_1v1": "2026-12-30",
+      "last_tg": "2026-12-30",
+      "live": {
+        "match": 531476944,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13026074,
@@ -266,21 +266,10 @@
       "last_tg": "2026-12-24"
     },
     {
-      "profile_id": 13087608,
-      "country": "México",
-      "tag": "JAGR | CIHUACOATL",
-      "cur_1v1": 1235,
-      "max_1v1": 1235,
-      "cur_tg": 1255,
-      "max_tg": 1407,
-      "last_tg": "2026-12-28",
-      "last_1v1": "2026-12-30"
-    },
-    {
       "profile_id": 12953298,
       "country": "México",
       "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1225,
+      "cur_1v1": 1240,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
@@ -291,6 +280,17 @@
         "game": "1v1 Random Map",
         "format": "1v1"
       }
+    },
+    {
+      "profile_id": 13087608,
+      "country": "México",
+      "tag": "JAGR | CIHUACOATL",
+      "cur_1v1": 1235,
+      "max_1v1": 1235,
+      "cur_tg": 1255,
+      "max_tg": 1407,
+      "last_tg": "2026-12-28",
+      "last_1v1": "2026-12-30"
     },
     {
       "profile_id": 10608499,
