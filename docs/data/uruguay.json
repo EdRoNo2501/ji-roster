@@ -1,6 +1,6 @@
 {
   "name": "Uruguay",
-  "updated_at": "2026-12-31T19:15:12Z",
+  "updated_at": "2026-12-31T19:30:33Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -18,7 +18,12 @@
       "cur_tg": 1447,
       "max_tg": 1467,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-17"
+      "last_1v1": "2026-12-17",
+      "live": {
+        "match": 531691679,
+        "game": "Unranked",
+        "format": "4v4"
+      }
     }
   ],
   "show_top": 15
