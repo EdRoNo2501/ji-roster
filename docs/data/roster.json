@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-31T18:00:23Z",
+  "updated_at": "2026-12-31T18:15:34Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -103,9 +103,9 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1534,
       "max_1v1": 1676,
-      "cur_tg": 1377,
+      "cur_tg": 1392,
       "max_tg": 1721,
-      "last_tg": "2026-12-30",
+      "last_tg": "2026-12-31",
       "last_1v1": "2026-12-26"
     },
     {
@@ -261,7 +261,7 @@
       "tag": "JAGR | CIHUACOATL",
       "cur_1v1": 1251,
       "max_1v1": 1251,
-      "cur_tg": 1274,
+      "cur_tg": 1291,
       "max_tg": 1407,
       "last_tg": "2026-12-31",
       "last_1v1": "2026-12-31"
@@ -316,7 +316,7 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1313,
+      "cur_tg": 1330,
       "max_tg": 1446,
       "last_tg": "2026-12-31",
       "last_1v1": "2026-11-11"
@@ -341,7 +341,12 @@
       "cur_tg": 1298,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-31"
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531679163,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     },
     {
       "profile_id": 13222272,

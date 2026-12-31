@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-31T18:00:23Z",
+  "updated_at": "2026-12-31T18:15:34Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -63,7 +63,7 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1313,
+      "cur_tg": 1330,
       "max_tg": 1446,
       "last_tg": "2026-12-31",
       "last_1v1": "2026-11-11"
