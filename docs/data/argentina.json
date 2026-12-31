@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2026-12-31T18:30:29Z",
+  "updated_at": "2026-12-31T18:45:12Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -53,12 +53,12 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1421,
+      "cur_tg": 1434,
       "max_tg": 1456,
       "last_tg": "2026-12-31",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 531681875,
+        "match": 531685699,
         "game": "Team Random Map",
         "format": "4v4"
       }
