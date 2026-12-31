@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-31T01:00:34Z",
+  "updated_at": "2026-12-31T01:15:15Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -43,6 +43,22 @@
   },
   "players": [
     {
+      "profile_id": 12359161,
+      "country": "México",
+      "tag": "JAGR | Virus",
+      "cur_1v1": 1671,
+      "max_1v1": 1894,
+      "cur_tg": 1428,
+      "max_tg": 1638,
+      "last_tg": "2026-12-28",
+      "last_1v1": "2026-12-31",
+      "live": {
+        "match": 531523937,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 12989767,
       "country": "Argentina",
       "tag": "[JAGR] GORDAZO",
@@ -63,22 +79,6 @@
       "max_tg": 1570,
       "last_1v1": "2026-12-31",
       "last_tg": "2026-12-29"
-    },
-    {
-      "profile_id": 12359161,
-      "country": "México",
-      "tag": "JAGR | Virus",
-      "cur_1v1": 1659,
-      "max_1v1": 1894,
-      "cur_tg": 1428,
-      "max_tg": 1638,
-      "last_tg": "2026-12-28",
-      "last_1v1": "2026-12-30",
-      "live": {
-        "match": 531519199,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 1025121,
@@ -141,15 +141,10 @@
       "tag": "JAGR | PIPO GOROSITO",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1307,
+      "cur_tg": 1290,
       "max_tg": 1434,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-11-08",
-      "live": {
-        "match": 531518704,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-08"
     },
     {
       "profile_id": 10369585,
@@ -179,15 +174,10 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1415,
+      "cur_tg": 1394,
       "max_tg": 1456,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-11-06",
-      "live": {
-        "match": 531518704,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-11-06"
     },
     {
       "profile_id": 12950375,
@@ -363,15 +353,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1124,
       "max_1v1": 1124,
-      "cur_tg": 1333,
+      "cur_tg": 1315,
       "max_tg": 1407,
-      "last_tg": "2026-12-27",
-      "last_1v1": "2026-12-27",
-      "live": {
-        "match": 531518704,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-31",
+      "last_1v1": "2026-12-27"
     },
     {
       "profile_id": 12831320,
