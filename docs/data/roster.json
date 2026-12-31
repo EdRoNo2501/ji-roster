@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-31T00:30:17Z",
+  "updated_at": "2026-12-31T00:45:14Z",
   "baseline": {
     "taken_at": "2026-12-30T14:00:25Z",
     "ranks": {
@@ -86,8 +86,8 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531514940,
-        "game": "Team Random Map",
+        "match": 531518436,
+        "game": "Quick Play Team Random Map",
         "format": "4v4",
         "account": "Rojnar"
       }
@@ -131,12 +131,12 @@
       "tag": "JAGR | PIPO GOROSITO",
       "cur_1v1": 1421,
       "max_1v1": 1421,
-      "cur_tg": 1327,
+      "cur_tg": 1307,
       "max_tg": 1434,
-      "last_tg": "2026-12-30",
+      "last_tg": "2026-12-31",
       "last_1v1": "2026-11-08",
       "live": {
-        "match": 531512443,
+        "match": 531518704,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -169,12 +169,12 @@
       "tag": "JAGR | SsSs",
       "cur_1v1": 1400,
       "max_1v1": 1400,
-      "cur_tg": 1438,
+      "cur_tg": 1415,
       "max_tg": 1456,
-      "last_tg": "2026-12-28",
+      "last_tg": "2026-12-31",
       "last_1v1": "2026-11-06",
       "live": {
-        "match": 531512443,
+        "match": 531518704,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -318,7 +318,12 @@
       "cur_tg": 1180,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2026-12-29"
+      "last_tg": "2026-12-29",
+      "live": {
+        "match": 531518436,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4229230,
@@ -351,7 +356,12 @@
       "cur_tg": 1333,
       "max_tg": 1407,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-12-27"
+      "last_1v1": "2026-12-27",
+      "live": {
+        "match": 531518704,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12831320,
@@ -359,15 +369,10 @@
       "tag": "JAGR | HIPERYON",
       "cur_1v1": 1111,
       "max_1v1": 1213,
-      "cur_tg": 1318,
+      "cur_tg": 1298,
       "max_tg": 1415,
       "last_1v1": "2026-12-21",
-      "last_tg": "2026-12-27",
-      "live": {
-        "match": 531512443,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2026-12-31"
     },
     {
       "profile_id": 13222272,
