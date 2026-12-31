@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2026-12-31T17:15:32Z",
+  "updated_at": "2026-12-31T17:30:13Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -51,12 +51,7 @@
       "cur_tg": 1447,
       "max_tg": 1521,
       "last_tg": "2026-12-27",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 531655116,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 12359161,
@@ -89,13 +84,7 @@
       "cur_tg": 1504,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531663417,
-        "game": "Quick Play Team Random Map",
-        "format": "2v2",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12577150,
@@ -183,12 +172,7 @@
       "cur_tg": 1305,
       "max_tg": 1475,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 531663417,
-        "game": "Quick Play Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1981408,
@@ -205,17 +189,12 @@
       "profile_id": 1835814,
       "country": "Colombia",
       "tag": "JAGR | Luigi-gb",
-      "cur_1v1": 1359,
-      "max_1v1": 1375,
+      "cur_1v1": 1377,
+      "max_1v1": 1377,
       "cur_tg": 1330,
       "max_tg": 1398,
       "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531663550,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12573559,
