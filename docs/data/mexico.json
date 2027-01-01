@@ -1,6 +1,6 @@
 {
   "name": "México",
-  "updated_at": "2027-01-01T01:00:35Z",
+  "updated_at": "2027-01-01T01:15:12Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -21,14 +21,14 @@
       "profile_id": 12359161,
       "tag": "Virus",
       "clan": "JAGR",
-      "cur_1v1": 1692,
+      "cur_1v1": 1704,
       "max_1v1": 1894,
       "cur_tg": 1428,
       "max_tg": 1638,
       "last_tg": "2026-12-28",
       "last_1v1": "2027-01-01",
       "live": {
-        "match": 531747099,
+        "match": 531748617,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
@@ -48,17 +48,12 @@
       "profile_id": 12953298,
       "tag": "Arthur King MX",
       "clan": "JAGR",
-      "cur_1v1": 1305,
+      "cur_1v1": 1287,
       "max_1v1": 1393,
       "cur_tg": 1186,
       "max_tg": 1227,
       "last_1v1": "2027-01-01",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 531743298,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 13087608,
@@ -79,7 +74,12 @@
       "cur_tg": 1165,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2027-01-01"
+      "last_tg": "2027-01-01",
+      "live": {
+        "match": 531748214,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 4229230,
