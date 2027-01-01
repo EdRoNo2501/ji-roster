@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T02:45:12Z",
+  "updated_at": "2027-01-01T03:00:20Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -84,13 +84,7 @@
       "cur_tg": 1504,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531757657,
-        "game": "Team Random Map",
-        "format": "4v4",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12577150,
@@ -109,15 +103,10 @@
       "tag": "JAGR | BkB",
       "cur_1v1": 1534,
       "max_1v1": 1676,
-      "cur_tg": 1420,
+      "cur_tg": 1398,
       "max_tg": 1721,
-      "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-26",
-      "live": {
-        "match": 531757657,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-01",
+      "last_1v1": "2026-12-26"
     },
     {
       "profile_id": 10037286,
@@ -180,15 +169,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1294,
+      "cur_tg": 1276,
       "max_tg": 1475,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 531757657,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1981408,
@@ -315,15 +299,10 @@
       "tag": "JAGR_Soyuncacahuate",
       "cur_1v1": 1217,
       "max_1v1": 1249,
-      "cur_tg": 1197,
+      "cur_tg": 1183,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531757657,
-        "game": "Team Random Map",
-        "format": "4v4"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4229230,
@@ -348,6 +327,22 @@
       "last_1v1": "2026-11-11"
     },
     {
+      "profile_id": 12831320,
+      "country": "Colombia",
+      "tag": "JAGR | HIPERYON",
+      "cur_1v1": 1126,
+      "max_1v1": 1213,
+      "cur_tg": 1280,
+      "max_tg": 1415,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-12-31",
+      "live": {
+        "match": 531760791,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
+    },
+    {
       "profile_id": 13505523,
       "country": "Venezuela",
       "tag": "JAGR | Mazzei10",
@@ -357,22 +352,6 @@
       "max_tg": 1407,
       "last_tg": "2026-12-31",
       "last_1v1": "2026-12-27"
-    },
-    {
-      "profile_id": 12831320,
-      "country": "Colombia",
-      "tag": "JAGR | HIPERYON",
-      "cur_1v1": 1110,
-      "max_1v1": 1213,
-      "cur_tg": 1280,
-      "max_tg": 1415,
-      "last_1v1": "2026-12-31",
-      "last_tg": "2026-12-31",
-      "live": {
-        "match": 531750242,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
     },
     {
       "profile_id": 13222272,
