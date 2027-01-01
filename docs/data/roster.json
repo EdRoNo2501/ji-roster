@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T22:00:15Z",
+  "updated_at": "2027-01-01T22:30:15Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -62,7 +62,12 @@
       "cur_tg": 1456,
       "max_tg": 1521,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-02"
+      "last_1v1": "2026-12-02",
+      "live": {
+        "match": 531962016,
+        "game": "Unranked",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12876939,
@@ -213,15 +218,10 @@
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1193,
+      "cur_tg": 1176,
       "max_tg": 1313,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-11-01",
-      "live": {
-        "match": 531953284,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-01"
     },
     {
       "profile_id": 761809,
@@ -343,15 +343,10 @@
       "tag": "JAGR | Mazzei10",
       "cur_1v1": 1124,
       "max_1v1": 1124,
-      "cur_tg": 1347,
+      "cur_tg": 1326,
       "max_tg": 1407,
-      "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-27",
-      "live": {
-        "match": 531953284,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-01",
+      "last_1v1": "2026-12-27"
     },
     {
       "profile_id": 13222272,
@@ -370,15 +365,10 @@
       "tag": "JAGR | Cacique",
       "cur_1v1": 940,
       "max_1v1": 985,
-      "cur_tg": 1133,
+      "cur_tg": 1118,
       "max_tg": 1155,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-11-02",
-      "live": {
-        "match": 531953284,
-        "game": "Team Random Map",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-02"
     },
     {
       "profile_id": 12820653,
