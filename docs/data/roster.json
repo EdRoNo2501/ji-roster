@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T23:00:15Z",
+  "updated_at": "2027-01-01T23:15:11Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -62,12 +62,7 @@
       "cur_tg": 1456,
       "max_tg": 1521,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-02",
-      "live": {
-        "match": 531971148,
-        "game": "Unranked",
-        "format": "4v4"
-      }
+      "last_1v1": "2026-12-02"
     },
     {
       "profile_id": 12876939,
@@ -89,13 +84,7 @@
       "cur_tg": 1504,
       "max_tg": 1546,
       "last_1v1": "2026-11-22",
-      "last_tg": "2026-12-30",
-      "live": {
-        "match": 531965661,
-        "game": "Unranked",
-        "format": "3v3",
-        "account": "Rojnar"
-      }
+      "last_tg": "2026-12-30"
     },
     {
       "profile_id": 12577150,
@@ -238,12 +227,7 @@
       "cur_tg": 1408,
       "max_tg": 1491,
       "last_tg": "2026-12-30",
-      "last_1v1": "2026-06-24",
-      "live": {
-        "match": 531965661,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-06-24"
     },
     {
       "profile_id": 13013041,
@@ -313,12 +297,7 @@
       "cur_tg": 1183,
       "max_tg": 1408,
       "last_1v1": "2026-12-08",
-      "last_tg": "2027-01-01",
-      "live": {
-        "match": 531965661,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_tg": "2027-01-01"
     },
     {
       "profile_id": 4229230,
@@ -362,12 +341,7 @@
       "cur_tg": 1326,
       "max_tg": 1407,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-12-27",
-      "live": {
-        "match": 531965661,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-12-27"
     },
     {
       "profile_id": 13222272,
@@ -389,12 +363,7 @@
       "cur_tg": 1118,
       "max_tg": 1155,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-11-02",
-      "live": {
-        "match": 531965661,
-        "game": "Unranked",
-        "format": "3v3"
-      }
+      "last_1v1": "2026-11-02"
     },
     {
       "profile_id": 12820653,
