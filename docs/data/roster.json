@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T21:30:14Z",
+  "updated_at": "2027-01-01T21:45:13Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -222,22 +222,11 @@
       "cur_tg": 1193,
       "max_tg": 1313,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-11-01"
-    },
-    {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1269,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-11-10",
+      "last_1v1": "2026-11-01",
       "live": {
-        "match": 531942060,
-        "game": "1v1 Random Map",
-        "format": "1v1"
+        "match": 531953284,
+        "game": "Team Random Map",
+        "format": "3v3"
       }
     },
     {
@@ -266,7 +255,7 @@
       "last_1v1": "2026-12-19",
       "last_tg": "2026-12-29",
       "live": {
-        "match": 531944242,
+        "match": 531950818,
         "game": "Team Random Map",
         "format": "2v2"
       }
@@ -281,6 +270,17 @@
       "max_tg": 1426,
       "last_1v1": "2026-12-27",
       "last_tg": "2026-12-24"
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1252,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 13087608,
@@ -357,7 +357,12 @@
       "cur_tg": 1347,
       "max_tg": 1407,
       "last_tg": "2026-12-31",
-      "last_1v1": "2026-12-27"
+      "last_1v1": "2026-12-27",
+      "live": {
+        "match": 531953284,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 13222272,
@@ -379,7 +384,12 @@
       "cur_tg": 1133,
       "max_tg": 1155,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-11-02"
+      "last_1v1": "2026-11-02",
+      "live": {
+        "match": 531953284,
+        "game": "Team Random Map",
+        "format": "3v3"
+      }
     },
     {
       "profile_id": 12820653,
