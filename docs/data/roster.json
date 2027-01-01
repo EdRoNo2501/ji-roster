@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T06:00:18Z",
+  "updated_at": "2027-01-01T06:15:12Z",
   "baseline": {
     "taken_at": "2026-12-31T14:00:28Z",
     "ranks": {
@@ -316,12 +316,12 @@
       "tag": "JAGR fran",
       "cur_1v1": 1158,
       "max_1v1": 1158,
-      "cur_tg": 1277,
+      "cur_tg": 1288,
       "max_tg": 1446,
       "last_tg": "2027-01-01",
       "last_1v1": "2026-11-11",
       "live": {
-        "match": 531777078,
+        "match": 531779917,
         "game": "Team Random Map",
         "format": "4v4"
       }
