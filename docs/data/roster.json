@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T20:15:11Z",
+  "updated_at": "2027-01-01T20:30:14Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -86,7 +86,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531927768,
+        "match": 531933850,
         "game": "Team Random Map",
         "format": "4v4",
         "account": "Rojnar"
@@ -120,12 +120,12 @@
       "tag": "JAGR | Quaa",
       "cur_1v1": 1451,
       "max_1v1": 1509,
-      "cur_tg": 1441,
+      "cur_tg": 1421,
       "max_tg": 1467,
       "last_tg": "2027-01-01",
       "last_1v1": "2026-12-17",
       "live": {
-        "match": 531927768,
+        "match": 531933850,
         "game": "Team Random Map",
         "format": "4v4"
       }
@@ -219,36 +219,31 @@
       "last_tg": "2026-11-13"
     },
     {
-      "profile_id": 12953298,
-      "country": "México",
-      "tag": "JAGR | Arthur King MX",
-      "cur_1v1": 1303,
-      "max_1v1": 1393,
-      "cur_tg": 1186,
-      "max_tg": 1227,
-      "last_1v1": "2027-01-01",
-      "last_tg": "2026-11-10",
-      "live": {
-        "match": 531926341,
-        "game": "1v1 Random Map",
-        "format": "1v1"
-      }
-    },
-    {
       "profile_id": 13026074,
       "country": "Perú",
       "tag": "JAGR | Javi",
       "cur_1v1": 1303,
       "max_1v1": 1303,
-      "cur_tg": 1219,
+      "cur_tg": 1207,
       "max_tg": 1313,
       "last_tg": "2027-01-01",
       "last_1v1": "2026-11-01",
       "live": {
-        "match": 531927768,
+        "match": 531933850,
         "game": "Team Random Map",
         "format": "4v4"
       }
+    },
+    {
+      "profile_id": 12953298,
+      "country": "México",
+      "tag": "JAGR | Arthur King MX",
+      "cur_1v1": 1286,
+      "max_1v1": 1393,
+      "cur_tg": 1186,
+      "max_tg": 1227,
+      "last_1v1": "2027-01-01",
+      "last_tg": "2026-11-10"
     },
     {
       "profile_id": 761809,
@@ -381,12 +376,12 @@
       "tag": "JAGR | Cacique",
       "cur_1v1": 940,
       "max_1v1": 985,
-      "cur_tg": 1155,
+      "cur_tg": 1145,
       "max_tg": 1155,
       "last_tg": "2027-01-01",
       "last_1v1": "2026-11-02",
       "live": {
-        "match": 531927768,
+        "match": 531933850,
         "game": "Team Random Map",
         "format": "4v4"
       }
