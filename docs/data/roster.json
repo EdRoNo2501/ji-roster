@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-01T17:30:13Z",
+  "updated_at": "2027-01-01T17:45:12Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -91,7 +91,7 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 531885941,
+        "match": 531889712,
         "game": "Team Random Map",
         "format": "2v2",
         "account": "Rojnar"
@@ -180,15 +180,10 @@
       "tag": "JAGR | TheButterfly_Effect",
       "cur_1v1": 1392,
       "max_1v1": 1401,
-      "cur_tg": 1278,
+      "cur_tg": 1263,
       "max_tg": 1475,
       "last_tg": "2027-01-01",
-      "last_1v1": "2026-12-16",
-      "live": {
-        "match": 531885941,
-        "game": "Team Random Map",
-        "format": "2v2"
-      }
+      "last_1v1": "2026-12-16"
     },
     {
       "profile_id": 1981408,
