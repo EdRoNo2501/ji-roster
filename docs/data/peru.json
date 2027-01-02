@@ -1,6 +1,6 @@
 {
   "name": "Perú",
-  "updated_at": "2027-01-02T17:15:35Z",
+  "updated_at": "2027-01-02T17:45:11Z",
   "baseline": {
     "taken_at": "2027-01-02T14:00:17Z",
     "ranks": {
@@ -24,9 +24,9 @@
       "last_1v1": "2026-11-22",
       "last_tg": "2026-12-30",
       "live": {
-        "match": 532161578,
-        "game": "Quick Play 1v1 Random Map",
-        "format": "1v1",
+        "match": 532167053,
+        "game": "Quick Play Team Random Map",
+        "format": "4v4",
         "account": "Rojnar"
       }
     },

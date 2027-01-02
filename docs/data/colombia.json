@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2027-01-02T17:30:14Z",
+  "updated_at": "2027-01-02T17:45:11Z",
   "baseline": {
     "taken_at": "2027-01-02T14:00:17Z",
     "ranks": {
@@ -20,7 +20,7 @@
       "profile_id": 12876939,
       "tag": "DesNoguns",
       "clan": "JAGR",
-      "cur_1v1": 1635,
+      "cur_1v1": 1649,
       "max_1v1": 1784,
       "cur_tg": 1433,
       "max_tg": 1570,

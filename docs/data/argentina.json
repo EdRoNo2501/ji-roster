@@ -1,6 +1,6 @@
 {
   "name": "Argentina",
-  "updated_at": "2027-01-02T17:00:16Z",
+  "updated_at": "2027-01-02T17:45:11Z",
   "baseline": {
     "taken_at": "2027-01-02T14:00:17Z",
     "ranks": {
@@ -77,7 +77,12 @@
       "cur_tg": 1043,
       "max_tg": 1206,
       "last_tg": "2026-10-24",
-      "last_1v1": "2027-01-02"
+      "last_1v1": "2027-01-02",
+      "live": {
+        "match": 532169083,
+        "game": "1v1 Random Map",
+        "format": "1v1"
+      }
     }
   ],
   "show_top": 15
