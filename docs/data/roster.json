@@ -1,6 +1,6 @@
 {
   "name": "Jaguares Imperiales",
-  "updated_at": "2027-01-02T17:15:35Z",
+  "updated_at": "2027-01-02T17:30:14Z",
   "baseline": {
     "taken_at": "2027-01-02T14:00:17Z",
     "ranks": {
@@ -68,14 +68,14 @@
       "profile_id": 12876939,
       "country": "Colombia",
       "tag": "JAGR | DesNoguns",
-      "cur_1v1": 1647,
+      "cur_1v1": 1635,
       "max_1v1": 1784,
       "cur_tg": 1433,
       "max_tg": 1570,
       "last_1v1": "2027-01-02",
       "last_tg": "2027-01-02",
       "live": {
-        "match": 532160015,
+        "match": 532164170,
         "game": "1v1 Random Map",
         "format": "1v1"
       }
