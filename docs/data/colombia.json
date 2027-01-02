@@ -1,6 +1,6 @@
 {
   "name": "Colombia",
-  "updated_at": "2027-01-02T03:00:19Z",
+  "updated_at": "2027-01-02T03:15:31Z",
   "baseline": {
     "taken_at": "2027-01-01T14:00:19Z",
     "ranks": {
@@ -25,7 +25,12 @@
       "cur_tg": 1423,
       "max_tg": 1570,
       "last_1v1": "2026-12-31",
-      "last_tg": "2027-01-02"
+      "last_tg": "2027-01-02",
+      "live": {
+        "match": 532019358,
+        "game": "Team Random Map",
+        "format": "4v4"
+      }
     },
     {
       "profile_id": 12577150,
